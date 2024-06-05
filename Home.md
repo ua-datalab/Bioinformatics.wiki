@@ -43,7 +43,8 @@ Explore CyVerse, a user-friendly platform for accessing HPC resources and runnin
 - Effectively present your bioinformatics findings. |  |
 | (10/24) | AI/ML in Bioinformatics  | - Explore AI and ML applications in bioinformatics.
 - Understand their role in revolutionizing biological research and solving complex challenges. |  |
-|(10/31) | MLFlow  |   |  Brenda Huppenthal  |
+|(10/31) | MLFlow  |  - Explore MLFlow, a platform for managing the machine learning lifecycle.
+- Learn practical skills for experiment tracking, model deployment, and collaboration in bioinformatics research. |  Brenda Huppenthal  |
 
 
 ***
