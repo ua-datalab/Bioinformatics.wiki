@@ -1,8 +1,28 @@
-## Welcome to the Bioinformatics wiki!
+## Bioinformatics & Genomics: From Data Analysis to AI Applications
 
 <img src="https://camo.githubusercontent.com/f51610dda185c707803bf106da2a0bfad2b1587eb0f21bed988e6b96dc1f812a/68747470733a2f2f617374726f62696f6d696b652e6769746875622e696f2f696d616765732f6d65746167656e6f6d6963735f6f766572766965772e706e67" width=1200>
 
 ***
+
+This workshop provides graduate students in public universities with the necessary skills and tools to analyze biological data using high-performance computing resources.
+
+Participants will acquire hands-on experience with industry-standard command-line tools (CLI) for DNA and RNA sequencing analysis, sequence manipulation and alignment, and pipeline management for automating complex workflows. They will also learn about differential expression analysis for identifying genes with altered expression levels, data visualization techniques for effectively presenting results, and the basics of artificial intelligence (AI) and machine learning (ML) in bioinformatics.
+
+Upon completion of this workshop, graduates will be capable of using these powerful tools and methods to address real-world biological challenges and make significant contributions to bioinformatics research.
+
+**Required Skills**
+
+
+Skill | Description |
+:-- | :--
+Basic understanding of biology | This workshop assumes a basic understanding of biological concepts, such as DNA, RNA, genes, and genomes.
+Familiarity with the command line (optional, but helpful) | While not required, familiarity with the command line will help navigate the tools covered in the workshop.
+Enthusiasm for learning new computational skills | A strong interest in learning new computational skills is essential for success in this workshop.
+
+
+
+
+****
 
 Fall 2024 Workshop: Bioinformatics & Genomics
 | Date | Topic | Description | Instructors |
