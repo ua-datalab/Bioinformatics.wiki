@@ -3,6 +3,7 @@
 <img src="https://camo.githubusercontent.com/f51610dda185c707803bf106da2a0bfad2b1587eb0f21bed988e6b96dc1f812a/68747470733a2f2f617374726f62696f6d696b652e6769746875622e696f2f696d616765732f6d65746167656e6f6d6963735f6f766572766965772e706e67" width=1200>
 
 ***
+## Fall 2024 Workshop: Bioinformatics & Genomics: From Data Analysis to AI Applications
 
 This workshop provides graduate students in public universities with the necessary skills and tools to analyze biological data using high-performance computing resources.
 
@@ -24,7 +25,9 @@ Enthusiasm for learning new computational skills | A strong interest in learning
 
 ****
 
-## Fall 2024 Workshop: Bioinformatics & Genomics: From Data Analysis to AI Applications
+### Workshop Program 
+
+Time: Thursdays @3PM (Virtual: Zoom link)
 
 | Date | Topic | Description | Instructors |
 | :--: | :-- | :-- | :-- |
