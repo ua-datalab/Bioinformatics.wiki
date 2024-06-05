@@ -1,4 +1,4 @@
-## Bioinformatics & Genomics: From Data Analysis to AI Applications
+## Bioinformatics & Genomics Wiki
 
 <img src="https://camo.githubusercontent.com/f51610dda185c707803bf106da2a0bfad2b1587eb0f21bed988e6b96dc1f812a/68747470733a2f2f617374726f62696f6d696b652e6769746875622e696f2f696d616765732f6d65746167656e6f6d6963735f6f766572766965772e706e67" width=1200>
 
@@ -15,26 +15,34 @@ Upon completion of this workshop, graduates will be capable of using these power
 
 Skill | Description |
 :-- | :--
-Basic understanding of biology | This workshop assumes a basic understanding of biological concepts, such as DNA, RNA, genes, and genomes.
-Familiarity with the command line (optional, but helpful) | While not required, familiarity with the command line will help navigate the tools covered in the workshop.
-Enthusiasm for learning new computational skills | A strong interest in learning new computational skills is essential for success in this workshop.
+Basic understanding of biology | This workshop assumes a basic understanding of biological concepts, such as DNA, RNA, genes, and genomes. |
+Familiarity with the command line (optional, but helpful) | While not required, familiarity with the command line will help navigate the tools covered in the workshop.|
+Enthusiasm for learning new computational skills | A strong interest in learning new computational skills is essential for success in this workshop. |
 
 
 
 
 ****
 
-Fall 2024 Workshop: Bioinformatics & Genomics
+Fall 2024 Workshop: Bioinformatics & Genomics: From Data Analysis to AI Applications
 | Date | Topic | Description | Instructors |
 | :--: | :-- | :-- | :-- |
-|(09/05) | Platforms and high-performance computing resources for bioinformatics (HPC/CyVerse) | | |
-|(09/12) | CLI Tools for DNA and RNA-seq (BLAST, SAMtools, FastQC/MultiQC, STAR/TopHat/Bowtie2, BWA, HISAT2, GATK, BUSCO) | | |
-| (09/19) | Sequence manipulation, alignment and assessment (BLAST, BWA, SAMtools, STAR/TopHat/Bowtie2, FastQC/MultiQC) | | |
-| (09/26) | Pipeline management: NextFlow (https://nf-co.re/) |  |  |
+|(09/05) | Platforms and high-performance computing resources for bioinformatics (HPC/CyVerse) | Learn about the infrastructure behind bioinformatics analysis - high-performance computing (HPC) clusters.
+Explore CyVerse, a user-friendly platform for accessing HPC resources and running bioinformatics analyses.| |
+|(09/12) | CLI Tools for DNA and RNA-seq (BLAST, SAMtools, FastQC/MultiQC, STAR/TopHat/Bowtie2, BWA, HISAT2, GATK, BUSCO) | - Master the CLI, a bioinformatics staple.
+- Learn essential tools such as BLAST, SAMtools, FastQC/MultiQC, and aligners like STAR, TopHat, Bowtie2, BWA, HISAT2.
+- Become proficient in GATK for variant calling and BUSCO for genome completeness assessment. | |
+| (09/19) | Sequence manipulation, alignment, and assessment (BLAST, BWA, SAMtools, STAR/TopHat/Bowtie2, FastQC/MultiQC) | - Enhance your knowledge of sequence manipulation for sequencing data preparation.
+- Improve your alignment skills using various tools, and understand the assessment of alignment quality. | |
+| (09/26) | Pipeline management: NextFlow (https://nf-co.re/) | - Learn automation with Nextflow and SnakeMake, tools that simplify complex bioinformatics analyses.
+- Acquire the skills to design and run efficient pipelines, saving time and reducing errors. |  |
 | (10/03) |  Pipeline management: SnakeMake |  |  |
-| (10/10) |  Differential Expression Analysis (DESeq) |  |  |
-| (10/17) | Presenting and reading data (PCA plot, Volcano plot, heatmap, ggplot) |  |  |
-| (10/24) | AI/ML in Bioinformatics  |  |  |
+| (10/10) |  Differential Expression Analysis (DESeq) | - Master DESeq to identify genes with significant expression changes between biological conditions.
+- Learn to interpret results for biological insights. |  |
+| (10/17) | Presenting and reading data (PCA plot, Volcano plot, heatmap, ggplot) | - Create compelling data visualizations using powerful tools like PCA plots, volcano plots, heatmaps, and ggplot.
+- Effectively present your bioinformatics findings. |  |
+| (10/24) | AI/ML in Bioinformatics  | - Explore AI and ML applications in bioinformatics.
+- Understand their role in revolutionizing biological research and solving complex challenges. |  |
 |(10/31) | MLFlow  |   |  Brenda Huppenthal  |
 
 
