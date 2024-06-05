@@ -28,14 +28,14 @@ Enthusiasm for learning new computational skills | A strong interest in learning
 
 | Date | Topic | Description | Instructors |
 | :--: | :-- | :-- | :-- |
-|(09/05) | Platforms and high-performance computing resources for bioinformatics (HPC/CyVerse) | Learn about the infrastructure behind bioinformatics analysis - high-performance computing (HPC) clusters; Explore CyVerse, a user-friendly platform for accessing HPC resources and running bioinformatics analyses.| |
-|(09/12) | CLI Tools for DNA and RNA-seq (BLAST, SAMtools, FastQC/MultiQC, STAR/TopHat/Bowtie2, BWA, HISAT2, GATK, BUSCO) | Master the CLI, a bioinformatics staple; Learn essential tools such as BLAST, SAMtools, FastQC/MultiQC, and aligners like STAR, TopHat, Bowtie2, BWA, HISAT2; Become proficient in GATK for variant calling and BUSCO for genome completeness assessment. | |
-| (09/19) | Sequence manipulation, alignment, and assessment (BLAST, BWA, SAMtools, STAR/TopHat/Bowtie2, FastQC/MultiQC) | Enhance your knowledge of sequence manipulation for sequencing data preparation; Improve your alignment skills using various tools, and understand the assessment of alignment quality. | |
-| (09/26) | Pipeline management: NextFlow (https://nf-co.re/) | Learn automation with Nextflow and SnakeMake, tools that simplify complex bioinformatics analyses; Acquire the skills to design and run efficient pipelines, saving time and reducing errors. |  |
-| (10/03) |  Pipeline management: SnakeMake |  |  |
-| (10/10) |  Differential Expression Analysis (DESeq) | Master DESeq to identify genes with significant expression changes between biological conditions; Learn to interpret results for biological insights. |  |
-| (10/17) | Presenting and reading data (PCA plot, Volcano plot, heatmap, ggplot) | Create compelling data visualizations using powerful tools like PCA plots, volcano plots, heatmaps, and ggplot; Effectively present your bioinformatics findings. |  |
-| (10/24) | AI/ML in Bioinformatics  | Explore AI and ML applications in bioinformatics; Understand their role in revolutionizing biological research and solving complex challenges. |  |
+|(09/05) | Platforms and high-performance computing resources for bioinformatics (HPC/CyVerse) | Learn about the infrastructure behind bioinformatics analysis - high-performance computing (HPC) clusters; Explore CyVerse, a user-friendly platform for accessing HPC resources and running bioinformatics analyses.| Michele Cosi / Carlos Lizárraga |
+|(09/12) | CLI Tools for DNA and RNA-seq (BLAST, SAMtools, FastQC/MultiQC, STAR/TopHat/Bowtie2, BWA, HISAT2, GATK, BUSCO) | Master the CLI, a bioinformatics fundamental; Learn essential tools such as BLAST, SAMtools, FastQC/MultiQC, and aligners like STAR, TopHat, Bowtie2, BWA, HISAT2; Become proficient in GATK for variant calling and BUSCO for genome completeness assessment. | Michele Cosi |
+| (09/19) | Sequence manipulation, alignment, and assessment (BLAST, BWA, SAMtools, STAR/TopHat/Bowtie2, FastQC/MultiQC) | Enhance your knowledge of sequence manipulation for sequencing data preparation; Improve your alignment skills using various tools, and understand the assessment of alignment quality. | Michele Cosi |
+| (09/26) | Pipeline management: NextFlow (https://nf-co.re/) | Learn automation with Nextflow, tools that simplify complex bioinformatics analyses; Acquire the skills to design and run efficient pipelines, saving time and reducing errors. | Michele Cosi  |
+| (10/03) |  Pipeline management: SnakeMake | Doing the previous tasks, with SnakeMake option.  | Michele Cosi |
+| (10/10) |  Differential Expression Analysis (DESeq) | Master DESeq to identify genes with significant expression changes between biological conditions; Learn to interpret results for biological insights. | C. Lizárraga |
+| (10/17) | Presenting and reading data (PCA plot, Volcano plot, heatmap, ggplot) | Create compelling data visualizations using powerful tools like PCA plots, volcano plots, heatmaps, and ggplot; Effectively present your bioinformatics findings. | C. Lizárraga |
+| (10/24) | AI/ML in Bioinformatics  | Explore AI and ML applications in bioinformatics; Understand their role in revolutionizing biological research and solving complex challenges. | C. Lizárraga |
 |(10/31) | MLFlow  |  Explore MLFlow, a platform for managing the machine learning lifecycle; Learn practical skills for experiment tracking, model deployment, and collaboration in bioinformatics research. |  Brenda Huppenthal  |
 
 
@@ -44,8 +44,6 @@ Enthusiasm for learning new computational skills | A strong interest in learning
 
 
 References:
-
-
 
 * [A Bioinformatics Wiki](https://github.com/clizarraga-UAD7/Bioinformatics/wiki). C. Lizarraga. Data Science Institute. UArizona. 
 * [Artificial Intelligence and Machine Learning in Bioinformatics](https://link.springer.com/chapter/10.1007/978-981-99-8401-5_16). 
