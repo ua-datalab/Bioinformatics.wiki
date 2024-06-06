@@ -36,9 +36,9 @@ Time: Thursdays @3PM (Virtual: Zoom link)
 | (09/19) | Sequence manipulation, alignment, and assessment (BLAST, BWA, SAMtools, STAR/TopHat/Bowtie2, FastQC/MultiQC) | Enhance your knowledge of sequence manipulation for sequencing data preparation; Improve your alignment skills using various tools, and understand the assessment of alignment quality. | Michele Cosi |
 | (09/26) | Pipeline management: [NextFlow](https://bioinformaticsworkbook.org/dataAnalysis/nextflow/01_introductionToNextFlow.html#gsc.tab=0) | Learn automation with Nextflow, tools that simplify complex bioinformatics analyses; Acquire the skills to design and run efficient pipelines, saving time and reducing errors. | Michele Cosi  |
 | (10/03) |  Pipeline management: [SnakeMake](https://snakemake.readthedocs.io/en/v8.13.0/) | Doing the previous tasks, with SnakeMake option.  | Michele Cosi |
-| (10/10) |  Differential Expression Analysis ([DESeq](https://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)) | Master DESeq to identify genes with significant expression changes between biological conditions; Learn to interpret results for biological insights. | C. Lizárraga |
-| (10/17) | Presenting and reading data ([PCA plot](https://blog.bioturing.com/2018/06/14/principal-component-analysis-explained-simply/), [Volcano plot](https://bioinformatics.ccr.cancer.gov/docs/data-visualization-with-r/Lesson3_plotcustomization/#creating-a-publication-ready-volcano-plot), [heatmap](https://bioinformatics.ccr.cancer.gov/docs/data-visualization-with-r/Lesson5_intro_to_ggplot/), [ggplot2](https://bioinformatics.ccr.cancer.gov/docs/data-visualization-with-r/Lesson2_intro_to_ggplot/)) | Create compelling data visualizations using powerful tools like PCA plots, volcano plots, heatmaps, and ggplot; Effectively present your bioinformatics findings. | C. Lizárraga |
-| (10/24) | [AI/ML in Bioinformatics](https://github.com/clizarraga-UAD7/Bioinformatics/wiki)  | Explore AI and ML applications in bioinformatics; Understand their role in revolutionizing biological research and solving complex challenges. | C. Lizárraga |
+| (10/10) |  Differential Expression Analysis ([DESeq](https://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)) | Master DESeq to identify genes with significant expression changes between biological conditions; Learn to interpret results for biological insights. | Carlos Lizárraga |
+| (10/17) | Presenting and reading data ([PCA plot](https://blog.bioturing.com/2018/06/14/principal-component-analysis-explained-simply/), [Volcano plot](https://bioinformatics.ccr.cancer.gov/docs/data-visualization-with-r/Lesson3_plotcustomization/#creating-a-publication-ready-volcano-plot), [heatmap](https://bioinformatics.ccr.cancer.gov/docs/data-visualization-with-r/Lesson5_intro_to_ggplot/), [ggplot2](https://bioinformatics.ccr.cancer.gov/docs/data-visualization-with-r/Lesson2_intro_to_ggplot/)) | Create compelling data visualizations using powerful tools like PCA plots, volcano plots, heatmaps, and ggplot; Effectively present your bioinformatics findings. | Carlos Lizárraga |
+| (10/24) | [AI/ML in Bioinformatics](https://github.com/clizarraga-UAD7/Bioinformatics/wiki)  | Explore AI and ML applications in bioinformatics; Understand their role in revolutionizing biological research and solving complex challenges. | Carlos Lizárraga |
 |(10/31) | [MLFlow](https://mlflow.org/)  |  Explore MLFlow, a platform for managing the machine learning lifecycle; Learn practical skills for experiment tracking, model deployment, and collaboration in bioinformatics research. |  Brenda Huppenthal  |
 
 
@@ -46,18 +46,19 @@ Time: Thursdays @3PM (Virtual: Zoom link)
 
 
 
-References:
+## References:
 
 * [A Bioinformatics Wiki](https://github.com/clizarraga-UAD7/Bioinformatics/wiki). C. Lizarraga. Data Science Institute. UArizona. 
 * [Artificial Intelligence and Machine Learning in Bioinformatics](https://link.springer.com/chapter/10.1007/978-981-99-8401-5_16). 
 * [A survey of best practices for RNA-seq data analysis](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0881-8). Conesa, A., Madrigal, P., Tarazona, S. et al. A survey of best practices for RNA-seq data analysis. Genome Biol 17, 13 (2016). https://doi.org/10.1186/s13059-016-0881-8.
-* [Awesome-Bioinformatics](https://awesomelists.top/#/danielecook/Awesome-Bioinformatics)
+* [awesome-bioinformatics](https://awesomelists.top/#/danielecook/Awesome-Bioinformatics)
+* [awesome-biological-visualizations](https://awesomelists.top/#/keller-mark/awesome-biological-visualizations)
 * [From FastQ data to high confidence variant calls: the Genome Analysis Toolkit best practices pipeline](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4243306/). Van der Auwera GA, Carneiro MO, Hartl C, Poplin R, Del Angel G, Levy-Moonshine A, Jordan T, Shakir K, Roazen D, Thibault J, Banks E, Garimella KV, Altshuler D, Gabriel S, DePristo MA. From FastQ data to high confidence variant calls: the Genome Analysis Toolkit best practices pipeline. Curr Protoc Bioinformatics. 2013;43(1110):11.10.1-11.10.33. doi: 10.1002/0471250953.bi1110s43. PMID: 25431634; PMCID: PMC4243306.
 * [RNA-seq and Differential Expression](https://github.com/ua-datalab/Bioinformatics/blob/main/docs/UofA-RNAseq-and-DifferentialExpression.pdf). High Performance Research Computing. Texas A&M University.
  
 ***
 
-Updated: 02/11/2024 (C. Lizárraga)
+Updated: 07/05/2024 (C. Lizárraga)
 
 [UArizona Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona.
 
