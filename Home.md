@@ -29,7 +29,7 @@ Enthusiasm for learning new computational skills | A strong interest in learning
 
 Time: Thursdays @3PM (Virtual: Zoom link)
 
-| Date | Topic | Description | Instructors | Link to GitHub Wiki Page |
+| Date | Topic | Description | Instructors | Link to Page |
 | :--: | :-- | :-- | :-- | :--|
 |(09/05) | Platforms and high-performance computing resources for bioinformatics ([HPC](https://it.arizona.edu/research-resources)/[CyVerse](https://cyverse.org/)) | Learn about the infrastructure behind bioinformatics analysis - high-performance computing ([HPC](https://hpcdocs.hpc.arizona.edu/)) clusters; [Explore CyVerse](https://learning.cyverse.org/), a user-friendly platform for accessing HPC resources and running bioinformatics analyses.| Michele Cosi / Carlos Lizárraga | Link |
 |(09/12) | CLI Tools for DNA and RNA-seq ([BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi), [SAMtools](https://www.htslib.org/), [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/)/[MultiQC](https://multiqc.info/), [STAR](https://bioinformaticshome.com/tools/rna-seq/descriptions/STAR.html#gsc.tab=0)/[TopHat](https://ccb.jhu.edu/software/tophat/index.shtml)/[Bowtie2](https://bowtie-bio.sourceforge.net/bowtie2/index.shtml), [BWA](https://github.com/lh3/bwa), [HISAT2](https://daehwankimlab.github.io/hisat2/), [GATK](https://gatk.broadinstitute.org/hc/en-us), [BUSCO](https://busco.ezlab.org/)) | Master the CLI, a bioinformatics fundamental; Learn essential tools such as BLAST, SAMtools, FastQC/MultiQC, and aligners like STAR, TopHat, Bowtie2, BWA, HISAT2; Become proficient in GATK for variant calling and BUSCO for genome completeness assessment. | Michele Cosi | Link |
