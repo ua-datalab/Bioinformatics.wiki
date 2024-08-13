@@ -58,7 +58,7 @@ Time: Tuesdays @3PM (Virtual: Zoom link)
  
 ***
 
-Updated: 07/05/2024 (C. Lizárraga)
+Updated: 08/13/2024 (M. Cosi)
 
 [UArizona Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona.
 
