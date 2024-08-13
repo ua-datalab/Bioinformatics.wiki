@@ -1,4 +1,4 @@
-## Bioinformatics & Genomics Wiki
+## Exploring Tools for Data Analysis and AI Applications in Biosciences and Genomics
 
 <img src="https://camo.githubusercontent.com/f51610dda185c707803bf106da2a0bfad2b1587eb0f21bed988e6b96dc1f812a/68747470733a2f2f617374726f62696f6d696b652e6769746875622e696f2f696d616765732f6d65746167656e6f6d6963735f6f766572766965772e706e67" width=1200>
 
