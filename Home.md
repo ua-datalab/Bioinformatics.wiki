@@ -54,11 +54,13 @@ Time: Tuesdays @3PM (Virtual: Zoom link)
 * [awesome-bioinformatics](https://awesomelists.top/#/danielecook/Awesome-Bioinformatics)
 * [awesome-biological-visualizations](https://awesomelists.top/#/keller-mark/awesome-biological-visualizations)
 * [From FastQ data to high confidence variant calls: the Genome Analysis Toolkit best practices pipeline](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4243306/). Van der Auwera GA, Carneiro MO, Hartl C, Poplin R, Del Angel G, Levy-Moonshine A, Jordan T, Shakir K, Roazen D, Thibault J, Banks E, Garimella KV, Altshuler D, Gabriel S, DePristo MA. From FastQ data to high confidence variant calls: the Genome Analysis Toolkit best practices pipeline. Curr Protoc Bioinformatics. 2013;43(1110):11.10.1-11.10.33. doi: 10.1002/0471250953.bi1110s43. PMID: 25431634; PMCID: PMC4243306.
+* [Genome Browser](https://genome.ucsc.edu/index.html)
 * [RNA-seq and Differential Expression](https://github.com/ua-datalab/Bioinformatics/blob/main/docs/UofA-RNAseq-and-DifferentialExpression.pdf). High Performance Research Computing. Texas A&M University.
+* [TeSS (Training eSupport System)](https://tess.elixir-europe.org/). 
  
 ***
 
-Updated: 08/13/2024 (M. Cosi)
+Updated: 08/22/2024 (M. Cosi)
 
 [UArizona Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona.
 
