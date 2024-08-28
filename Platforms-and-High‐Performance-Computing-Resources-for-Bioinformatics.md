@@ -8,11 +8,13 @@
 <br>
 
 ---
+>[!important]
 > :clock1: **Schedule**
 > - 2:00pm-2:10pm: Welcome and overview of the DataLab Biosciences workshop
 > - 2:10pm-2:45pm: Introduction to the HPC
 > - 2:45pm-3:00pm: Introduction to CyVerse
 
+>[!important]
 > :heavy_exclamation_mark: **Requirements**
 > - Basic command line knowledge
 >- Access to a [Terminal](https://en.wikipedia.org/wiki/Unix_shell)
@@ -20,6 +22,7 @@
 >    - Windows users can use either [PowerShell](https://en.wikipedia.org/wiki/PowerShell) or the [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/en-us/windows/wsl/install)
 > - A registered CyVerse account (Register for a CyVerse account)
 
+>[!important]
 > :white_check_mark: **Expected Outcomes**
 > - Understanding the structure of an HPC
 > - Learning basic HPC commands
@@ -68,7 +71,8 @@ Type your UA password and if successful you'll be greeted with a two-factor logi
 1. Protect from attacks.
 2. Select what HPC system you want to use.
 
-> :warning: The Bastion server is NOT YET the HPC! Here you cannot submit jobs or run analyes. Type `shell` in order to select what system you want to use. :warning:
+> [!NOTE]
+> The Bastion server is NOT YET the HPC! Here you cannot submit jobs or run analyes. Type `shell` in order to select what system you want to use.
 
 The whole process (from logging to selecting the system) looks like the following:
 
@@ -277,11 +281,12 @@ This will submit your job to the queue. Execution will depend on your submission
 
 An **interactive node**, unlike batch jobs which are run asynchronously, allows immediate access to compute. Similar to batch jobs, interactive nodes are submitted to the queue, but once available, you will receive a prompt for a node with the selected resources. Read more on how to launch interactive jobs in [the official documentation](https://uarizona.atlassian.net/wiki/spaces/UAHPC/pages/75989825/Interactive+Jobs).
 
-> :fire: **The "Quick and Dirty"**
+> [!TIP] 
+> **The "Quick and Dirty"**
 >
->    Don't need a lot of resources and just want access to the compute?
->    Just type `interactive`. 
->   Disclaimer: you may require to wait longer as your job is going to fall in the `windfall` queue.
+> Don't need a lot of resources and just want access to the compute?
+> Just type `interactive`. 
+> Disclaimer: you may require to wait longer as your job is going to fall in the `windfall` queue.
 
 Following are a list of useful flags (options) for setting up the interactive node.
 
@@ -302,12 +307,14 @@ interactive -n 8 -m 16GB -a datalab -t 02:00:00
 
 The above example will request an interactive node with 8 cores, 16GB RAM, "charging" the datalab, running for 2 hours. Try it!  
 
-> :fire: **Modules**
+> [!TIP] 
+> **Modules**
 > There are 100s of tools installed on the HPC, few of which are available on the login screen. These tools are available only during a batch job submission or within interactive jobs.
 >
 >To see what tools are already running, or which are available, you will need to use the `module` command.
->
-> :fire: **Helpful `module` commands"
+
+> [!TIP] 
+> **Helpful `module` command**
 > 
 > |Command|Purpose|
 > |-|-|
@@ -338,13 +345,16 @@ Similar to the HPC, users can access a number of software useful for your own re
 - [Running Applications and Resource Managenent](#running-applications-and-resource-managenent)
 - [Sharing Data](#sharing-data-and-apps)
 
-> :warning: As of 2022, CyVerse has implemented a [Subscription sytem](https://cyverse.org/subscribe); However, as part of the University of Arizona, students, faculty and staff can freely access CyVerse at the equivalent of the Pro-tier subscription :warning:
+> [!WARNING] 
+> As of 2022, CyVerse has implemented a [Subscription sytem](https://cyverse.org/subscribe); However, as part of the University of Arizona, students, faculty and staff can freely access CyVerse at the equivalent of the Pro-tier subscription
 
-> :warning: For your best experience, we suggest creating a CyVerse account at https://user.cyverse.org/ :warning:
+> [!WARNING]
+> For your best experience, we suggest creating a CyVerse account at https://user.cyverse.org/ :warning:
 
 ### Accessing the CyVerse Discovery Environment
 
-> :fire: login to the Discovery Environemt at https://de.cyverse.org/ and click the top right Log In button! :fire:
+> [!TIP] 
+> login to the Discovery Environemt at https://de.cyverse.org/ and click the top right Log In button!
 
 One of CyVerse's main strengths is its [Discovery Environemt](https://de.cyverse.org/): a platform where users can launch Apps, view past and current Analyses, carry out Data Management and view avalable resources.
 
@@ -392,5 +402,46 @@ Newcomers are encouraged to use any of the following methods:
 - [GoCommands](https://learning.cyverse.org/ds/gocommands/): if you are versed with the Command Line, GoCommands are an in-house system for moving data as it is quicker than other methods and presents a number of additional options implementable in pipelines and automation. 
 
 ### Running Applications and Resource Managenent
+
+Apps on CyVerse are accessible in the Apps tab on the left hand side menu. CyVerse supports a number of popular Apps such as Jupyter, RStudio, VSCode, Remote Desktops and a CLI. 
+
+#### Launching and terminating an App
+
+<p align="center">
+    <img src="https://learning.cyverse.org/assets/de/de_apps_screen.png" width="750">
+</p>
+
+In order to launch an App, go to the App page in the Discovery Environment.
+
+1. Select the App you want to launch by clicking on the name; This is going to open the App launch page/process.
+2. Select the version, (if needed) the output folder, and give the Analysis a name and a comment. Click Next.
+3. If the analysis is an executable, fill and give any required optional fields.
+4. Click Submit. The page is going to turn from the App launch to Analysis.
+
+From here on, you can access your analysis from the Analyes menu tab. Here you can go to the runnig App, share, or Terminate your analysis (by hitting the :x: button).
+
+> [!TIP] 
+> Terminating Analyses will save you compute hours!!
+
+<p align="center">
+    <img src="https://learning.cyverse.org/assets/de/menu_items/terminate_analyses.png" width="750">
+</p>
+
+#### Bring your own App
+
+Users are welcome to bring their own Apps: Apps on CyVerse are [Containerized Images](https://www.docker.com/resources/what-container/) which have been implemented into CyVerse through an ingestion process:
+
+1. User creates or obtains a container for a specific software. Containers are available at popular repositories like [DockerHub](https://hub.docker.com/) or [Quay.io](https://quay.io/).
+2. Said Container is then made into a Tool on CyVerse, a process that allows to specify which [ports](https://en.wikipedia.org/wiki/Port_(computer_networking)) the software needs to be open, set [UID](https://en.wikipedia.org/wiki/User_identifier), set a different [Entrypoint](https://docs.docker.com/reference/dockerfile/#entrypoint) than the one specified in the Dockerfile, and other options.
+3. A Tool is then turned into an App, which adds the ability to set executable [flag/options](https://unix.stackexchange.com/questions/285575/whats-the-difference-between-a-flag-an-option-and-an-argument), versions, and ultimately is used to execute the software at scale.
+
+> [!NOTE]
+> Understandably, this process is not as simplistic as the 3 points above make it sound. In fact, the ingestion process (Docker container > Tool > App) is described in more details here: https://learning.cyverse.org/de/create_apps/#building-an-app-for-your-tool
+>
+> Additionally, creating a Docker container is not straightforward. Here is some documentation that can help you understand and create your own Docker container:
+> - CyVerse's own FOSS content on Containers: [running containers](https://foss.cyverse.org/07_reproducibility_II/) and [building containers](https://foss.cyverse.org/08_reproducibility_III/)
+> - [Docker documentation on containerization](https://docs.docker.com/get-started/workshop/02_our_app/)
+> - [Docker documentation on running containers](https://docs.docker.com/engine/containers/run/)
+> - [Devopscube article on building Docker images](https://devopscube.com/build-docker-image/) (great introductory article showcasing many moving pieces concerning containerization)
 
 ### Sharing Data and Apps
