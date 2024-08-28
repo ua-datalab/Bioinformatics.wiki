@@ -445,3 +445,60 @@ Users are welcome to bring their own Apps: Apps on CyVerse are [Containerized Im
 > - [Devopscube article on building Docker images](https://devopscube.com/build-docker-image/) (great introductory article showcasing many moving pieces concerning containerization)
 
 ### Sharing Data and Apps
+
+Sharing data and Apps with your coworkers can be done using the **Share** function. One can select multiple files (and/or analyses), and click the Share button. This will prompt a small window to open, where the user needs to type the ***exact*** username of the target coworker(s).
+
+Once the usernames are added, users will be able to choose the permission level:
+
+| Permission level | Read | Download/Save | Metadata | Rename | Move | Delete |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Read | X | X | View |			
+| Write | X | X | Add/Edit |			
+| Own | X | X | Add/Edit | X | X | X |
+
+> [!TIP]
+> These are similar to [standard file system permissions](https://en.wikipedia.org/wiki/File-system_permissions), where:
+> - Read: allows to read (open/access) the file/folder 
+> - Write: allows to modify a file/folder   
+> - Own: allows to modify the file/folder and share it with others
+
+#### Teams
+
+<p align="center">
+    <img src="https://learning.cyverse.org/assets/de/teams_01.png" width="750">
+</p>
+
+As adding each coworker can get tedious, CyVerse allows the creation of <img src="https://learning.cyverse.org/assets/de/menu_items/teamsIcon.svg" width="15"> **Teams**, accessible through the left side menu.
+
+The <img src="https://learning.cyverse.org/assets/de/menu_items/teamsIcon.svg" width="15"> Teams feature allows you to create, organize, and join public or private groups of collaborators, with the goal of enabling a simpler method to share Apps, Tools and data with collaborators.
+
+On the team Teams page, users are able to:
+
+- See all public teams and teams one is part of (top left drop down menu **All Teams**)
+- Create a team (top right Team icon)
+
+When creating a Team, one can add as many collaborators as needed and adding a name to the Team.
+
+> [!TIP]
+> **REMEMBER TO SAVE BEFORE LEAVING THE TEAMS CREATION PAGE.**
+
+Once finished creating the Team, one can share a file/folder/analysis with the Team instead of each collaborator one by one, thus simplifying the sharing process.
+
+---
+
+## Other Resources: JetStream2
+
+<p align="center">
+    <img src="https://docs.jetstream-cloud.org/images/JS2-Logo-Transparent.png" width="350">
+</p>
+
+Jetstream2 (JS2) is a user-friendly cloud computing environment for researchers and educators running on [OpenStack](https://www.openstack.org/) and featuring [Exosphere](https://docs.jetstream-cloud.org/ui/exo/exo/) as the primary user interface. It is designed to provide both infrastructure for gateways and other “always on” services as well as giving researchers access to interactive computing and data analysis resources on demand.
+
+JetStream2 is an incredibly powerful resource, that researchers and users can access by submitting a small proposal to [ACCESS](https://access-ci.org/). There are further tiers, however for a smaller research group, the lowest tier is sufficient.
+
+With JetStream2, users can access a variety of powrful CPU nodes, GPU nodes, high memory RAM and large storage nodes. On these nodes, JS2 supports Ubuntu Desktops, JupyterLabs, RStudio, and various Virtual Machine deployments.
+
+Read more on JetStream2 [here](https://docs.jetstream-cloud.org/).
+
+---
+---
