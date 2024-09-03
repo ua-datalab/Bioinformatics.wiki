@@ -27,7 +27,7 @@ Enthusiasm for learning new computational skills | A strong interest in learning
 
 ### Workshop Program 
 
-Time: Tuesdays @3PM (Virtual: Zoom link)
+Time: Tuesdays @3PM (for Zoom link/in person information, please sign up at the [U of A Data Science Institute DataLab website](https://datascience.arizona.edu/education/uarizona-data-lab))
 
 | Date | Title | Topic | Description | Instructors | Links |
 | :--: | :-- | :-- | :-- | :-- | :--|
