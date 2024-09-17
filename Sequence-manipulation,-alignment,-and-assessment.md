@@ -94,6 +94,7 @@ In order to get things started:
         - SRR13970434.fastq  
         - SRR13970435.fastq  
         - SRR13970436.fastq
+    - The compiled reads in sam format (`output.sam`)
     - The Jupyter Notebook you can use to replicate the workshop.
     - The R script we will use for the last part of the workshop.
 
