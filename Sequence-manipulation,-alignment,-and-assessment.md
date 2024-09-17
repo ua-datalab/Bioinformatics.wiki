@@ -257,9 +257,11 @@ In this step, learners will learn how to use featureCounts to assign aligned rea
 > [!NOTE]
 > **File formats: GFF vs GTF**
 > Common feature annotations are found in 2 formats: GFF and GTF. Both files contain tabular information with 9 columns: chromosome, source, feature, start, end, score, strand, frame, attributes.
+> 
 > GFF:
 > - General Feature Format
 > - Describes any genomic feature
+>
 > GTF:
 > - Gene Transfer Format
 > - Contains only gene annotation 
