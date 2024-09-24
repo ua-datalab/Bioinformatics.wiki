@@ -3,12 +3,11 @@
 <br>
 <br>
 <p align="center">
-    <img src="https://workflows.community/images/stories/nextflow-story.png" width="650">
+    <img src="https://raw.githubusercontent.com/nf-core/nanoseq/3.1.0/docs/images/nanoseq_subwaymap_v3.1.png" width="650">
 </p>
 <br>
 
-Image credits: [Workflows community's article by Paolo di Tommaso (NextFlow creator)](https://workflows.community/images/stories/nextflow-story.png).
-
+Image credits: [nf-core/nanoseq](https://nf-co.re/nanoseq/3.1.0/)
 
 ---
 
