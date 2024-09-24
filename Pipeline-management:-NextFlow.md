@@ -1,5 +1,10 @@
 # Using Nextflow for Streamlining Bioscience Analysis Pipelines
-
+<br>
+<br>
+<p align="center">
+    <img src="https://www.nextflow.io/img/nextflow.svg" width="450">
+</p>
+<br>
 <br>
 <br>
 <p align="center">
