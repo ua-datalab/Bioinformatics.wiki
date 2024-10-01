@@ -3,11 +3,11 @@
 <br>
 <br>
 <p align="center">
-    <img src="https://genomics.ed.ac.uk/wp-content/uploads/2024/08/snakemake_logo.png" width="650">
+    <img src="hhttps://upload.wikimedia.org/wikipedia/commons/c/c7/Snakemake_logo_dark.png" width="650">
 </p>
 <br>
 
-Image credits: [Snakemake logo from the University of Edinburgh's Snakemake workshop](https://genomics.ed.ac.uk/event/snakemake/).
+Image credits: [wikimedia](https://commons.wikimedia.org/wiki/File:Snakemake_logo_dark.png).
 
 
 ---
