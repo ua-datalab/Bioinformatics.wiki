@@ -44,7 +44,7 @@ Image credits: [wikimedia](https://commons.wikimedia.org/wiki/File:Snakemake_log
 Welcome to the Snakemake workshop! In this session, we'll explore how Snakemake streamlines the process of creating reproducible and scalable bioinformatics workflows. You'll learn about essential concepts such as rules, dependencies, and directed acyclic graphs (DAGs) that structure your analyses.
 
 > [!IMPORTANT]
-> This workshop uses is an adaptation of the [official Snakemake basics tutorial](https://snakemake.readthedocs.io/en/stable/tutorial/basics.html). **This workshop is created to cover the basics, there is a lot more to learn on Snakemake. 
+> This workshop uses is an adaptation of the [official Snakemake basics tutorial](https://snakemake.readthedocs.io/en/stable/tutorial/basics.html). **This workshop is created to cover the basics, there is a lot more to learn on Snakemake.** 
 
 > [!NOTE]
 > **Overview of Pipeline**
