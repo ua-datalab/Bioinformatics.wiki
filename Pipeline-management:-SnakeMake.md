@@ -3,7 +3,7 @@
 <br>
 <br>
 <p align="center">
-    <img src="hhttps://upload.wikimedia.org/wikipedia/commons/c/c7/Snakemake_logo_dark.png" width="650">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Snakemake_logo_dark.png" width="650">
 </p>
 <br>
 
