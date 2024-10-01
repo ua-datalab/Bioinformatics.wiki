@@ -87,6 +87,8 @@ In order to get things started:
     cd snakemake-tutorial-data
     ```
 
+In case you cannot use CyVerse, you can run this code on [GitPod](https://www.gitpod.io/), directly from the [Repository](https://github.com/CosiMichele/snakemake-tutorial-data).
+
 You are now ready for the workshop!
 
 ---
