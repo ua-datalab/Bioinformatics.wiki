@@ -157,9 +157,9 @@ When scientists want to share their findings, they often use visuals like graphs
 
 <details>
 
-<summary>PCA R Markdown Example</summary>
+<summary>Visualization Examples</summary>
 
-#### PCA with the penguins dataset 
+#### 1. PCA with the penguins dataset 
 
 Here we will replicate Allison Horst Palmer Penguins PCA](https://allisonhorst.github.io/palmerpenguins/articles/pca.html)
 
@@ -468,7 +468,7 @@ Reminder:
 
 ***
 
-### Heatmaps R Script Example
+### 2. Heatmaps R Script Example
 
 ```
 # install the package if you do not have it.
