@@ -69,6 +69,8 @@ This showcases heatmap creation:
 * [ggplot2: Elegant Graphics for Data Analysis](https://ggplot2-book.org)
 
 <!--
+... not including Python section ...
+
 ### Python
 
 Here's a detailed breakdown of the key concepts related to using Python libraries Matplotlib and Seaborn for data visualization:
@@ -123,7 +125,15 @@ Publication-quality: When preparing visuals for scientific papers or presentatio
 
 ***
 
+<details>
+
+<summary>PCA R Markdown Example</summary>
+
 ### PCA with the penguins dataset 
+
+Here we will replicate Allison Horst Palmer Penguins PCA](https://allisonhorst.github.io/palmerpenguins/articles/pca.html)
+
+([R Markdown source file](https://github.com/allisonhorst/palmerpenguins/blob/main/vignettes/pca.Rmd))
 
 ```
 ---
@@ -409,9 +419,11 @@ ggplot(data = penguins, aes(x = bill_depth_mm)) +
 
 ## Summary
 
-So, Gentoos appear to just be giants, compared to the Adelie and Chinstrap penguins. While Adelie and Chinstraps are similar size-wise as measured by flipper length and body mass, Chinstraps seem to have longer bills and Adelie penguins have stubbier bills (a pug-gein, if you will?). And Gentoos, despite being large overall, have flatter bills than either of the other two species. Reminder:
+So, Gentoos appear to just be giants, compared to the Adelie and Chinstrap penguins. While Adelie and Chinstraps are similar size-wise as measured by flipper length and body mass, Chinstraps seem to have longer bills and Adelie penguins have stubbier bills (a pug-gein, if you will?). And Gentoos, despite being large overall, have flatter bills than either of the other two species. 
 
-<img src="[culmen_depth.png](https://github.com/allisonhorst/palmerpenguins/blob/main/man/figures/culmen_depth.png)" width="40%"/>
+Reminder:
+
+<img src="https://github.com/allisonhorst/palmerpenguins/blob/main/man/figures/culmen_depth.png" width="40%"/>
 
 ## References and other resources
 
@@ -420,3 +432,4 @@ So, Gentoos appear to just be giants, compared to the Adelie and Chinstrap pengu
 -   Julia Silge's [PCA and UMAP with tidymodels and #TidyTuesday cocktail recipes](https://juliasilge.com/blog/cocktail-recipes-umap/)
 
 ```
+</details>
