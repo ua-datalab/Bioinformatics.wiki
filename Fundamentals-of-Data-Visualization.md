@@ -48,6 +48,15 @@ Explore more sophisticated visualization techniques:
 * [Interactive Heatmaps](https://bioconductor.org/packages/release/bioc/vignettes/InteractiveComplexHeatmap/inst/doc/InteractiveComplexHeatmap.html): Use color intensity to represent data. For example, showing a store's busiest days of the week with darker colors indicating higher activity.
 * [Volcano Plots](https://bioconductor.org/packages/release/bioc/vignettes/EnhancedVolcano/inst/doc/EnhancedVolcano.html): Common in scientific research, especially gene expression studies, to display relationships between two variables.
 
+#### Ggplot2 basic references
+
+* [Cookbook for R](http://www.cookbook-r.com/Graphs/)
+* [ggplot2 documentation](https://ggplot2.tidyverse.org)
+* [ggplot2: Elegant Graphics for Data Analysis](https://ggplot2-book.org)
+
+
+<!---
+
 ##### Example: PCA Plot of Gene Expression Data:
 This demonstrates PCA application to gene data:
 
@@ -62,11 +71,8 @@ This showcases heatmap creation:
 2. Create Heatmap using ggplot: Employ ggplot2 to generate a heatmap illustrating gene behavior under different conditions.
 3. Customize Heatmap: Adjust colors to represent gene activity levels, group similar genes (clustering), and add explanatory annotations.
 
-#### Ggplot2 basic references
+-->
 
-* [Cookbook for R](http://www.cookbook-r.com/Graphs/)
-* [ggplot2 documentation](https://ggplot2.tidyverse.org)
-* [ggplot2: Elegant Graphics for Data Analysis](https://ggplot2-book.org)
 
 <!--
 ... not including Python section ...
@@ -432,4 +438,5 @@ Reminder:
 -   Julia Silge's [PCA and UMAP with tidymodels and #TidyTuesday cocktail recipes](https://juliasilge.com/blog/cocktail-recipes-umap/)
 
 ```
+
 </details>
