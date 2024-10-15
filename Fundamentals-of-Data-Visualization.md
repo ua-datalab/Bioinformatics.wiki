@@ -4,27 +4,27 @@
 
 ***
 
-Data visualization is the art of presenting information through visual representations like graphs and charts. It simplifies complex data, making it more accessible and understandable. Here's a detailed breakdown of the key aspects:
+[Data visualization](https://en.wikipedia.org/wiki/Data_and_information_visualization) is the art of presenting information through visual representations like graphs and charts. It simplifies complex data, making it more accessible and understandable. Here's a detailed breakdown of the key aspects:
 
-Importance in Scientific Research: Visualization plays a crucial role in science by helping researchers identify patterns and trends in their data. For instance, climate scientists can use graphs to illustrate temperature changes over time, making the impact of climate change more comprehensible to a broader audience.
+* **Importance in Scientific Research**: Visualization plays a crucial role in science by helping researchers identify patterns and trends in their data. For instance, climate scientists can use graphs to illustrate temperature changes over time, making the impact of climate change more comprehensible to a broader audience.
 
-Key Principles: When creating visualizations, three fundamental rules apply. First, clarity is paramount—the visual should be easily interpretable. Second, accuracy is essential—data must be represented truthfully. Third, simplicity is beneficial—too much information can overwhelm the viewer. Think of it as creating a map: an effective map guides you without unnecessary distractions.
+* **Key Principles**: When creating visualizations, three fundamental rules apply. First, clarity is paramount—the visual should be easily interpretable. Second, accuracy is essential—data must be represented truthfully. Third, simplicity is beneficial—too much information can overwhelm the viewer. Think of it as creating a map: an effective map guides you without unnecessary distractions.
 
-Common Use Cases: Data visualization finds applications across various fields. In business, companies employ charts to illustrate sales trends. In healthcare, doctors utilize graphs to monitor patient recovery rates. In education, teachers leverage visual aids to elucidate complex subjects.
+* **Common Use Cases**: Data visualization finds applications across various fields. In business, companies employ charts to illustrate sales trends. In healthcare, doctors utilize graphs to monitor patient recovery rates. In education, teachers leverage visual aids to elucidate complex subjects.
 
-Introduction to RStudio and Python: RStudio and Python are powerful tools for creating data visualizations. RStudio is a dedicated environment for the R programming language, while Python is a versatile, widely-used programming language. Both offer environments where users can write code and immediately see results.
+* **Introduction to RStudio and Python**: RStudio and Python are powerful tools for creating data visualizations. RStudio is a dedicated environment for the R programming language, while Python is a versatile, widely-used programming language. Both offer environments where users can write code and immediately see results.
 
-Basic Setup: To begin using RStudio, you need to download and install it on your computer. For Python, platforms like Anaconda provide a user-friendly way to manage Python and its associated libraries.
+* **Basic Setup**: To begin using RStudio, you need to download and install it on your computer. For Python, platforms like Anaconda provide a user-friendly way to manage Python and its associated libraries.
 
-Common Libraries: Libraries are pre-written code collections that facilitate specific tasks. In R, ggplot2 is a popular library for creating graphs. Python users often turn to Matplotlib and Seaborn. These libraries offer functions that streamline the creation of visually appealing and informative visualizations.
+* **Common Libraries**: Libraries are pre-written code collections that facilitate specific tasks. In R, ggplot2 is a popular library for creating graphs. Python users often turn to Matplotlib and Seaborn. These libraries offer functions that streamline the creation of visually appealing and informative visualizations.
 
-Data Preparation: Before visualization, data preparation is essential. This process involves getting your data ready for analysis and presentation.
+* **Data Preparation**: Before visualization, data preparation is essential. This process involves getting your data ready for analysis and presentation.
 
-Importing Data: This initial step involves bringing data into your program. You might have a file containing numbers and text that you want to analyze.
+* **Importing Data**: This initial step involves bringing data into your program. You might have a file containing numbers and text that you want to analyze.
 
-Cleaning Data: Data often contains errors or missing information. Cleaning involves addressing these issues. For example, correcting an incorrectly entered number ensures the accuracy of your analysis.
+* **Cleaning Data**: Data often contains errors or missing information. Cleaning involves addressing these issues. For example, correcting an incorrectly entered number ensures the accuracy of your analysis.
 
-Tidying Data: Tidying involves organizing data in a way that facilitates easy manipulation. This might include grouping similar information or ensuring each data point is appropriately placed. It's akin to organizing a closet—everything should be in its designated spot for easy access.
+* **Tidying Data**: Tidying involves organizing data in a way that facilitates easy manipulation. This might include grouping similar information or ensuring each data point is appropriately placed. It's akin to organizing a closet—everything should be in its designated spot for easy access.
 
 ***
 
@@ -32,34 +32,34 @@ Tidying Data: Tidying involves organizing data in a way that facilitates easy ma
 
 RStudio is a powerful tool for working with data using the R programming language. ggplot2, an R package, simplifies the creation of various graphs and plots. Let's break down the key points mentioned in the research text:
 
-Basic Plotting:
+#### Basic Plotting:
 This section covers fundamental graph types:
-• Scatter Plots: Illustrate relationships between two variables. Picture a graph with height on one axis and weight on the other, each point representing an individual.
-• Line Plots: Connect data points with lines, ideal for showing trends over time—like a plant's growth week by week.
-• Bar Plots: Use bars to represent quantities. For instance, displaying the sales of different fruits in a store.
-• Histograms: Visualize data distribution. Imagine grouping people into age ranges (0-10 years, 11-20 years, etc.) and counting how many fall into each category.
+* Scatter Plots: Illustrate relationships between two variables. Picture a graph with height on one axis and weight on the other, each point representing an individual.
+* Line Plots: Connect data points with lines, ideal for showing trends over time—like a plant's growth week by week.
+* Bar Plots: Use bars to represent quantities. For instance, displaying the sales of different fruits in a store.
+* Histograms: Visualize data distribution. Imagine grouping people into age ranges (0-10 years, 11-20 years, etc.) and counting how many fall into each category.
 
-Customization:
+#### Customization:
 Enhance your plots for better comprehension:
-• Titles: Summarize the graph's content, e.g., "Fruit Sales in January."
-• Labels: Name the axes. For example, "Fruits" on the x-axis and "Number Sold" on the y-axis.
-• Legends: Explain what different colors or shapes represent. If red bars signify apples and blue ones bananas, the legend clarifies this.
-• Themes: Modify the plot's overall appearance, adjusting color schemes or typography.
+* Titles: Summarize the graph's content, e.g., "Fruit Sales in January."
+* Labels: Name the axes. For example, "Fruits" on the x-axis and "Number Sold" on the y-axis.
+* Legends: Explain what different colors or shapes represent. If red bars signify apples and blue ones bananas, the legend clarifies this.
+* Themes: Modify the plot's overall appearance, adjusting color schemes or typography.
 
-Advanced Plotting:
+#### Advanced Plotting:
 Explore more sophisticated visualization techniques:
-• Principal Component Analysis (PCA): A method to simplify complex data. Consider having extensive information about fruits (color, size, taste); PCA identifies and displays the most crucial features.
-• Heatmaps: Use color intensity to represent data. For example, showing a store's busiest days of the week with darker colors indicating higher activity.
-• Volcano Plots: Common in scientific research, especially gene expression studies, to display relationships between two variables.
+* Principal Component Analysis (PCA): A method to simplify complex data. Consider having extensive information about fruits (color, size, taste); PCA identifies and displays the most crucial features.
+* Heatmaps: Use color intensity to represent data. For example, showing a store's busiest days of the week with darker colors indicating higher activity.
+* Volcano Plots: Common in scientific research, especially gene expression studies, to display relationships between two variables.
 
-Example: PCA Plot of Gene Expression Data:
+##### Example: PCA Plot of Gene Expression Data:
 This demonstrates PCA application to gene data:
 
 1. Import Gene Expression Data: Load data into RStudio, typically showing gene activity under various conditions.
 2. Perform PCA using prcomp: Apply the "prcomp" function to reduce data complexity.
 3. Visualize PCA using ggplot: Create a plot to display PCA results with ggplot2.
 
-Example: Heatmap of Gene Expression Data:
+##### Example: Heatmap of Gene Expression Data:
 This showcases heatmap creation:
 
 1. Import Gene Expression Data: Begin by loading your dataset.
