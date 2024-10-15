@@ -72,10 +72,13 @@ Explore more sophisticated visualization techniques:
 
 #### Ggplot2 basic references
 
-* [Cookbook for R](http://www.cookbook-r.com/Graphs/)
+* [Cookbook for R](http://www.cookbook-r.com/)
 * [ggplot2 documentation](https://ggplot2.tidyverse.org)
-* [ggplot2: Elegant Graphics for Data Analysis](https://ggplot2-book.org)
-
+* [ggplot2: Elegant Graphics for Data Analysis](https://ggplot2-book.org). [Hadley Wickham](http://hadley.nz/), [Danielle Navarro](https://djnavarro.net/), and [Thomas Lin Pedersen](https://www.data-imaginist.com/).
+* [R for Data Science](https://r4ds.hadley.nz/). Hadley Wickham, Mine Çetinkaya-Rundel, and Garrett Grolemund.
+* [R Graphics Cookbook](https://r-graphics.org/). Winston Chang.
+* [Best Practices for Data Visualization](https://royal-statistical-society.github.io/datavisguide/). Royal Statistical Society.
+* [R Programming Learning Resources](https://github.com/ua-data7/LearningResources/wiki/R-Programming-Language)
 
 <!---
 
