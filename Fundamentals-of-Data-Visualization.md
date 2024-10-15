@@ -4,53 +4,49 @@
 
 ***
 
-[Data visualization](https://en.wikipedia.org/wiki/Data_and_information_visualization) is the art of presenting information through visual representations like graphs and charts. It simplifies complex data, making it more accessible and understandable. Here's a detailed breakdown of the key aspects:
+[Data visualization](https://en.wikipedia.org/wiki/Data_and_information_visualization) transforms complex information into easily understandable visual formats like graphs and charts. 
 
-* **Importance in Scientific Research**: Visualization plays a crucial role in science by helping researchers identify patterns and trends in their data. For instance, climate scientists can use graphs to illustrate temperature changes over time, making the impact of climate change more comprehensible to a broader audience.
+Key aspects include:
 
-* **Key Principles**: When creating visualizations, three fundamental rules apply. First, clarity is paramount—the visual should be easily interpretable. Second, accuracy is essential—data must be represented truthfully. Third, simplicity is beneficial—too much information can overwhelm the viewer. Think of it as creating a map: an effective map guides you without unnecessary distractions.
+* **Scientific Research**: Helps identify patterns and trends. For example, climate scientists use graphs to show temperature changes over time.
 
-* **Common Use Cases**: Data visualization finds applications across various fields. In business, companies employ charts to illustrate sales trends. In healthcare, doctors utilize graphs to monitor patient recovery rates. In education, teachers leverage visual aids to elucidate complex subjects.
+* **Key Principles**: Clarity (easily interpretable), accuracy (truthful representation), and simplicity (avoid overwhelming viewers).
 
-* **Introduction to RStudio and Python**: RStudio and Python are powerful tools for creating data visualizations. RStudio is a dedicated environment for the R programming language, while Python is a versatile, widely-used programming language. Both offer environments where users can write code and immediately see results.
 
-* **Basic Setup**: To begin using RStudio, you need to download and install it on your computer. For Python, platforms like Anaconda provide a user-friendly way to manage Python and its associated libraries.
+* **Tools**: [RStudio](https://en.wikipedia.org/wiki/RStudio) ([R language](https://en.wikipedia.org/wiki/R_(programming_language))) and [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) offer powerful visualization capabilities. Common libraries include [ggplot2 (R)](https://ggplot2.tidyverse.org), [Matplotlib](https://matplotlib.org), and [Seaborn](https://seaborn.pydata.org) (Python).
 
-* **Common Libraries**: Libraries are pre-written code collections that facilitate specific tasks. In R, ggplot2 is a popular library for creating graphs. Python users often turn to Matplotlib and Seaborn. These libraries offer functions that streamline the creation of visually appealing and informative visualizations.
-
-* **Data Preparation**: Before visualization, data preparation is essential. This process involves getting your data ready for analysis and presentation.
-
-* **Importing Data**: This initial step involves bringing data into your program. You might have a file containing numbers and text that you want to analyze.
-
-* **Cleaning Data**: Data often contains errors or missing information. Cleaning involves addressing these issues. For example, correcting an incorrectly entered number ensures the accuracy of your analysis.
-
-* **Tidying Data**: Tidying involves organizing data in a way that facilitates easy manipulation. This might include grouping similar information or ensuring each data point is appropriately placed. It's akin to organizing a closet—everything should be in its designated spot for easy access.
+* **Data Preparation**: Essential steps include importing data, cleaning (addressing errors), and tidying (organizing for easy manipulation).
 
 ***
 
 ### RStudio
 
-RStudio is a powerful tool for working with data using the R programming language. ggplot2, an R package, simplifies the creation of various graphs and plots. Let's break down the key points mentioned in the research text:
+[RStudio](https://posit.cloud) is a powerful tool for working with data using the R programming language. [ggplot2](https://ggplot2.tidyverse.org), an R package, simplifies the creation of various graphs and plots. 
+
+Let's break down the key points mentioned in the research text:
 
 #### Basic Plotting:
 This section covers fundamental graph types:
-* Scatter Plots: Illustrate relationships between two variables. Picture a graph with height on one axis and weight on the other, each point representing an individual.
-* Line Plots: Connect data points with lines, ideal for showing trends over time—like a plant's growth week by week.
-* Bar Plots: Use bars to represent quantities. For instance, displaying the sales of different fruits in a store.
-* Histograms: Visualize data distribution. Imagine grouping people into age ranges (0-10 years, 11-20 years, etc.) and counting how many fall into each category.
+* [Scatter Plots](http://www.cookbook-r.com/Graphs/Scatterplots_(ggplot2)/): Illustrate relationships between two variables. Picture a graph with height on one axis and weight on the other, each point representing an individual.
+* [Line Plots](http://www.cookbook-r.com/Graphs/Bar_and_line_graphs_(ggplot2)/): Connect data points with lines, ideal for showing trends over time—like a plant's growth week by week.
+* [Bar Plots](http://www.cookbook-r.com/Graphs/Bar_and_line_graphs_(ggplot2)/): Use bars to represent quantities. For instance, displaying the sales of different fruits in a store.
+* [Boxplots](http://www.cookbook-r.com/Graphs/Box_plot/): Visualize the basic data distribution, median, quartiles.
+* [Histograms](http://www.cookbook-r.com/Graphs/Plotting_distributions_(ggplot2)/): Visualize data distribution. Imagine grouping people into age ranges (0-10 years, 11-20 years, etc.) and counting how many fall into each category.
+* [and much more](https://exts.ggplot2.tidyverse.org/gallery/)...
 
 #### Customization:
+
 Enhance your plots for better comprehension:
-* Titles: Summarize the graph's content, e.g., "Fruit Sales in January."
-* Labels: Name the axes. For example, "Fruits" on the x-axis and "Number Sold" on the y-axis.
-* Legends: Explain what different colors or shapes represent. If red bars signify apples and blue ones bananas, the legend clarifies this.
-* Themes: Modify the plot's overall appearance, adjusting color schemes or typography.
+* [Titles](https://ggplot2-book.org/annotations.html#sec-titles): Summarize the graph's content, e.g., "Fruit Sales in January."
+* [Labels](https://ggplot2-book.org/annotations#sec-text-labels): Name the axes. For example, "Fruits" on the x-axis and "Number Sold" on the y-axis.
+* [Legends](https://ggplot2-book.org/scales-colour.html#sec-legend-layout): Explain what different colors or shapes represent. If red bars signify apples and blue ones bananas, the legend clarifies this.
+* [Themes](https://ggplot2-book.org/themes): Modify the plot's overall appearance, adjusting color schemes or typography.
 
 #### Advanced Plotting:
 Explore more sophisticated visualization techniques:
-* Principal Component Analysis (PCA): A method to simplify complex data. Consider having extensive information about fruits (color, size, taste); PCA identifies and displays the most crucial features.
-* Heatmaps: Use color intensity to represent data. For example, showing a store's busiest days of the week with darker colors indicating higher activity.
-* Volcano Plots: Common in scientific research, especially gene expression studies, to display relationships between two variables.
+* [Principal Component Analysis (PCA)](https://bioconductor.org/packages/release/bioc/vignettes/PCAtools/inst/doc/PCAtools.html): A method to simplify complex data. Consider having extensive information about fruits (color, size, taste); PCA identifies and displays the most crucial features.
+* [Interactive Heatmaps](https://bioconductor.org/packages/release/bioc/vignettes/InteractiveComplexHeatmap/inst/doc/InteractiveComplexHeatmap.html): Use color intensity to represent data. For example, showing a store's busiest days of the week with darker colors indicating higher activity.
+* [Volcano Plots](https://bioconductor.org/packages/release/bioc/vignettes/EnhancedVolcano/inst/doc/EnhancedVolcano.html): Common in scientific research, especially gene expression studies, to display relationships between two variables.
 
 ##### Example: PCA Plot of Gene Expression Data:
 This demonstrates PCA application to gene data:
@@ -65,6 +61,12 @@ This showcases heatmap creation:
 1. Import Gene Expression Data: Begin by loading your dataset.
 2. Create Heatmap using ggplot: Employ ggplot2 to generate a heatmap illustrating gene behavior under different conditions.
 3. Customize Heatmap: Adjust colors to represent gene activity levels, group similar genes (clustering), and add explanatory annotations.
+
+#### Ggplot2 basic references
+
+* [Cookbook for R](http://www.cookbook-r.com/Graphs/)
+* [ggplot2 documentation](https://ggplot2.tidyverse.org)
+* [ggplot2: Elegant Graphics for Data Analysis](https://ggplot2-book.org)
 
 ### Python
 
@@ -117,3 +119,298 @@ Consistency: Using the same style and format in all visuals helps people underst
 
 Publication-quality: When preparing visuals for scientific papers or presentations, they need to look professional. This means making sure they are high-quality and easy to read. Think of it like preparing a nice meal for guests; you want it to look good and taste great. Using clear fonts, appropriate sizes, and good resolution helps make your visuals stand out and be taken seriously.
 
+***
+
+```
+---
+title: "PCA with penguins and recipes"
+---
+
+```{r, include = FALSE}
+install.packages("palmerpenguins")
+knitr::opts_chunk$set(
+  comment = "#>",
+  warning = FALSE,
+  message = FALSE,
+  eval = FALSE,
+  out.width = "100%"
+)
+library(palmerpenguins)
+library(recipes)
+library(tidyr)
+library(dplyr)
+library(ggplot2)
+theme_set(theme_minimal())
+```
+
+You'll need these packages to follow along with the code in this article locally:
+
+```{r setup, message=FALSE, warning=FALSE}
+install.packages("corrr")
+install.packages("GGally")
+install.packages("tidytext")
+
+library(palmerpenguins)
+library(corrr)
+library(GGally)
+library(recipes)
+library(tidytext)
+library(dplyr)
+library(tidyr)
+library(ggplot2)
+theme_set(theme_minimal())
+```
+
+## Correlation matrix
+
+The `palmerpenguins::penguins` data contains several size measurement variables that are correlated. Let's take a look at the correlation matrix with the [corrr package](https://corrr.tidymodels.org/) and the `corrr::correlate()` function:
+
+```{r corrr}
+library(corrr)
+penguins_corr <- penguins %>%
+  dplyr::select(body_mass_g, ends_with("_mm")) %>%
+  correlate() %>%
+  rearrange()
+penguins_corr
+```
+
+```         
+#> # A tibble: 4 x 5
+#>   rowname           flipper_length_mm body_mass_g bill_length_mm bill_depth_mm
+#>   <chr>                         <dbl>       <dbl>          <dbl>         <dbl>
+#> 1 flipper_length_mm            NA           0.871          0.656        -0.584
+#> 2 body_mass_g                   0.871      NA              0.595        -0.472
+#> 3 bill_length_mm                0.656       0.595         NA            -0.235
+#> 4 bill_depth_mm                -0.584      -0.472         -0.235        NA  
+```
+
+Body mass and flipper length appear highly correlated, but neither of the bill variables appears to be as highly correlated with any other variables.
+
+## Pairwise plot matrix
+
+We can visualize these correlations with the [GGally package](https://ggobi.github.io/ggally/). The function we'll use is called [`GGally::ggpairs()`](https://ggobi.github.io/ggally/articles/ggpairs.html).
+
+```{r penguin-pairs}
+penguins %>%
+  select(species, body_mass_g, ends_with("_mm")) %>% 
+  GGally::ggpairs(aes(color = species),
+          columns = c("flipper_length_mm", "body_mass_g", 
+                      "bill_length_mm", "bill_depth_mm")) +
+  scale_colour_manual(values = c("darkorange","purple","cyan4")) +
+  scale_fill_manual(values = c("darkorange","purple","cyan4"))
+```
+
+```{r include=FALSE}
+Yesggsave("vignettes/articles/figs/penguin-pairs.png", width = 8)
+```
+
+```{r eval=TRUE, echo=FALSE}
+knitr::include_graphics("vignettes/articles/figs/penguin-pairs.png")
+```
+
+## Principal component analysis (PCA)
+
+We'll use the [recipes](https://recipes.tidymodels.org) package from [tidymodels](https://www.tidymodels.org) to perform a [principal component analysis (PCA)](https://en.wikipedia.org/wiki/Principal_component_analysis).
+
+First, we'll also use a few recipe steps to preprocess the data for PCA; namely, we need to:
+
+-   remove any `NA` values,
+-   center all predictors, and
+-   scale all predictors.
+
+If you've never used the recipes package before, try [this article](https://www.tidymodels.org/start/recipes/) to get started.
+
+```{r penguin-recipe, eval=TRUE}
+library(recipes)
+penguin_recipe <-
+  recipe(~., data = penguins) %>% 
+  update_role(species, island, sex, year, new_role = "id") %>% 
+  step_naomit(all_predictors()) %>% 
+  step_normalize(all_predictors()) %>%
+  step_pca(all_predictors(), id = "pca") %>% 
+  prep()
+
+penguin_pca <- 
+  penguin_recipe %>% 
+  tidy(id = "pca") 
+
+penguin_pca
+```
+
+The `value` column here is the loading. For each component, the `value` tells us the linear combination of weights for each variable that contributes to that component.
+
+This output is a tidy version of this using `stats::prcomp()`:
+
+```{r prcomp, eval=TRUE}
+penguins %>% 
+  dplyr::select(body_mass_g, ends_with("_mm")) %>% 
+  tidyr::drop_na() %>% 
+  scale() %>% 
+  prcomp() %>%  
+  .$rotation
+```
+
+We can also apply the `recipes::tidy()` method to the output from `recipes::step_pca()` to examine how much variance each component accounts for:
+
+```{r eval=TRUE}
+penguin_recipe %>% 
+  tidy(id = "pca", type = "variance") %>% 
+  dplyr::filter(terms == "percent variance") %>% 
+  ggplot(aes(x = component, y = value)) + 
+  geom_col(fill = "#b6dfe2") + 
+  xlim(c(0, 5)) + 
+  ylab("% of total variance")
+```
+
+## Plot PCA loadings
+
+We can plot these loadings by principal component too, following [Julia Silge's example](https://juliasilge.com/blog/cocktail-recipes-umap/):
+
+```{r pca-loadings-plot}
+library(ggplot2)
+penguin_pca %>%
+  mutate(terms = tidytext::reorder_within(terms, 
+                                          abs(value), 
+                                          component)) %>%
+  ggplot(aes(abs(value), terms, fill = value > 0)) +
+  geom_col() +
+  facet_wrap(~component, scales = "free_y") +
+  tidytext::scale_y_reordered() +
+  scale_fill_manual(values = c("#b6dfe2", "#0A537D")) +
+  labs(
+    x = "Absolute value of contribution",
+    y = NULL, fill = "Positive?"
+  ) 
+```
+
+```{r include=FALSE}
+ggsave("vignettes/articles/figs/pca-loadings-plot.png", width = 8)
+```
+
+```{r eval=TRUE, echo=FALSE}
+knitr::include_graphics("vignettes/articles/figs/pca-loadings-plot.png")
+```
+
+## Plot PCA loadings + scores
+
+We have the PCA loadings in `penguin_pca`. But we need them in a wide format now for plotting.
+
+```{r widen-penguins, eval=TRUE}
+# get pca loadings into wider format
+pca_wider <- penguin_pca %>% 
+  tidyr::pivot_wider(names_from = component, id_cols = terms)
+```
+
+We also need to go back to our prepped penguin recipe, `prepped_penguins`, and `recipes::juice()` it to get the PCA scores back.
+
+```{r pc1-2-plot, eval=TRUE}
+# define arrow style
+arrow_style <- arrow(length = unit(.05, "inches"),
+                     type = "closed")
+
+
+pca_plot <-
+  juice(penguin_recipe) %>%
+  ggplot(aes(PC1, PC2)) +
+  geom_point(aes(color = species, shape = species), 
+             alpha = 0.8, 
+             size = 2) +
+  scale_colour_manual(values = c("darkorange","purple","cyan4")) 
+
+pca_plot +
+  geom_segment(data = pca_wider,
+               aes(xend = PC1, yend = PC2), 
+               x = 0, 
+               y = 0, 
+               arrow = arrow_style) + 
+  geom_text(data = pca_wider,
+            aes(x = PC1, y = PC2, label = terms), 
+            hjust = 0, 
+            vjust = 1,
+            size = 5, 
+            color = '#0A537D') 
+```
+
+In the above plot, you can see a lot!
+
+First, if you focus on the x-axis showing us the first principal component, you can see that flipper length and body mass are very important (confirming what we saw in the above bar chart). Along this dimension, Gentoo penguins stand out clearly from the other two species. We can confirm this looking at summary statistics:
+
+```{r eval=TRUE}
+penguins %>% 
+  group_by(species) %>% 
+  summarize(across(c(flipper_length_mm, body_mass_g), 
+                   mean, 
+                   na.rm = TRUE)) 
+```
+
+We can see this with a simple scatterplot:
+
+```{r flipper-mass-plot, eval=TRUE}
+ggplot(penguins, aes(x = flipper_length_mm, y = body_mass_g, colour = species)) +
+  geom_point() +
+  scale_colour_manual(values = c("darkorange","purple","cyan4")) 
+```
+
+If you now focus more on the y-axis showing us the second principal component, you can see that our two bill size variables, `bill_length_mm` and `bill_depth_mm`, are very important (again, confirming what we saw in the above bar chart).
+
+Let's do the same thing for principal component 2 and 3.
+
+```{r eval=TRUE}
+pca_plot %+% 
+  aes(PC2, PC3) +
+  geom_segment(data = pca_wider,
+               aes(xend = PC2, yend = PC3), 
+               x = 0, 
+               y = 0, 
+               arrow = arrow_style) + 
+  geom_text(data = pca_wider,
+            aes(x = PC2, y = PC3, label = terms), 
+            hjust = 0, 
+            vjust = 1,
+            size = 5, 
+            color = '#0A537D') 
+```
+
+We see again that PC2 seems most associated with our bill size variables, `bill_length_mm` and `bill_depth_mm`. But now we can see more clearly that this dimension seems to separate Chinstrap penguins from the other two species. We can confirm this by glancing at summary statistics again by species:
+
+```{r eval=TRUE}
+penguins %>% 
+  group_by(species) %>% 
+  summarize(across(c(bill_depth_mm, bill_length_mm), 
+                   mean, 
+                   na.rm = TRUE))
+```
+
+We can see this with a simple scatterplot too:
+
+```{r eval=TRUE}
+ggplot(penguins, aes(x = bill_length_mm, y = bill_depth_mm, colour = species)) +
+  geom_point() +
+  scale_colour_manual(values = c("darkorange","purple","cyan4")) 
+```
+
+This is actually a pretty neat scatterplot---it highlights a perfect example of why you'd need the combination of two variables to differentiate between these three species. Comparing distributions for any single variable only differentiates one species from the other two![^1]
+
+[^1]: this is also a great example Simpson's paradox, see `vignette("examples")`
+
+```{r eval=TRUE, fig.show="hold", out.width="49%", echo=FALSE}
+ggplot(data = penguins, aes(x = bill_length_mm)) +
+  geom_histogram(aes(fill = species), alpha = 0.5, position = "identity") +
+  scale_fill_manual(values = c("darkorange","darkorchid","cyan4"))
+
+ggplot(data = penguins, aes(x = bill_depth_mm)) +
+  geom_histogram(aes(fill = species), alpha = 0.5, position = "identity") +
+  scale_fill_manual(values = c("darkorange","darkorchid","cyan4"))
+```
+
+## Summary
+
+So, Gentoos appear to just be giants, compared to the Adelie and Chinstrap penguins. While Adelie and Chinstraps are similar size-wise as measured by flipper length and body mass, Chinstraps seem to have longer bills and Adelie penguins have stubbier bills (a pug-gein, if you will?). And Gentoos, despite being large overall, have flatter bills than either of the other two species. Reminder:
+
+<img src="../reference/figures/culmen_depth.png" width="40%"/>
+
+## Other PCA resources
+
+-   Michael Friendly's [multivariate palmerpenguins analysis](https://rpubs.com/friendly/penguin-biplots)
+-   Julia Silge's [PCA and UMAP with tidymodels and #TidyTuesday cocktail recipes](https://juliasilge.com/blog/cocktail-recipes-umap/)
+```
