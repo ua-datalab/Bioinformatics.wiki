@@ -7,8 +7,8 @@
 ---
 >[!important]
 > :clock1: **Schedule**
-> - 3:00pm-3:15pm: Welcome and introduction to topic (What is Data Visualization?)
-> - 3:15pm-4:00pm: Run examples of visualizations using RStudio
+> - 3:00pm-3:20pm: Welcome and introduction to topic (What is Data Visualization?)
+> - 3:20pm-4:00pm: Run examples of visualizations using RStudio
 
 >[!important]
 > :heavy_exclamation_mark: **Requirements**
@@ -72,12 +72,12 @@ Explore more sophisticated visualization techniques:
 
 #### Ggplot2 basic references
 
+* [Best Practices for Data Visualization](https://royal-statistical-society.github.io/datavisguide/). Royal Statistical Society.
 * [Cookbook for R](http://www.cookbook-r.com/)
 * [ggplot2 documentation](https://ggplot2.tidyverse.org)
 * [ggplot2: Elegant Graphics for Data Analysis](https://ggplot2-book.org). [Hadley Wickham](http://hadley.nz/), [Danielle Navarro](https://djnavarro.net/), and [Thomas Lin Pedersen](https://www.data-imaginist.com/).
 * [R for Data Science](https://r4ds.hadley.nz/). Hadley Wickham, Mine Çetinkaya-Rundel, and Garrett Grolemund.
 * [R Graphics Cookbook](https://r-graphics.org/). Winston Chang.
-* [Best Practices for Data Visualization](https://royal-statistical-society.github.io/datavisguide/). Royal Statistical Society.
 * [R Programming Learning Resources](https://github.com/ua-data7/LearningResources/wiki/R-Programming-Language)
 
 <!---
@@ -162,7 +162,7 @@ When scientists want to share their findings, they often use visuals like graphs
 
 <summary>Visualization Examples</summary>
 
-#### 1. PCA with the penguins dataset 
+#### 1. PCA example with the penguins dataset 
 
 Here we will replicate Allison Horst Palmer Penguins PCA](https://allisonhorst.github.io/palmerpenguins/articles/pca.html)
 
