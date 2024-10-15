@@ -80,6 +80,8 @@ Explore more sophisticated visualization techniques:
 * [R Graphics Cookbook](https://r-graphics.org/). Winston Chang.
 * [R Programming Learning Resources](https://github.com/ua-data7/LearningResources/wiki/R-Programming-Language)
 
+[**Other Option**: Data Visualization with Python](https://github.com/ua-datalab/Workshops/wiki/Data-Visualization-Libraries-in-Python)
+
 <!---
 
 ##### Example: PCA Plot of Gene Expression Data:
