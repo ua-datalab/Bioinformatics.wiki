@@ -1,8 +1,30 @@
-
+## Data Visualization using R
 
 <img src="https://github.com/ua-datalab/Bioinformatics/blob/main/images/Scaled_gene_correlation_heatmap.png?raw=true" width=640>
 
 ***
+
+---
+>[!important]
+> :clock1: **Schedule**
+> - 3:00pm-3:15pm: Welcome and introduction to topic (What is Data Visualization?)
+> - 3:15pm-4:00pm: Run examples of visualizations using RStudio
+
+>[!important]
+> :heavy_exclamation_mark: **Requirements**
+> - A registered CyVerse account (Register for a CyVerse account)
+
+>[!important]
+> :white_check_mark: **Expected Outcomes**
+> - Understanding a general overview what does data visualization implies
+> - Revisiting some example plot using R
+> - Understanding the basics of the visualization library Ggplot2
+
+<br>
+
+---
+
+### Introduction 
 
 [Data visualization](https://en.wikipedia.org/wiki/Data_and_information_visualization) transforms complex information into easily understandable visual formats like graphs and charts. 
 
@@ -115,21 +137,23 @@ Volcano plots visualize results from differential expression analysis in biology
 
 ***
 
-## Best Practices
+### Best Practices
 
 When scientists want to share their findings, they often use visuals like graphs and charts. Here are some important tips to make these visuals clear and effective:
 
-Clarity and Simplicity: It’s important to keep visuals clean and easy to understand. This means avoiding too many decorations or complicated designs that can confuse the viewer. Think of it like a room; if it’s too cluttered with furniture, it’s hard to move around and see everything clearly. A simple graph with clear lines and labels helps people understand the information quickly.
+* _Clarity and Simplicity_: Keep visuals simple and clear. Avoid excessive decorations or complex designs that may confuse viewers. A clean graph with clear lines and labels facilitates quick understanding, much like a well-organized room allows easy navigation.
 
-Correctness: The data shown in visuals must be accurate. This means that the numbers and information represented should be true and reliable. If a graph shows that a certain medicine works better than it actually does, it can lead to wrong conclusions. Imagine if a map showed a road that doesn’t exist; it would lead you the wrong way. So, always double-check the data before sharing it.
+* _Correctness_: Ensure data accuracy in visuals. Numbers and information must be true and reliable. Inaccurate representations, like overstating a medicine's effectiveness, can lead to false conclusions. It's akin to a map showing a non-existent road. Always verify data before sharing.
 
-Accessibility: Not everyone sees colors the same way. Some people have color blindness, which means they might not see certain colors clearly. When creating visuals, it’s important to use colors that everyone can see and understand. For example, instead of using red and green together, which can be hard for color-blind people, you could use blue and yellow. This way, more people can understand the information you are sharing.
+* _Accessibility_: Consider color blindness when creating visuals. Use universally visible colors like blue and yellow instead of red and green to ensure broader accessibility and comprehension of shared information.
 
-Consistency: Using the same style and format in all visuals helps people understand them better. This means following common rules and guidelines that many scientists use. For instance, if you always use the same colors for certain data points, people will quickly learn what those colors mean. It’s like having a uniform for a sports team; it helps everyone know who is who.
+* _Consistency_: Maintain consistent styles and formats across visuals to enhance understanding. Follow established scientific conventions. For example, using consistent colors for specific data points aids quick interpretation, similar to how team uniforms help identify players at a glance.
 
-Publication-quality: When preparing visuals for scientific papers or presentations, they need to look professional. This means making sure they are high-quality and easy to read. Think of it like preparing a nice meal for guests; you want it to look good and taste great. Using clear fonts, appropriate sizes, and good resolution helps make your visuals stand out and be taken seriously.
+* _Publication-quality_: Ensure visuals for scientific papers or presentations are professional, high-quality, and easily readable. Use clear fonts, appropriate sizes, and good resolution to make your visuals impactful and credible.
 
 ***
+
+### Examples
 
 <details>
 
