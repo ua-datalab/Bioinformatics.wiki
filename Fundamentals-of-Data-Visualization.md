@@ -159,7 +159,7 @@ When scientists want to share their findings, they often use visuals like graphs
 
 <summary>PCA R Markdown Example</summary>
 
-### PCA with the penguins dataset 
+#### PCA with the penguins dataset 
 
 Here we will replicate Allison Horst Palmer Penguins PCA](https://allisonhorst.github.io/palmerpenguins/articles/pca.html)
 
@@ -230,7 +230,7 @@ penguins_corr
 
 Body mass and flipper length appear highly correlated, but neither of the bill variables appears to be as highly correlated with any other variables.
 
-## Pairwise plot matrix
+##### Pairwise plot matrix
 
 We can visualize these correlations with the [GGally package](https://ggobi.github.io/ggally/). The function we'll use is called [`GGally::ggpairs()`](https://ggobi.github.io/ggally/articles/ggpairs.html).
 
@@ -252,7 +252,7 @@ Yesggsave("vignettes/articles/figs/penguin-pairs.png", width = 8)
 knitr::include_graphics("vignettes/articles/figs/penguin-pairs.png")
 ```
 
-## Principal component analysis (PCA)
+##### Principal component analysis (PCA)
 
 We'll use the [recipes](https://recipes.tidymodels.org) package from [tidymodels](https://www.tidymodels.org) to perform a [principal component analysis (PCA)](https://en.wikipedia.org/wiki/Principal_component_analysis).
 
@@ -306,7 +306,7 @@ penguin_recipe %>%
   ylab("% of total variance")
 ```
 
-## Plot PCA loadings
+##### Plot PCA loadings
 
 We can plot these loadings by principal component too, following [Julia Silge's example](https://juliasilge.com/blog/cocktail-recipes-umap/):
 
@@ -335,7 +335,7 @@ ggsave("vignettes/articles/figs/pca-loadings-plot.png", width = 8)
 knitr::include_graphics("vignettes/articles/figs/pca-loadings-plot.png")
 ```
 
-## Plot PCA loadings + scores
+##### Plot PCA loadings + scores
 
 We have the PCA loadings in `penguin_pca`. But we need them in a wide format now for plotting.
 
@@ -447,7 +447,7 @@ ggplot(data = penguins, aes(x = bill_depth_mm)) +
   scale_fill_manual(values = c("darkorange","darkorchid","cyan4"))
 ```
 
-## Summary
+#### Summary
 
 So, Gentoos appear to just be giants, compared to the Adelie and Chinstrap penguins. While Adelie and Chinstraps are similar size-wise as measured by flipper length and body mass, Chinstraps seem to have longer bills and Adelie penguins have stubbier bills (a pug-gein, if you will?). And Gentoos, despite being large overall, have flatter bills than either of the other two species. 
 
@@ -455,7 +455,7 @@ Reminder:
 
 <img src="https://github.com/allisonhorst/palmerpenguins/blob/main/man/figures/culmen_depth.png" width="40%"/>
 
-## References and other resources
+#### References and other resources
 
 -   Allison Horst [palmerpenguins](https://github.com/allisonhorst/palmerpenguins/tree/main)
 -   Michael Friendly's [multivariate palmerpenguins analysis](https://rpubs.com/friendly/penguin-biplots)
@@ -463,13 +463,12 @@ Reminder:
 
 ```
 
-</details>
+
 
 
 ***
 
-<details>
-<summary>Heatmaps R Script Example</summary>
+### Heatmaps R Script Example
 
 ```
 # install the package if you do not have it.
@@ -630,7 +629,6 @@ length(ind)
 
 # variance explained
 spc$prop.var.explained
-
 
 
 ```
