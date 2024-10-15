@@ -440,3 +440,172 @@ Reminder:
 ```
 
 </details>
+
+<details>
+<summary> Heatmaps </summary>
+
+```
+# install the package if you do not have it.
+install.packages("ISLR")
+library(ISLR)
+
+ncidat = t(NCI60$data)
+colnames(ncidat) = NCI60$labs
+
+dim(ncidat)
+
+unique(colnames(ncidat))
+
+ncidat[1:6,1:6]
+
+# PCA - take SVD to get solution.
+
+X = t(scale(t(ncidat),center=TRUE,scale=FALSE))
+
+# we transpose X again for svd
+sv = svd(t(X))
+U = sv$u
+V = sv$v
+D = sv$d
+
+## in R calculate the rank of a matrix is by
+qr(t(X))$rank
+
+length(D)
+
+min(D)
+
+# the last diagnal in D is very small.
+# it is very close to 0, it has to do with the precision of the decimals in computer
+
+# let’s plot scatter plot between PCs
+# PC scatterplots
+
+cols = as.numeric(as.factor(colnames(ncidat)))
+
+plot(U[,1],U[,2],type="n",xlab="PC1",ylab="PC2")
+text(U[,1],U[,2],colnames(X),col=cols)
+
+par(mfrow=c(1,1))
+Z = t(X)%*%V
+
+# plot PC1 vs PC2
+plot(Z[,1], Z[,2], type ="n", xlab="PC1", ylab="PC2")
+text(Z[,1], Z[,2], colnames(X), col=cols)
+
+# It looks much the same as the the figure of U1 vs U2 above using U, but with different scales.
+
+plot(Z[,2], Z[,3], type ="n", xlab = "PC2", ylab="PC3")
+text(Z[,2], Z[,3], colnames(X), col=cols)
+
+# plot PC2 vs PC3
+plot(Z[,2], Z[,3], type ="n", xlab = "PC2", ylab="PC3")
+text(Z[,2], Z[,3], colnames(X), col=cols)
+
+# Use ggplot for a prettier plot
+pc_dat<- data.frame(type = rownames(Z), PC1 = Z[,1], PC2= Z[,2])
+library(ggplot2)
+ggplot(pc_dat,aes(x=PC1, y=PC2, col=type)) + geom_point() + geom_text(aes(label = type), hjust=0, vjust=0)
+
+## the text is a bit messy, may try packages below or play more with ggplot2
+## use directlabels http://directlabels.r-forge.r-project.org/
+## use cowplot https://github.com/wilkelab/cowplot
+
+# PC loadings - visualize data by limiting to top genes in magnitude in the PC loadings
+
+## get a gradient of colors for grey, green, red.
+## one can do better use other libraries such RcolorBrewer. see examples later.
+
+aa<- grep("grey",colors())
+bb<- grep("green",colors())
+cc<-  grep("red",colors())
+gcol2<- colors()[c(aa[1:30],bb[1:20],rep(cc,2))]
+
+## use the genes that drive the first PC1. This is the first major patter in the data
+k=1
+ord1<- order(abs(V[,k]),decreasing=TRUE)
+x1<- as.matrix(X[ord1[1:250],])
+heatmap(x1,col=gcol2)
+
+# use the genes that drive the second PC (PC2)
+j<- 2
+ord<- order(abs(V[,j]),decreasing=TRUE)
+
+## we just use the first 250 features(genes) to plot a heatmap, This is the second major pattern.
+x<- as.matrix(X[ord[1:250],])
+heatmap(x,col=gcol2)
+
+# Variance explained
+
+varex = 0
+cumvar = 0
+denom = sum(D^2)
+for(i in 1:64){
+  varex[i] = D[i]^2/denom
+  cumvar[i] = sum(D[1:i]^2)/denom
+}
+
+## variance explained by each PC cumulatively
+cumvar
+
+# Scree plot
+par(mfrow=c(1,2))
+plot(1:64,varex,type="l",lwd=2,xlab="PC",ylab="% Variance Explained")
+plot(1:64,cumvar,type="l",lwd=2,xlab="PC",ylab="Cummulative Variance Explained")
+
+# Sparse PCA
+# When p>>n (we have way more genes than the samples), many featuers(genes) are irrelevant. 
+# PCA can perform very badly. Sparse PCA zero out irrelevant features from PC loadings.
+
+install.packages("PMA")
+#install.packages("impute")
+
+library("PMA")
+library('plyr')
+#library("impute")
+
+## Loading required package: plyr
+## Loading required package: impute
+
+## we also look at the first 4 PCs
+spc = SPC(t(X),sumabsv=10,K=4)
+
+#how many genes selected? we look at the V matrix again, if the weights are zeros, they are not important features. sparse PCA zero them out. For each of the four PCs, how many features are retained?
+apply(spc$v!=0, 2, sum)
+
+#PC scatterplots
+cols = as.numeric(as.factor(colnames(ncidat)))
+K = 3
+pclabs = c("SPC1","SPC2","SPC3","SPC4")
+par(mfrow=c(1,K))
+for(i in 1:K){
+  j = i+1
+  plot(spc$u[,i],spc$u[,j],type="n",xlab=pclabs[i],ylab=pclabs[j])
+  text(spc$u[,i],spc$u[,j],colnames(X),col=cols)
+}
+
+#SPC loadings - visualize data by limiting to genes selected by the sparse PC loadings
+aa = grep("grey",colors())
+bb = grep("green",colors())
+cc = grep("red",colors())
+gcol2 = colors()[c(aa[1:30],bb[1:20],rep(cc,2))]
+
+j = 1
+ind = which(spc$v[,j]!=0)
+x = as.matrix(X[ind,])
+heatmap(x,col=gcol2)
+
+# It looks different from the heatmap we get using the top 250 features that drive PC1 in our regular PCA, 
+# because in this case, we are not selecting the top 250, rather using only the vs (173 features) that are not zeros. 
+# Select different features for heatmap, it will look different.
+
+length(ind)
+
+# variance explained
+spc$prop.var.explained
+
+
+
+```
+
+</details>
