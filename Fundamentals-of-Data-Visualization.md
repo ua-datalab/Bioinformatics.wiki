@@ -441,8 +441,11 @@ Reminder:
 
 </details>
 
+
+***
+
 <details>
-<summary> Heatmaps </summary>
+<summary>Heatmaps R Script Example</summary>
 
 ```
 # install the package if you do not have it.
