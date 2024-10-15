@@ -68,6 +68,7 @@ This showcases heatmap creation:
 * [ggplot2 documentation](https://ggplot2.tidyverse.org)
 * [ggplot2: Elegant Graphics for Data Analysis](https://ggplot2-book.org)
 
+<!--
 ### Python
 
 Here's a detailed breakdown of the key concepts related to using Python libraries Matplotlib and Seaborn for data visualization:
@@ -102,6 +103,7 @@ Principal Component Analysis (PCA) reduces the number of variables in your data 
 Creating Volcano Plots:
 
 Volcano plots visualize results from differential expression analysis in biology. They illustrate which genes are more or less active under different conditions. Picture a volcano where peak heights represent gene expression levels—the further from the center, the more significant the change.
+-->
 
 ***
 
@@ -120,6 +122,8 @@ Consistency: Using the same style and format in all visuals helps people underst
 Publication-quality: When preparing visuals for scientific papers or presentations, they need to look professional. This means making sure they are high-quality and easy to read. Think of it like preparing a nice meal for guests; you want it to look good and taste great. Using clear fonts, appropriate sizes, and good resolution helps make your visuals stand out and be taken seriously.
 
 ***
+
+### PCA with the penguins dataset 
 
 ```
 ---
@@ -407,10 +411,12 @@ ggplot(data = penguins, aes(x = bill_depth_mm)) +
 
 So, Gentoos appear to just be giants, compared to the Adelie and Chinstrap penguins. While Adelie and Chinstraps are similar size-wise as measured by flipper length and body mass, Chinstraps seem to have longer bills and Adelie penguins have stubbier bills (a pug-gein, if you will?). And Gentoos, despite being large overall, have flatter bills than either of the other two species. Reminder:
 
-<img src="../reference/figures/culmen_depth.png" width="40%"/>
+<img src="[culmen_depth.png](https://github.com/allisonhorst/palmerpenguins/blob/main/man/figures/culmen_depth.png)" width="40%"/>
 
-## Other PCA resources
+## References and other resources
 
+-   Allison Horst [palmerpenguins](https://github.com/allisonhorst/palmerpenguins/tree/main)
 -   Michael Friendly's [multivariate palmerpenguins analysis](https://rpubs.com/friendly/penguin-biplots)
 -   Julia Silge's [PCA and UMAP with tidymodels and #TidyTuesday cocktail recipes](https://juliasilge.com/blog/cocktail-recipes-umap/)
+
 ```
