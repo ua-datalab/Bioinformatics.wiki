@@ -478,6 +478,8 @@ Reminder:
 We replicate a part of the publication [PCA, MDS, k-means, Hierarchical clustering and heatmap for microarray data
 ](https://rpubs.com/crazyhottommy/PCA_MDS), by Ming Tang.
 
+See this additional information on [building heatmaps with R](https://r-graph-gallery.com/215-the-heatmap-function.html).
+
  
 ```
 # install the package if you do not have it.
