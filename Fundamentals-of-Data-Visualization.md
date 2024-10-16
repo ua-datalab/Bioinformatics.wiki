@@ -475,6 +475,10 @@ Reminder:
 
 ### 2. Heatmaps R Script Example
 
+We replicate a part of the publication [PCA, MDS, k-means, Hierarchical clustering and heatmap for microarray data
+](https://rpubs.com/crazyhottommy/PCA_MDS), by Ming Tang.
+
+ 
 ```
 # install the package if you do not have it.
 install.packages("ISLR")
