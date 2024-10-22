@@ -240,10 +240,15 @@ AlphaFold is an artificial intelligence (AI) system developed by DeepMind for pr
 
 ---
 
-### [deepvariant](https://github.com/google/deepvariant)
+### [DeepVariant](https://github.com/google/deepvariant)
 
 <p align="center">
     <img src="https://raw.githubusercontent.com/google/deepvariant/r1.6.1/docs/images/dv_logo.png" width="400">
+</p>
+
+
+<p align="center">
+    <img src="https://miro.medium.com/v2/resize:fit:1400/1*uAeANQIOQPqWZnnuH-VEyw.jpeg" width="500">
 </p>
 
 DeepVariant is an open-source software tool developed by Google for variant calling in genomics. It uses deep learning techniques to identify genetic variants from next-generation sequencing (NGS) data. DeepVariant processes the data through a neural network, transforming raw sequence data (from a BAM file or CRAM) into images (a 2 dimensional matrix) of aligned reads and then classifies these images to predict the presence of genetic variants, such as SNPs (single nucleotide polymorphisms) and indels (insertions or deletions).
