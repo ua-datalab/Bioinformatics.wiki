@@ -64,7 +64,7 @@ Common machine learning algorithms include ([Hastie et al., 2009](https://pmc.nc
 
 In summary, machine learning is a versatile tool requiring numeric, high-quality data and sometimes expert-crafted features. Various algorithms are available to address different problems.
 
-(Please explore: [**Overview of Machine Learning**](https://github.com/clizarraga-UAD7/Workshops/wiki/An-Overview-of-Machine-Learning-Algorithms)).
+([**Overview of Machine Learning**](https://github.com/clizarraga-UAD7/Workshops/wiki/An-Overview-of-Machine-Learning-Algorithms)).
 
 </details>
 
@@ -72,10 +72,7 @@ In summary, machine learning is a versatile tool requiring numeric, high-quality
 
 <summary>Click to Expand: What is Deep Learning?</summary>
 
-<p><img src="https://greydanus.github.io/assets/what-is/bio_vs_dl.png" width=640>
-
-[Image credit: Sam Greydanus.](https://greydanus.github.io/2016/08/05/what-is/)
-
+<img src="https://github.com/ua-datalab/Bioinformatics/blob/main/images/NeuralNetwork.png" width=640>
 
 Neural networks, introduced decades ago, have evolved from simple structures to deep neural networks with multiple layers. Modern deep learning models typically consist of input, hidden, and output layers, leveraging increased computational power to handle more complex architectures.
 
@@ -85,17 +82,7 @@ Deep learning models are trained by adjusting connection weights to minimize err
 
 Unlike traditional machine learning, deep learning automatically detects higher-level features. This can lead to reduced explainability, which is particularly important in fields like healthcare where understanding decision-making processes is crucial ([Sarker, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC11045206/#b78-tjb-47-06-366); [the Precise4Q consortium et al., 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC11045206/#b90-tjb-47-06-366)).
 
-[**Try this  visual interactive basic neural network**](https://jalammar.github.io/visual-interactive-guide-basics-neural-networks/)
-
-
-
-**Neural Network Types**
-
-<p><img src="https://www.asimovinstitute.org/wp-content/uploads/2019/04/NeuralNetworkZoo20042019.png" width=640>
-
-[Image credit: Fjodor Van Veen](https://www.asimovinstitute.org/neural-network-zoo/)
-
-(Please explore: [**Overview of Deep Learning Algorithms**](https://github.com/clizarraga-UAD7/Workshops/wiki/Overview-of-Deep-Learning-Algorithms)).
+([**Overview of Deep Learning Algorithms**](https://github.com/clizarraga-UAD7/Workshops/wiki/Overview-of-Deep-Learning-Algorithms)).
 
 </details>
 
@@ -104,25 +91,9 @@ Unlike traditional machine learning, deep learning automatically detects higher-
 
 **Differences between machine learning using traditional algorithms and machine learning using deep neural networks.**
 
-<p><img src="https://miro.medium.com/max/1400/1*WwcRvBluU8YXligP8Rhzvg.png" width=640>
-
-[Image Credit: TowardsAI.net](https://pub.towardsai.net/what-is-deep-learning-34767bb10366)
-
-The evolution of neural networks, a captivating journey through AI progression, introduced sophisticated models for complex problems. Here are the key milestones and their contributions:
-
-- The [perceptron model](https://en.wikipedia.org/wiki/Perceptron)
-- The multilayer perceptron (MLP)
-- [Convolutional neural networks](https://en.wikipedia.org/wiki/Convolutional_neural_network) (CNNs)
-- Sequential models
-- [Transformers](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture))
-- [Large language models](https://en.wikipedia.org/wiki/Large_language_model) (LLMs)
-
-The process of training a model in Deep Learning is directly inputting the data into the model. The model will learn and perform the classification. 
-
-
-  | [**ML**](https://en.wikipedia.org/wiki/Machine_learning) | [**DL**](https://en.wikipedia.org/wiki/Deep_learning)
+  | **ML** | **DL**
 -- | -- | --
-[Algorithms](https://en.wikipedia.org/wiki/Algorithm) | Many different ([Support Vector Machines](https://en.wikipedia.org/wiki/Support_vector_machine), [Decision Trees](https://en.wikipedia.org/wiki/Decision_tree_learning), [kNN](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm), ...) | Defined by architecture ([Recurrent Neural Networks](https://en.wikipedia.org/wiki/Recurrent_neural_network), [Generative Adversial Networks](https://en.wikipedia.org/wiki/Generative_adversarial_network), [LSTM](https://en.wikipedia.org/wiki/Long_short-term_memory), ...)
+[Algorithms](https://en.wikipedia.org/wiki/Algorithm) | Many different ([SVM](https://en.wikipedia.org/wiki/Support_vector_machine), [Decision Trees](https://en.wikipedia.org/wiki/Decision_tree_learning), [kNN](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm), ...) | Defined by architecture ([RNN](https://en.wikipedia.org/wiki/Recurrent_neural_network), [GAN](https://en.wikipedia.org/wiki/Generative_adversarial_network), [LSTM](https://en.wikipedia.org/wiki/Long_short-term_memory), ...)
 Data size | Can work well with smaller inputs | Requires large amount of data
 Performance | Typically extremely fast | Computational complexity depends on the architecture
 Features | Hand-crafted | Can be learned
@@ -133,17 +104,8 @@ Transparency | Typically transparent | Hard to transparently show decision makin
 [Explainability](https://en.wikipedia.org/wiki/Explainable_artificial_intelligence) | Typically explainable | Hard to show the reasoning process
 
 ***
-### ML/DL Learning Resources
-* [Machine Learning Workshops](https://github.com/clizarraga-UAD7/MLWorkshops/wiki)
-* [Overview of Machine Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/An-Overview-of-Machine-Learning-Algorithms)
-* [Overview of Deep Learning Algoriths](https://github.com/clizarraga-UAD7/Workshops/wiki/Overview-of-Deep-Learning-Algorithms)
-* [An Introduction to Machine Learning with Scikit-Learn](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Machine-Learning)
-* [Introduction to Neural Networks](https://github.com/ua-datalab/NeuralNetworks/wiki)
-* [Machine Learning Digital Resources Library](https://github.com/ua-data7/LearningResources/wiki/Machine-Learning)
-* [A Bioinformatics Wiki](https://github.com/clizarraga-UAD7/Bioinformatics/wiki)
 
-
-
+---
 ---
 
 ## Real World Applications
@@ -157,7 +119,7 @@ ML/AI has accented this data discovery, but it comes with a couple of caveats:
 
 Here are a few examples of groups that were able to take this technology and give us a window on the potential applications of ML/AI in Bioinformatics.
 
-> [!IMPORTANT]
+> ! [!IMPORTANT]
 > Most of the following examples are searchable through [Papers With Code](https://paperswithcode.com/): a powerful website that allows to look for papers that have made their code available.
 >
 > This is extremely useful for folks (and skeptics!) that want to take a look at the code itself!
@@ -165,24 +127,26 @@ Here are a few examples of groups that were able to take this technology and giv
 ### [Machine learning algorithms to infer trait-matching and predict species interactions in ecological networks](https://paperswithcode.com/paper/machine-learning-algorithms-to-infer-trait)
 
 <p align="center">
-    <img src="https://besjournals.onlinelibrary.wiley.com/cms/asset/8d221383-9cc3-4f63-a6c9-0a760e368e11/mee313329-fig-0003-m.jpg" width="600">
+    <img src="https://raw.githubusercontent.com/CosiMichele/workshop-materials/refs/heads/main/2024/2408-Biosci_series/assets/bioinfo_1.jpg" width="600">
 </p>
+
+*Predictive performance of different ML methods (naive Bayes, SVM, BRT, kNN, DNN, CNN, RF) and GLM in a global database of plant-pollinator interactions. Dotted lines depict training and solid lines validation performances. Models were sorted from left to right with increasing true skill statistic. The central figure compares directly the models’ performances. Sen = Sensitivity (recall, true positive rate); Spec = Specificity (true negative rate); Prec = Precision; Acc = Accuracy; AUC = Area under the receiver operating characteristic curve (AUC); TSS in % = True skill statistic rescaled to 0 – 1.*
 
 This paper investigates the use of machine learning algorithms to infer trait-matching and predict species interactions in ecological networks. 
 
-Specifically, the authors compare the performance of various machine learning models, including **random forests**, **boosted regression trees**, **deep neural networks**, and **support vector machines**, with traditional generalized linear models (GLMs) in predicting plant-pollinator interactions based on species traits. 
+Specifically, the authors compare the performance of various machine learning models, including** random forests**, **boosted regression trees**, **deep neural networks**, and **support vector machines**, with traditional generalized linear models (GLMs) in predicting plant-pollinator interactions based on species traits. 
 
 The study finds that the best machine learning models outperform GLMs in both prediction accuracy and identification of the causal trait-trait combinations responsible for interactions. 
 
  The study compares the performance of seven ML models:
 
-- [Random Forest (RF)](https://en.wikipedia.org/wiki/Random_forest)
-- [Boosted Regression Trees (BRT)](https://en.wikipedia.org/wiki/Boosting_(machine_learning))
-- [Deep Neural Networks (DNN)](https://en.wikipedia.org/wiki/Neural_network_(machine_learning))
-- [Convolutional Neural Networks (CNN)](https://en.wikipedia.org/wiki/Convolutional_neural_network)
-- [Support Vector Machines (SVM)](https://en.wikipedia.org/wiki/Support_vector_machine)
-- [Naïve Bayes](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)
-- [k-Nearest Neighbor (kNN)](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm)
+- Random Forest (RF)
+- Boosted Regression Trees (BRT)
+- Deep Neural Networks (DNN)
+- Convolutional Neural Networks (CNN)
+- Support Vector Machines (SVM)
+- Naïve Bayes
+- k-Nearest Neighbor (kNN)
 
 This advantage stems from ML models' ability to:
 
@@ -204,9 +168,36 @@ The authors emphasize the potential of machine learning for advancing our unders
 
 ### [RNA-seq assistant: machine learning based methods to identify more transcriptional regulated genes](https://link.springer.com/article/10.1186/s12864-018-4932-2)
 
+<p align="center">
+    <img src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1186%2Fs12864-018-4932-2/MediaObjects/12864_2018_4932_Fig1_HTML.png?as=webp" width="600">
+</p>
+
 This paper proposes a machine learning method for identifying differentially expressed genes (DEGs) in RNA sequencing data. 
 
 By using epigenomic data from histone modifications such as acetylation, the model learns the association of these markers with gene expression and uses this to predict DEGs. The authors found that the model using InfoGain feature selection and Logistic Regression classification was most effective for identifying DEGs in the response to ethylene, and validated the prediction results through qRT-PCR. 
+
+While RNA sequencing (RNA-seq) is a popular method for identifying differentially expressed genes (DEGs), its sensitivity can be limited by experimental design and data analysis processes. ML is being used to find ways to enhance DEG identification.
+
+Here's how ML enhances sensitivity:
+
+- **Identifying Subtle Patterns**: ML algorithms can learn complex patterns in data that traditional RNA-seq methods might overlook. This allows ML to identify DEGs that exhibit subtle changes in expression, leading to a higher sensitivity. For example, the study in the source used ML to analyze features related to histone modifications and their connection to gene expression regulation in response to ethylene.
+- **Integration of Multiple Data Types**: ML models can integrate information from various sources, such as RNA-seq data, histone modification data, and DNA methylation data. This comprehensive approach provides a richer context for identifying DEGs, increasing sensitivity compared to using RNA-seq data alone. The study used data from histone H3 modification markers (H3K9Ac, H3K14Ac, and H3K23Ac) and RNA-seq data from Arabidopsis seedlings treated with or without ethylene gas to extract features for their ML analysis.●
+- **Overcoming Bias and Limitations**: ML can help mitigate biases and limitations inherent in RNA-seq experimental design and data analysis. For example, ML models can account for variations in sequencing depth, library preparation, and normalization methods, leading to more accurate DEG identification. The study successfully predicted DEGs that were missed by traditional RNA-seq analysis, such as EIN3-BINDING F BOX PROTEIN 1 (EBF1).
+- **Prediction of Novel DEGs**: By learning from existing data, ML models can predict the differential expression of genes that have not been previously identified as DEGs. This predictive capability expands the pool of potential DEGs for further investigation, increasing the sensitivity of DEG identification. The study found that more than 70% of the genes predicted by their ML model were not previously reported as DEGs in response to ethylene.
+
+The study was split into 2 main sections: Feature Selection (idenfitying the DEGs) and Classification (ML)
+
+Feature Selection:
+- **Information Gain (InfoGain)**: This algorithm measures the reduction in entropy (uncertainty) of a variable given the value of another variable. It was used to identify features that were most informative for predicting DEGs.
+- **Correlation Feature Selection (CFS)**: This algorithm selects a subset of features that are highly correlated with the class (DEG status) while having low inter-correlation among themselves.
+- **ReliefF**: This algorithm assigns weights to features based on their ability to distinguish between instances that are close to each other but belong to different classes.
+
+Classification:
+- **Logistic Regression**: This algorithm models the probability of a binary outcome (DEG status) based on a linear combination of input features. It was found to be the most effective classification method when combined with InfoGain feature selection.
+Classification Via Regression: This algorithm transforms a regression problem into a classification problem. It showed good performance in predicting DEGs.
+- **Random Forest**: This algorithm constructs multiple decision trees during training and outputs the class that is the mode of the classes output by individual trees. It was found to be the best-performing algorithm when applied to human and rice cell data.
+- **Logistic Model Trees (LMT)**: This algorithm combines logistic regression and decision tree learning.
+- **Random Subspace**: This algorithm creates multiple classifiers by training them on random subsets of features. It performed well in predicting DEGs.
 
 Their research suggests that combining epigenomic information with RNA-seq data analysis using machine learning methods could significantly improve the sensitivity of DEG identification.
 
