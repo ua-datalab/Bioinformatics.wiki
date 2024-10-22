@@ -37,6 +37,8 @@ Modern biology heavily relies on data from advanced techniques. For precision me
 * Machine learning (ML), a part of AI, helps computers learn from data to make predictions without direct programming, applied in areas like protein structure and disease diagnosis.
 * Deep learning (DL), a type of ML, uses neural networks to process data in layers, greatly improving AI's ability to perform tasks like image and speech recognition with high accuracy.
 
+<img src="https://github.com/ua-datalab/Bioinformatics/blob/main/images/Relationship_bioinformatics.png?raw=true" width=640>
+
 ---
 ---
 
