@@ -39,6 +39,8 @@ Modern biology heavily relies on data from advanced techniques. For precision me
 
 <img src="https://github.com/ua-datalab/Bioinformatics/blob/main/images/Relationship_bioinformatics.png?raw=true" width=640>
 
+Deep learning algorithms excel at tasks such as image and speech recognition, text generation, and robotic control. By learning complex patterns from raw data, these algorithms have significantly advanced artificial intelligence capabilities.
+
 ***
 
 ---
