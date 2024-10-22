@@ -6,11 +6,6 @@
 > - **3:12pm-3:25pm**: Key Features and Best Practices (Why use MLflow in Bioinformatics?)
 > - **3:25pm-4:00pm**: Hands-on Session with MLflow in Jupyter Notebook (Experiment Tracking and Model Management)
 
->[!important]
-> :heavy_exclamation_mark: **Requirements**
-> - Basic knowledge of Python and machine learning concepts
-Absolutely, here's the revised section addressing your request:
-
 ---
 
 >[!important]
