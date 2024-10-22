@@ -4,6 +4,7 @@
 
 ***
 
+<em>Image credit: <a href="https://mlflow.org/docs/latest/index.html">mlflow.org</a></em>
 ---
 
 >[!important]
