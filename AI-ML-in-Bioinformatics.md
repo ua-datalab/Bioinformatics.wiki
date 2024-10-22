@@ -12,7 +12,7 @@
 > :clock1: **Schedule**
 > - 3:00pm-3:10pm: Welcome and introduction to the topic 
 > - 3:10pm-3:40pm: What is Machine Learning (and how can we apply it in biology/bioinformatics?)
-> - 3:40pm-4:00pm: Real world applications of AI/ML in Bioinformatics (tools and applications)
+> - 3:40pm-end: Real world applications of AI/ML in Bioinformatics (tools and applications)
 
 >[!important]
 > :white_check_mark: **Expected Outcomes**
@@ -189,7 +189,7 @@ The authors conducted a genome-wide association study (GWAS) using the ML-based 
 </p>
 
 > [!IMPORTANT]
-> Who won the Nobel Prize for chemistry this year? One of the winners is Demis Hassabis and John Jumper, from the team that developed AlphaFold for their work on “protein structure prediction”.
+> Who won the [Nobel Prize](https://www.nobelprize.org/prizes/chemistry/2024/summary/) for chemistry this year? One of the winners is Demis Hassabis and John Jumper, from the team that developed AlphaFold for their work on “protein structure prediction”.
 
 AlphaFold is an artificial intelligence (AI) system developed by DeepMind for predicting the 3D structure of proteins from their amino acid sequences. It has revolutionized structural biology by providing highly accurate protein structure predictions, which are crucial for understanding biological processes, drug design, and many other applications in molecular biology.
 
