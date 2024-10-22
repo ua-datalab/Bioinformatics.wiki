@@ -1,10 +1,13 @@
 ## Data Visualization using R
 
-<p align="center"> <img src="https://github.com/ua-datalab/Bioinformatics/blob/main/images/mlflow.png?raw=true" width=640></p>
+<br>
+<p align="center">
+    <img src="https://github.com/ua-datalab/Bioinformatics/blob/main/images/mlflow.png" width="650">
+</p>
+<br>
 
-***
+Image credits: [mlflow.org](https://mlflow.org/docs/latest/index.html)
 
-<em>Image credit: <a href="https://mlflow.org/docs/latest/index.html">mlflow.org</a></em>
 ---
 
 >[!important]
