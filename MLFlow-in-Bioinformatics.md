@@ -25,7 +25,7 @@ Image credits: [mlflow.org](https://mlflow.org/docs/latest/index.html)
 > - Familiarity with Jupyter Notebook
 > - Access to **Google Colab**, **CyVerse**, or your **local machine**
 > - **GitHub** account (optional for accessing the notebook)
-> - **Anaconda** or **Python 3.7+** installed (if using a local machine)
+> - **Anaconda** or **Python 3.8+** installed (if using a local machine)
 
 > [!IMPORTANT]
 > :white_check_mark: **Expected Outcomes**
@@ -102,7 +102,7 @@ You have three options to run the notebook:
 
 #### Prerequisites
 
-- **Python 3.10+** installed. We recommend using [Anaconda Distribution](https://www.anaconda.com/products/individual) for package management.
+- **Python 3.8+** installed. We recommend using [Anaconda Distribution](https://www.anaconda.com/products/individual) for package management.
 
 #### Steps
 
