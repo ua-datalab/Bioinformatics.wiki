@@ -140,6 +140,7 @@ Transparency | Typically transparent | Hard to transparently show decision makin
 * [An Introduction to Machine Learning with Scikit-Learn](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Machine-Learning)
 * [Introduction to Neural Networks](https://github.com/ua-datalab/NeuralNetworks/wiki)
 * [Machine Learning Digital Resources Library](https://github.com/ua-data7/LearningResources/wiki/Machine-Learning)
+* [A Bioinformatics Wiki](https://github.com/clizarraga-UAD7/Bioinformatics/wiki)
 
 
 
