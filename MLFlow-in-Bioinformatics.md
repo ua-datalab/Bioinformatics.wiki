@@ -1,3 +1,28 @@
+---
+
+>[!important]
+> :clock1: **Schedule** (October 29, 3:00pm - 4:00pm)
+> - **3:00pm-3:12pm**: Welcome and Introduction to MLflow (What is MLflow?)
+> - **3:12pm-3:25pm**: Key Features and Best Practices (Why use MLflow in Bioinformatics?)
+> - **3:25pm-4:00pm**: Hands-on Session with MLflow in Jupyter Notebook (Experiment Tracking and Model Management)
+
+>[!important]
+> :heavy_exclamation_mark: **Requirements**
+> - Basic knowledge of Python and machine learning concepts
+> - Access to [Google Colab](https://colab.research.google.com/) or [CyVerse](https://cyverse.org/) for running Jupyter Notebooks
+> - A Google account for Colab or a registered CyVerse account (Register for a CyVerse account)
+> - Familiarity with Jupyter Notebooks
+
+>[!important]
+> :white_check_mark: **Expected Outcomes**
+> - Understanding of MLflow and its importance in the machine learning lifecycle
+> - Hands-on experience with tracking experiments using MLflow
+> - Ability to log parameters, metrics, and models in MLflow
+> - Knowledge of how to apply MLflow to bioinformatics research for improved reproducibility and collaboration
+
+<br>
+
+
 # MLflow for Bioinformatics
 
 Welcome to the MLflow Workshop! In this session, we'll explore how MLflow can enhance your bioinformatics research by tracking experiments, managing models, and improving reproducibility. We'll work through a Jupyter Notebook that demonstrates these concepts using a real-world bioinformatics dataset.
