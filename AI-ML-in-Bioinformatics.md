@@ -222,7 +222,7 @@ The authors conducted a genome-wide association study (GWAS) using the ML-based 
 ### [AlphaFold](https://golgi.sandbox.google.com/about)
 
 <p align="center">
-    <img src="https://github.com/google-deepmind/alphafold/blob/main/imgs/casp14_predictions.gif?raw=true" width="400">
+    <img src="https://github.com/google-deepmind/alphafold/blob/main/imgs/casp14_predictions.gif?raw=true" width="500">
 </p>
 
 > [!IMPORTANT]
