@@ -85,6 +85,9 @@ Deep learning models are trained by adjusting connection weights to minimize err
 
 Unlike traditional machine learning, deep learning automatically detects higher-level features. This can lead to reduced explainability, which is particularly important in fields like healthcare where understanding decision-making processes is crucial ([Sarker, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC11045206/#b78-tjb-47-06-366); [the Precise4Q consortium et al., 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC11045206/#b90-tjb-47-06-366)).
 
+[**Try this  visual interactive basic neural network**](https://jalammar.github.io/visual-interactive-guide-basics-neural-networks/)
+
+
 
 **Neural Network Types**
 
@@ -100,6 +103,24 @@ Unlike traditional machine learning, deep learning automatically detects higher-
 <img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/JPM_MLAI.png" width=840>
 
 **Differences between machine learning using traditional algorithms and machine learning using deep neural networks.**
+
+### What is the difference between Machine Learning and Deep Learning?
+
+<p><img src="https://miro.medium.com/max/1400/1*WwcRvBluU8YXligP8Rhzvg.png" width=640>
+
+[Image Credit: TowardsAI.net](https://pub.towardsai.net/what-is-deep-learning-34767bb10366)
+
+The evolution of neural networks, a captivating journey through AI progression, introduced sophisticated models for complex problems. Here are the key milestones and their contributions:
+
+- The [perceptron model](https://en.wikipedia.org/wiki/Perceptron)
+- The multilayer perceptron (MLP)
+- [Convolutional neural networks](https://en.wikipedia.org/wiki/Convolutional_neural_network) (CNNs)
+- Sequential models
+- [Transformers](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture))
+- [Large language models](https://en.wikipedia.org/wiki/Large_language_model) (LLMs)
+
+The process of training a model in Deep Learning is directly inputting the data into the model. The model will learn and perform the classification. 
+
 
   | [**ML**](https://en.wikipedia.org/wiki/Machine_learning) | [**DL**](https://en.wikipedia.org/wiki/Deep_learning)
 -- | -- | --
