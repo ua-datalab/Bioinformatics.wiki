@@ -72,15 +72,6 @@ This workshop introduces **MLflow**, an open-source platform designed to streaml
 
 ## What is MLflow?
 
-<br>
-<br>
-<p align="center">
-    <img src="https://mlflow.org/docs/latest/_static/images/MLflow-logo-final-black.png" width="450">
-</p>
-<br>
-
-Image source: [MLflow Documentation](https://mlflow.org/docs/latest/index.html)
-
 **MLflow** is an open-source platform for managing the end-to-end machine learning lifecycle. It tackles four primary functions:
 
 1. **Experiment Tracking**: Recording and querying experiments, code, data, and results.
