@@ -9,9 +9,19 @@
 >[!important]
 > :heavy_exclamation_mark: **Requirements**
 > - Basic knowledge of Python and machine learning concepts
-> - Access to [Google Colab](https://colab.research.google.com/) or [CyVerse](https://cyverse.org/) for running Jupyter Notebooks
-> - A Google account for Colab or a registered CyVerse account (Register for a CyVerse account)
+Absolutely, here's the revised section addressing your request:
+
+---
+
+>[!important]
+> :heavy_exclamation_mark: **Requirements**
+> - Basic knowledge of Python and machine learning concepts
+> - **MLflow installed on your local machine**, or access to an environment where you can use MLflow, such as [Google Colab](https://colab.research.google.com/) or [CyVerse](https://cyverse.org/)
+>    - If using Colab, you'll need a Google account
+>    - If using CyVerse, you'll need a registered CyVerse account (Register for a CyVerse account)
 > - Familiarity with Jupyter Notebooks
+
+---
 
 >[!important]
 > :white_check_mark: **Expected Outcomes**
