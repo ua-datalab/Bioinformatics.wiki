@@ -1,6 +1,6 @@
 ## Data Visualization using R
 
-<img src="https://github.com/ua-datalab/Bioinformatics/blob/main/images/mlflow.png?raw=true" width=640>
+<p align="center"> <img src="https://github.com/ua-datalab/Bioinformatics/blob/main/images/mlflow.png?raw=true" width=640></p>
 
 ***
 
