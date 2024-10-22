@@ -21,8 +21,8 @@
 
 <br>
 
----
----
+
+***
 
 ## What is Machine Learning
 
@@ -30,14 +30,16 @@
     <img src="https://camo.githubusercontent.com/137bcde24fca6e67d77324537f4ba9c568e4433ecd0226cf9013ac8126b193a8/68747470733a2f2f692e766173336b2e626c6f672f3777312e6a7067" width="600">
 </p>
 
-Modern biology heavily relies on data from advanced techniques. For precision medicine to be effective, we need to properly analyze this data. Tools from bioinformatics and artificial intelligence are essential in transforming big data into actionable information.
+Modern biology heavily relies on data from advanced techniques. For precision medicine to be effective, we need to properly analyze this data. [Tools from bioinformatics and artificial intelligence](https://en.wikipedia.org/wiki/Machine_learning_in_bioinformatics) are essential in transforming big data into actionable information.
 
-* Information science focuses on how to collect, organize, and share information, covering areas like library science and data management, with uses in education and business.
-* Artificial intelligence (AI) mimics human thinking in machines, performing tasks like speech recognition and decision-making, and is widely used in healthcare and self-driving cars.
-* Machine learning (ML), a part of AI, helps computers learn from data to make predictions without direct programming, applied in areas like protein structure and disease diagnosis.
-* Deep learning (DL), a type of ML, uses neural networks to process data in layers, greatly improving AI's ability to perform tasks like image and speech recognition with high accuracy.
+* [Information science](https://en.wikipedia.org/wiki/Information_science) focuses on how to collect, organize, and share information, covering areas like [library science](https://en.wikipedia.org/wiki/Library_and_information_science) and [data management](https://en.wikipedia.org/wiki/Data_management), with uses in education and business.
+* [Artificial intelligence (AI)](https://en.wikipedia.org/wiki/Artificial_intelligence) mimics human thinking in machines, performing tasks like [speech recognition](https://en.wikipedia.org/wiki/Speech_recognition) and [decision-making](https://en.wikipedia.org/wiki/Decision-making), and is widely used in healthcare and self-driving cars.
+* [Machine learning (ML)](https://en.wikipedia.org/wiki/Machine_learning), a part of AI, helps computers learn from data to make predictions without direct programming, applied in areas like [protein structure](https://en.wikipedia.org/wiki/Protein_structure) and [disease diagnosis](https://en.wikipedia.org/wiki/Medical_diagnosis).
+* [Deep learning (DL)](https://en.wikipedia.org/wiki/Deep_learning), a type of ML, uses [neural networks](https://en.wikipedia.org/wiki/Neural_network) to process data in layers, greatly improving AI's ability to perform tasks like [image](https://en.wikipedia.org/wiki/Computer_vision) and [speech recognition](https://en.wikipedia.org/wiki/Speech_recognition) with high accuracy.
 
 <img src="https://github.com/ua-datalab/Bioinformatics/blob/main/images/Relationship_bioinformatics.png?raw=true" width=640>
+
+***
 
 ---
 ---
