@@ -84,19 +84,19 @@ Unlike traditional machine learning, deep learning automatically detects higher-
 
 <img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/JPM_MLAI.png" width=840>
 
-Differences between machine learning using traditional algorithms and machine learning using deep neural networks.
+**Differences between machine learning using traditional algorithms and machine learning using deep neural networks.**
 
   | **ML** | **DL**
 -- | -- | --
-Algorithms | Many different (SVM, DT, kNN, …) | Defined by architecture (RNN, GAN, LSTM, ...)
+[Algorithms](https://en.wikipedia.org/wiki/Algorithm) | Many different ([SVM](https://en.wikipedia.org/wiki/Support_vector_machine), [Decision Trees](https://en.wikipedia.org/wiki/Decision_tree_learning), [kNN](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm), ...) | Defined by architecture ([RNN](https://en.wikipedia.org/wiki/Recurrent_neural_network), [GAN](https://en.wikipedia.org/wiki/Generative_adversarial_network), [LSTM](https://en.wikipedia.org/wiki/Long_short-term_memory), ...)
 Data size | Can work well with smaller inputs | Requires large amount of data
 Performance | Typically extremely fast | Computational complexity depends on the architecture
 Features | Hand-crafted | Can be learned
 Preprocessing | Significant effort | Can be trained on raw data
-Fine tuning | Setting the algorithm parameters | Can be performed automatically during training
+[Fine tuning](https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)) | Setting the algorithm parameters | Can be performed automatically during training
 Complexity | Typical simple mathematical models | Depends on the architecture (highly flexible)
 Transparency | Typically transparent | Hard to transparently show decision making
-Explainability | Typically explainable | Hard to show the reasoning process
+[Explainability](https://en.wikipedia.org/wiki/Explainable_artificial_intelligence) | Typically explainable | Hard to show the reasoning process
 
 
 
