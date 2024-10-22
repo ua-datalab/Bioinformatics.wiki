@@ -104,8 +104,6 @@ Unlike traditional machine learning, deep learning automatically detects higher-
 
 **Differences between machine learning using traditional algorithms and machine learning using deep neural networks.**
 
-### What is the difference between Machine Learning and Deep Learning?
-
 <p><img src="https://miro.medium.com/max/1400/1*WwcRvBluU8YXligP8Rhzvg.png" width=640>
 
 [Image Credit: TowardsAI.net](https://pub.towardsai.net/what-is-deep-learning-34767bb10366)
