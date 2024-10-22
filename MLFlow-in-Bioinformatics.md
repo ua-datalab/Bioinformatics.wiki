@@ -1,4 +1,4 @@
-# MLflow Workshop for Bioinformatics Graduate Students
+# MLflow for Bioinformatics
 
 Welcome to the MLflow Workshop! In this session, we'll explore how MLflow can enhance your bioinformatics research by tracking experiments, managing models, and improving reproducibility. We'll work through a Jupyter Notebook that demonstrates these concepts using a real-world bioinformatics dataset.
 
