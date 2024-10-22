@@ -102,7 +102,7 @@ You have three options to run the notebook:
 
 #### Prerequisites
 
-- **Python 3.7+** installed. We recommend using [Anaconda Distribution](https://www.anaconda.com/products/individual) for package management.
+- **Python 3.10+** installed. We recommend using [Anaconda Distribution](https://www.anaconda.com/products/individual) for package management.
 
 #### Steps
 
@@ -116,7 +116,7 @@ You have three options to run the notebook:
 2. **Create a virtual environment** (optional but recommended):
 
    ```bash
-   conda create -n mlflow_env python=3.8
+   conda create -n mlflow_env python=3.10
    conda activate mlflow_env
    ```
 
