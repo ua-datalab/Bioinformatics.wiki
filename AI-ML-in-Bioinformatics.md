@@ -134,7 +134,7 @@ Here are a few examples of groups that were able to take this technology and giv
 
 This paper investigates the use of machine learning algorithms to infer trait-matching and predict species interactions in ecological networks. 
 
-Specifically, the authors compare the performance of various machine learning models, including** random forests**, **boosted regression trees**, **deep neural networks**, and **support vector machines**, with traditional generalized linear models (GLMs) in predicting plant-pollinator interactions based on species traits. 
+Specifically, the authors compare the performance of various machine learning models, including **random forests**, **boosted regression trees**, **deep neural networks**, and **support vector machines**, with traditional generalized linear models (GLMs) in predicting plant-pollinator interactions based on species traits. 
 
 The study finds that the best machine learning models outperform GLMs in both prediction accuracy and identification of the causal trait-trait combinations responsible for interactions. 
 
