@@ -133,6 +133,13 @@ Transparency | Typically transparent | Hard to transparently show decision makin
 [Explainability](https://en.wikipedia.org/wiki/Explainable_artificial_intelligence) | Typically explainable | Hard to show the reasoning process
 
 ***
+### ML/DL Learning Resources
+* [Machine Learning Workshops](https://github.com/clizarraga-UAD7/MLWorkshops/wiki)
+* [Overview of Machine Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/An-Overview-of-Machine-Learning-Algorithms)
+* [Overview of Deep Learning Algoriths](https://github.com/clizarraga-UAD7/Workshops/wiki/Overview-of-Deep-Learning-Algorithms)
+* [An Introduction to Machine Learning with Scikit-Learn](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Machine-Learning)
+* [Machine Learning Digital Resources Library](https://github.com/ua-data7/LearningResources/wiki/Machine-Learning)
+
 
 ---
 ---
