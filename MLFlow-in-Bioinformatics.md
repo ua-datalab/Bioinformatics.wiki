@@ -1,32 +1,14 @@
-## MLFlow in Bioinformatics
+# Leveraging MLflow for Experiment Tracking in Bioinformatics
 
+<br>
 <br>
 <p align="center">
     <img src="https://github.com/ua-datalab/Bioinformatics/blob/main/images/mlflow.png" width="650">
 </p>
 <br>
+<br>
 
 Image credits: [mlflow.org](https://mlflow.org/docs/latest/index.html)
-
----
-
-
-# Leveraging MLflow for Experiment Tracking in Bioinformatics
-<br>
-<br>
-<p align="center">
-    <img src="https://www.mlflow.org/docs/latest/_static/MLflow-logo-final-black.png" width="450">
-</p>
-<br>
-<br>
-<br>
-<p align="center">
-    <img src="https://mlflow.org/docs/latest/_images/mlflow_diagram.png" width="650">
-</p>
-<br>
-
-Image credits: [MLflow Documentation](https://www.mlflow.org/docs/latest/index.html)
-
 ---
 
 > [!IMPORTANT]
