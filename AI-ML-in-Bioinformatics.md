@@ -72,7 +72,10 @@ In summary, machine learning is a versatile tool requiring numeric, high-quality
 
 <summary>Click to Expand: What is Deep Learning?</summary>
 
-<img src="https://github.com/ua-datalab/Bioinformatics/blob/main/images/NeuralNetwork.png" width=640>
+<p><img src="https://greydanus.github.io/assets/what-is/bio_vs_dl.png" width=640>
+
+[Image credit: Sam Greydanus.](https://greydanus.github.io/2016/08/05/what-is/)
+
 
 Neural networks, introduced decades ago, have evolved from simple structures to deep neural networks with multiple layers. Modern deep learning models typically consist of input, hidden, and output layers, leveraging increased computational power to handle more complex architectures.
 
@@ -91,9 +94,9 @@ Unlike traditional machine learning, deep learning automatically detects higher-
 
 **Differences between machine learning using traditional algorithms and machine learning using deep neural networks.**
 
-  | **ML** | **DL**
+  | [**ML**](https://en.wikipedia.org/wiki/Machine_learning) | [**DL**](https://en.wikipedia.org/wiki/Deep_learning)
 -- | -- | --
-[Algorithms](https://en.wikipedia.org/wiki/Algorithm) | Many different ([SVM](https://en.wikipedia.org/wiki/Support_vector_machine), [Decision Trees](https://en.wikipedia.org/wiki/Decision_tree_learning), [kNN](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm), ...) | Defined by architecture ([RNN](https://en.wikipedia.org/wiki/Recurrent_neural_network), [GAN](https://en.wikipedia.org/wiki/Generative_adversarial_network), [LSTM](https://en.wikipedia.org/wiki/Long_short-term_memory), ...)
+[Algorithms](https://en.wikipedia.org/wiki/Algorithm) | Many different ([Support Vector Machines](https://en.wikipedia.org/wiki/Support_vector_machine), [Decision Trees](https://en.wikipedia.org/wiki/Decision_tree_learning), [kNN](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm), ...) | Defined by architecture ([Recurrent Neural Networks](https://en.wikipedia.org/wiki/Recurrent_neural_network), [Generative Adversial Networks](https://en.wikipedia.org/wiki/Generative_adversarial_network), [LSTM](https://en.wikipedia.org/wiki/Long_short-term_memory), ...)
 Data size | Can work well with smaller inputs | Requires large amount of data
 Performance | Typically extremely fast | Computational complexity depends on the architecture
 Features | Hand-crafted | Can be learned
