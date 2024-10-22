@@ -119,7 +119,7 @@ ML/AI has accented this data discovery, but it comes with a couple of caveats:
 
 Here are a few examples of groups that were able to take this technology and give us a window on the potential applications of ML/AI in Bioinformatics.
 
-> ! [!IMPORTANT]
+> [!IMPORTANT]
 > Most of the following examples are searchable through [Papers With Code](https://paperswithcode.com/): a powerful website that allows to look for papers that have made their code available.
 >
 > This is extremely useful for folks (and skeptics!) that want to take a look at the code itself!
