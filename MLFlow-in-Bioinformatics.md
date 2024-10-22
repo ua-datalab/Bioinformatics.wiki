@@ -117,7 +117,7 @@ Ensure you have all the required libraries installed: `pandas`, `numpy`, `scikit
 - **Install MLflow** by running the following cell at the beginning of your notebook:
 
   ```python
-  !pip install mlflow==2.6.0
+  !pip install mlflow~=2.10
   ```
 
 #### Option 2: CyVerse
@@ -133,7 +133,7 @@ Ensure you have all the required libraries installed: `pandas`, `numpy`, `scikit
 - **Install MLflow** by running the following cell at the beginning of your notebook:
 
   ```python
-  !pip install mlflow==2.6.0
+  !pip install mlflow~=2.10
   ```
 
 #### Option 3: Local Machine with Visual Studio Code (Using Anaconda)
@@ -165,7 +165,7 @@ If you prefer to run the notebook on your local machine using Visual Studio Code
    - **Create a new Conda environment** named `mlflow_env`:
 
      ```bash
-     conda create -n mlflow_env python=3.8
+     conda create -n mlflow_env python=3.10
      ```
 
    - **Activate the environment**:
@@ -193,7 +193,7 @@ If you prefer to run the notebook on your local machine using Visual Studio Code
    - **Install MLflow** (since it's not available via Conda, use pip within the Conda environment):
 
      ```bash
-     pip install mlflow==2.6.0
+     pip install mlflow~=2.10
      ```
 
 7. **Open the Notebook in VS Code**:
