@@ -196,7 +196,3 @@ In this workshop, we've:
 
 - **MLflow Documentation:** [https://mlflow.org/docs/latest/index.html](https://mlflow.org/docs/latest/index.html)
 - **Breast Cancer Dataset Info:** [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+(Diagnostic))
-
----
-
-*Feel free to adapt this notebook to your needs or reach out if you have any questions!*
