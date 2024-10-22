@@ -145,7 +145,6 @@ Transparency | Typically transparent | Hard to transparently show decision makin
 
 
 ---
----
 
 ## Real World Applications
 
@@ -171,19 +170,19 @@ Here are a few examples of groups that were able to take this technology and giv
 
 This paper investigates the use of machine learning algorithms to infer trait-matching and predict species interactions in ecological networks. 
 
-Specifically, the authors compare the performance of various machine learning models, including** random forests**, **boosted regression trees**, **deep neural networks**, and **support vector machines**, with traditional generalized linear models (GLMs) in predicting plant-pollinator interactions based on species traits. 
+Specifically, the authors compare the performance of various machine learning models, including **random forests**, **boosted regression trees**, **deep neural networks**, and **support vector machines**, with traditional generalized linear models (GLMs) in predicting plant-pollinator interactions based on species traits. 
 
 The study finds that the best machine learning models outperform GLMs in both prediction accuracy and identification of the causal trait-trait combinations responsible for interactions. 
 
  The study compares the performance of seven ML models:
 
-- Random Forest (RF)
-- Boosted Regression Trees (BRT)
-- Deep Neural Networks (DNN)
-- Convolutional Neural Networks (CNN)
-- Support Vector Machines (SVM)
-- Naïve Bayes
-- k-Nearest Neighbor (kNN)
+- [Random Forest (RF)](https://en.wikipedia.org/wiki/Random_forest)
+- [Boosted Regression Trees (BRT)](https://en.wikipedia.org/wiki/Boosting_(machine_learning))
+- [Deep Neural Networks (DNN)](https://en.wikipedia.org/wiki/Neural_network_(machine_learning))
+- [Convolutional Neural Networks (CNN)](https://en.wikipedia.org/wiki/Convolutional_neural_network)
+- [Support Vector Machines (SVM)](https://en.wikipedia.org/wiki/Support_vector_machine)
+- [Naïve Bayes](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)
+- [k-Nearest Neighbor (kNN)](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm)
 
 This advantage stems from ML models' ability to:
 
