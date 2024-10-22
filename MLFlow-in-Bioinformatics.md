@@ -101,59 +101,141 @@ To participate in the hands-on session, please access the Jupyter Notebook provi
 
 - **GitHub Repository**: [MLflow_Bioinformatics_Workshop.ipynb](https://github.com/ua-datalab/Bioinformatics/blob/main/Workshops/MLflow/MLflow_Bioinformatics_Workshop.ipynb)
 
-You have three options to run the notebook:
 
-### Option 1: Google Colab
+### Setup Environment
 
-1. Open the notebook directly in Google Colab:
+Ensure you have all the required libraries installed: `pandas`, `numpy`, `scikit-learn`, `matplotlib`, and `mlflow`.
 
-   [Open in Colab](https://colab.research.google.com/github/ua-datalab/Bioinformatics/blob/main/Workshops/MLflow/MLflow_Bioinformatics_Workshop.ipynb)
+#### Option 1: Google Colab
 
-2. Ensure you have a Google account to access Colab.
+- **Open the notebook directly in Google Colab**:
 
-### Option 2: CyVerse
+  [Open in Colab](https://colab.research.google.com/)
 
-1. Log in to your [CyVerse](https://cyverse.org/) account.
+- Ensure you have a Google account to access Colab.
 
-2. Launch the **JupyterLab** application from the CyVerse Discovery Environment.
+- **Install MLflow** by running the following cell at the beginning of your notebook:
 
-3. Upload the notebook file `MLflow_Bioinformatics_Workshop.ipynb` to your workspace.
+  ```python
+  !pip install mlflow==2.6.0
+  ```
 
-4. Open the notebook in JupyterLab.
+#### Option 2: CyVerse
 
-### Option 3: Local Machine
+- **Log in to your CyVerse account.**
 
-#### Prerequisites
+- **Launch the JupyterLab application** from the CyVerse Discovery Environment.
 
-- **Python 3.8+** installed. We recommend using [Anaconda Distribution](https://www.anaconda.com/products/individual) for package management.
+- **Upload the notebook file** `MLflow_Bioinformatics_Workshop.ipynb` to your workspace.
 
-#### Steps
+- **Open the notebook** in JupyterLab.
 
-1. **Clone the repository**:
+- **Install MLflow** by running the following cell at the beginning of your notebook:
 
-   ```bash
-   git clone https://github.com/ua-datalab/Bioinformatics.git
-   cd Bioinformatics/Workshops/MLflow
-   ```
+  ```python
+  !pip install mlflow==2.6.0
+  ```
 
-2. **Create a virtual environment** (optional but recommended):
+#### Option 3: Local Machine with Visual Studio Code (Using Anaconda)
 
-   ```bash
-   conda create -n mlflow_env python=3.10
-   conda activate mlflow_env
-   ```
+If you prefer to run the notebook on your local machine using Visual Studio Code and Anaconda:
 
-3. **Install required libraries**:
+1. **Install Visual Studio Code**:
 
-   ```bash
-   pip install mlflow scikit-learn pandas seaborn jupyter
-   ```
+   - Download and install VS Code from the [official website](https://code.visualstudio.com/).
 
-4. **Launch Jupyter Notebook**:
+2. **Install the Python Extension**:
 
-   ```bash
-   jupyter notebook MLflow_Bioinformatics_Workshop.ipynb
-   ```
+   - Open VS Code.
+   - Go to the Extensions view by clicking on the Extensions icon on the Activity Bar on the side of VS Code or pressing `Ctrl+Shift+X` (`Cmd+Shift+X` on macOS).
+   - Search for **"Python"** and install the extension published by Microsoft.
+
+3. **Install the Jupyter Extension**:
+
+   - In the Extensions view, search for **"Jupyter"** and install the extension published by Microsoft.
+
+4. **Install Anaconda Distribution** (if not already installed):
+
+   - Download and install Anaconda from the [official website](https://www.anaconda.com/products/distribution) (Python 3.8 or higher is recommended).
+
+5. **Create a Conda Environment**:
+
+   - Open **Anaconda Prompt** (Windows) or **Terminal** (macOS/Linux).
+
+   - **Create a new Conda environment** named `mlflow_env`:
+
+     ```bash
+     conda create -n mlflow_env python=3.8
+     ```
+
+   - **Activate the environment**:
+
+     - On Windows:
+
+       ```bash
+       conda activate mlflow_env
+       ```
+
+     - On macOS/Linux:
+
+       ```bash
+       source activate mlflow_env
+       ```
+
+6. **Install the Required Libraries in the Conda Environment**:
+
+   - **Install libraries via Conda**:
+
+     ```bash
+     conda install pandas numpy scikit-learn matplotlib
+     ```
+
+   - **Install MLflow** (since it's not available via Conda, use pip within the Conda environment):
+
+     ```bash
+     pip install mlflow==2.6.0
+     ```
+
+7. **Open the Notebook in VS Code**:
+
+   - **Open VS Code**.
+   - **Open the folder** containing your notebook file (`MLflow_Bioinformatics_Workshop.ipynb`):
+     - Go to `File` > `Open Folder` and select the folder where your notebook is saved.
+   - In the Explorer view (usually on the left side), click on the notebook file to open it.
+
+8. **Select the Conda Environment in VS Code**:
+
+   - In VS Code, select the Python interpreter associated with your Conda environment:
+
+     - Press `Ctrl+Shift+P` (`Cmd+Shift+P` on macOS) to open the Command Palette.
+     - Type `Python: Select Interpreter` and select it.
+     - Choose the interpreter that corresponds to your `mlflow_env` Conda environment. It should display something like `Python 3.8.10 ('mlflow_env': conda)`.
+
+9. **Select the Kernel**:
+
+   - At the top right of the notebook editor, you should see the kernel information.
+   - Ensure that the kernel selected is the one from your Conda environment where you installed the libraries.
+   - Click on the kernel name to change or verify the kernel.
+
+10. **Verify the Installation**:
+
+    - To confirm that all libraries are installed correctly, run the following import statements at the beginning of your notebook:
+
+      ```python
+      import mlflow
+      import pandas as pd
+      import numpy as np
+      import sklearn
+      import matplotlib
+      ```
+
+    - If no errors occur, you're all set!
+
+---
+
+Now you're ready to proceed with the workshop notebook using Visual Studio Code and Anaconda on your local machine!
+
+*Note: Always ensure that your Conda environment is activated when working on your project to avoid any package conflicts.*
 
 ---
 
