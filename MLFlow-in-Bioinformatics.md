@@ -70,6 +70,38 @@ Image credits: [mlflow.org](https://mlflow.org/docs/latest/index.html)
 
 This workshop introduces **MLflow**, an open-source platform designed to streamline the machine learning lifecycle. Participants will learn how MLflow can enhance reproducibility and collaboration in bioinformatics by tracking experiments, packaging code, and sharing models.
 
+## What is MLflow?
+
+<br>
+<br>
+<p align="center">
+    <img src="https://mlflow.org/docs/latest/_static/images/MLflow-logo-final-black.png" width="450">
+</p>
+<br>
+
+Image source: [MLflow Documentation](https://mlflow.org/docs/latest/index.html)
+
+**MLflow** is an open-source platform for managing the end-to-end machine learning lifecycle. It tackles four primary functions:
+
+1. **Experiment Tracking**: Recording and querying experiments, code, data, and results.
+2. **Model Packaging**: Packaging ML code in a reusable, reproducible form in order to share with other data scientists or transfer to production.
+3. **Model Management**: Centralized management and deployment of models from a variety of ML libraries.
+4. **Model Registry**: A collaborative hub to share and manage ML models.
+
+### Why MLflow in Bioinformatics?
+
+- **Reproducibility**: Bioinformatics experiments often involve complex pipelines and large datasets. MLflow helps in tracking parameters, versions, and outputs, ensuring experiments can be replicated.
+- **Collaboration**: Facilitates sharing of results and models among team members.
+- **Scalability**: Manages multiple experiments efficiently, allowing researchers to focus on analysis rather than logistics.
+- **Integration**: Works well with popular ML libraries and can be integrated into existing bioinformatics workflows.
+
+### Key Components of MLflow
+
+1. **MLflow Tracking**: API and UI for logging parameters, code versions, metrics, and output files.
+2. **MLflow Projects**: Standard format for packaging reusable data science code.
+3. **MLflow Models**: A standard format for packaging machine learning models that can be used in various downstream tools.
+4. **Model Registry**: Store, annotate, discover, and manage models in a central repository.
+
 ---
 
 ## Getting Started
