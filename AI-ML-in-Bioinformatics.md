@@ -106,7 +106,6 @@ Transparency | Typically transparent | Hard to transparently show decision makin
 ***
 
 ---
----
 
 ## Real World Applications
 
