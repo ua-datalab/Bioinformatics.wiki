@@ -258,21 +258,21 @@ plt.figure(figsize=(10, 8))
 sns.heatmap(correlation_matrix, annot=True, cmap='coolwarm', fmt=".2f")
 plt.title('Correlation Matrix of Data Columns')
 plt.show()
-'''
+```
 
 ```python
 # SkinThickness vs Insulin
 from matplotlib import pyplot as plt
 data.plot(kind='scatter', x='SkinThickness', y='Insulin', s=32, alpha=.8)
 plt.gca().spines[['top', 'right',]].set_visible(False)
-'''
+```
 
 ```python
 ## BloodPressure vs SkinThickness
 from matplotlib import pyplot as plt
 data.plot(kind='scatter', x='BloodPressure', y='SkinThickness', s=32, alpha=.8)
 plt.gca().spines[['top', 'right',]].set_visible(False)
-'''
+```
 
 
 #### 4. Data Preprocessing
