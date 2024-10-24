@@ -268,7 +268,7 @@ plt.gca().spines[['top', 'right',]].set_visible(False)
 ```
 
 ```python
-## BloodPressure vs SkinThickness
+# BloodPressure vs SkinThickness
 from matplotlib import pyplot as plt
 data.plot(kind='scatter', x='BloodPressure', y='SkinThickness', s=32, alpha=.8)
 plt.gca().spines[['top', 'right',]].set_visible(False)
@@ -284,11 +284,8 @@ data.isnull().sum()
 # Split features and target
 X = data.drop('Outcome', axis=1)
 y = data['Outcome']
-```
 
-#### 4. Split Data into Training and Testing Sets
-
-```python
+# Split Data into Training and Testing Sets
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
 ```
 
