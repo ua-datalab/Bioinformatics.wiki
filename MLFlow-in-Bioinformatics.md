@@ -117,7 +117,7 @@ Ensure you have all the required libraries installed: `pandas`, `numpy`, `scikit
 - **Install MLflow** by running the following cell at the beginning of your notebook:
 
   ```python
-  !pip install mlflow~=2.10
+  !pip install mlflow pandas scikit-learn numpy
   ```
 
 #### Option 2: CyVerse
@@ -133,7 +133,7 @@ Ensure you have all the required libraries installed: `pandas`, `numpy`, `scikit
 - **Install MLflow** by running the following cell at the beginning of your notebook:
 
   ```python
-  !pip install mlflow~=2.10
+  !pip install mlflow pandas scikit-learn numpy
   ```
 
 #### Option 3: Local Machine with Visual Studio Code (Using Anaconda)
@@ -154,46 +154,13 @@ If you prefer to run the notebook on your local machine using Visual Studio Code
 
    - In the Extensions view, search for **"Jupyter"** and install the extension published by Microsoft.
 
-4. **Install Anaconda Distribution** (if not already installed):
 
-   - Download and install Anaconda from the [official website](https://www.anaconda.com/products/distribution) (Python 3.8 or higher is recommended).
-
-5. **Create a Conda Environment**:
-
-   - Open **Anaconda Prompt** (Windows) or **Terminal** (macOS/Linux).
-
-   - **Create a new Conda environment** named `mlflow_env`:
-
-     ```bash
-     conda create -n mlflow_env python=3.10
-     ```
-
-   - **Activate the environment**:
-
-     - On Windows:
-
-       ```bash
-       conda activate mlflow_env
-       ```
-
-     - On macOS/Linux:
-
-       ```bash
-       source activate mlflow_env
-       ```
-
-6. **Install the Required Libraries in the Conda Environment**:
+4. **Install the Required Libraries in the Conda Environment**:
 
    - **Install libraries via Conda**:
 
      ```bash
-     conda install pandas numpy scikit-learn matplotlib
-     ```
-
-   - **Install MLflow** (since it's not available via Conda, use pip within the Conda environment):
-
-     ```bash
-     pip install mlflow~=2.10
+     pip install mlflow pandas scikit-learn numpy
      ```
 
 7. **Open the Notebook in VS Code**:
@@ -271,13 +238,44 @@ from sklearn.metrics import classification_report, roc_auc_score
 
 ```python
 # Load dataset
-data = pd.read_csv('https://raw.githubusercontent.com/ua-datalab/Bioinformatics/main/Datasets/pima-indians-diabetes.csv')
+data = pd.read_csv('pima-indian-diabetes.csv')
 
 # Display first few rows
 data.head()
 ```
 
-#### 3. Data Preprocessing
+#### 3. Analysis
+```python
+# Correlation between different columns
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+# Calculate the correlation matrix
+correlation_matrix = data.corr()
+
+# Plot the correlation matrix using a heatmap
+plt.figure(figsize=(10, 8))
+sns.heatmap(correlation_matrix, annot=True, cmap='coolwarm', fmt=".2f")
+plt.title('Correlation Matrix of Data Columns')
+plt.show()
+'''
+
+```python
+# SkinThickness vs Insulin
+from matplotlib import pyplot as plt
+data.plot(kind='scatter', x='SkinThickness', y='Insulin', s=32, alpha=.8)
+plt.gca().spines[['top', 'right',]].set_visible(False)
+'''
+
+```python
+## BloodPressure vs SkinThickness
+from matplotlib import pyplot as plt
+data.plot(kind='scatter', x='BloodPressure', y='SkinThickness', s=32, alpha=.8)
+plt.gca().spines[['top', 'right',]].set_visible(False)
+'''
+
+
+#### 4. Data Preprocessing
 
 ```python
 # Check for missing values
