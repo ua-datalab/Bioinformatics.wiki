@@ -8,9 +8,14 @@
 <br>
 <br>
 
-Image credits: [mlflow.org](https://mlflow.org/docs/latest/index.html)
+Image credit: [mlflow.org](https://mlflow.org/docs/latest/index.html)
 
 ---
+
+## Workshop Schedule
+
+> **Date**: October 29
+> **Time**: 3:00 PM – 4:00 PM
 
 > [!IMPORTANT]
 > :clock1: **Schedule**
@@ -35,13 +40,12 @@ Image credits: [mlflow.org](https://mlflow.org/docs/latest/index.html)
 > - Apply MLflow to a bioinformatics machine learning task
 > - Explore ways to improve reproducibility and collaboration in research projects
 
-<br>
-
 ---
 
 ## Table of Contents
 
 - [Topic Overview](#topic-overview)
+- [Introduction to MLflow](#introduction-to-mlflow)
 - [Getting Started](#getting-started)
   - [Option 1: Google Colab](#option-1-google-colab)
   - [Option 2: CyVerse](#option-2-cyverse)
@@ -49,49 +53,49 @@ Image credits: [mlflow.org](https://mlflow.org/docs/latest/index.html)
 - [Hands-On Session: Experiment Tracking with MLflow](#hands-on-session-experiment-tracking-with-mlflow)
   - [Overview](#overview)
   - [Dataset](#dataset)
-  - [Steps](#steps)
-    - [1. Import Libraries](#1-import-libraries)
-    - [2. Load and Explore the Dataset](#2-load-and-explore-the-dataset)
-    - [3. Data Preprocessing](#3-data-preprocessing)
-    - [4. Split Data into Training and Testing Sets](#4-split-data-into-training-and-testing-sets)
-    - [5. Set Up MLflow Experiment](#5-set-up-mlflow-experiment)
-    - [6. Define and Run Experiments](#6-define-and-run-experiments)
-    - [7. Viewing Experiment Results](#7-viewing-experiment-results)
-    - [8. Visualize Performance](#8-visualize-performance)
-    - [9. Load the Best Model](#9-load-the-best-model)
+  - [Step-by-Step Guide](#step-by-step-guide)
 - [Closing Remarks and Resources](#closing-remarks-and-resources)
   - [Additional Resources](#additional-resources)
 - [Next Steps](#next-steps)
 - [Notebook Access](#notebook-access)
+- [Common Issues and Troubleshooting](#common-issues-and-troubleshooting)
+- [Q&A and Closing](#q&a-and-closing)
 
 ---
 
 ## Topic Overview
 
-This workshop introduces **MLflow**, an open-source platform designed to streamline the machine learning lifecycle. Participants will learn how MLflow can enhance reproducibility and collaboration in bioinformatics by tracking experiments, packaging code, and sharing models.
+In this workshop, we will explore how **MLflow** can be leveraged for experiment tracking in bioinformatics. We will discuss the importance of reproducibility in bioinformatics research and how MLflow can facilitate this by providing tools for tracking experiments, managing models, and promoting collaboration.
 
-## What is MLflow?
+---
 
-**MLflow** is an open-source platform for managing the end-to-end machine learning lifecycle. It tackles four primary functions:
+## Introduction to MLflow
+
+**Presenter's Notes**:
+
+*Welcome everyone to today's workshop on leveraging MLflow for experiment tracking in bioinformatics. Over the next hour, we'll dive into how MLflow can enhance your bioinformatics workflows by improving reproducibility and collaboration.*
+
+### What is MLflow?
+
+**Presenter's Notes**:
+
+*MLflow is an open-source platform designed to manage the end-to-end machine learning lifecycle. It addresses four key challenges:*
 
 1. **Experiment Tracking**: Recording and querying experiments, code, data, and results.
-2. **Model Packaging**: Packaging ML code in a reusable, reproducible form in order to share with other data scientists or transfer to production.
-3. **Model Management**: Centralized management and deployment of models from a variety of ML libraries.
+2. **Model Packaging**: Packaging ML code in a reusable and reproducible form to share with others or transfer to production.
+3. **Model Management**: Centralized management and deployment of models from various ML libraries.
 4. **Model Registry**: A collaborative hub to share and manage ML models.
 
 ### Why MLflow in Bioinformatics?
 
-- **Reproducibility**: Bioinformatics experiments often involve complex pipelines and large datasets. MLflow helps in tracking parameters, versions, and outputs, ensuring experiments can be replicated.
-- **Collaboration**: Facilitates sharing of results and models among team members.
-- **Scalability**: Manages multiple experiments efficiently, allowing researchers to focus on analysis rather than logistics.
-- **Integration**: Works well with popular ML libraries and can be integrated into existing bioinformatics workflows.
+**Presenter's Notes**:
 
-### Key Components of MLflow
+*In bioinformatics, experiments can become quite complex, involving large datasets and intricate pipelines. Reproducibility is critical. MLflow helps in:*
 
-1. **MLflow Tracking**: API and UI for logging parameters, code versions, metrics, and output files.
-2. **MLflow Projects**: Standard format for packaging reusable data science code.
-3. **MLflow Models**: A standard format for packaging machine learning models that can be used in various downstream tools.
-4. **Model Registry**: Store, annotate, discover, and manage models in a central repository.
+- **Reproducibility**: By tracking parameters, versions, and outputs, ensuring experiments can be replicated.
+- **Collaboration**: Facilitating sharing of results and models among team members.
+- **Scalability**: Managing multiple experiments efficiently.
+- **Integration**: Working seamlessly with popular ML libraries and existing workflows.
 
 ---
 
@@ -101,6 +105,9 @@ To participate in the hands-on session, please access the Jupyter Notebook provi
 
 - **GitHub Repository**: [MLflow_Bioinformatics_Workshop.ipynb](https://github.com/ua-datalab/Bioinformatics/blob/main/Workshops/MLflow/MLflow_Bioinformatics_Workshop.ipynb)
 
+**Presenter's Notes**:
+
+*We'll be working through a Jupyter Notebook during the hands-on session. Please make sure you have access to it via one of the options below.*
 
 ### Setup Environment
 
@@ -110,19 +117,19 @@ Ensure you have all the required libraries installed: `pandas`, `numpy`, `scikit
 
 - **Open the notebook directly in Google Colab**:
 
-  [Open in Colab](https://colab.research.google.com/)
+  [Open in Colab](https://colab.research.google.com/github/ua-datalab/Bioinformatics/blob/main/Workshops/MLflow/MLflow_Bioinformatics_Workshop.ipynb)
 
 - Ensure you have a Google account to access Colab.
 
-- **Install MLflow** by running the following cell at the beginning of your notebook:
+- **Install MLflow and Required Libraries** by running the following cell at the beginning of your notebook:
 
   ```python
-  !pip install mlflow pandas scikit-learn numpy
+  !pip install mlflow pandas scikit-learn numpy matplotlib
   ```
 
 #### Option 2: CyVerse
 
-- **Log in to your CyVerse account.**
+- **Log in to your CyVerse account**.
 
 - **Launch the JupyterLab application** from the CyVerse Discovery Environment.
 
@@ -130,79 +137,55 @@ Ensure you have all the required libraries installed: `pandas`, `numpy`, `scikit
 
 - **Open the notebook** in JupyterLab.
 
-- **Install MLflow** by running the following cell at the beginning of your notebook:
+- **Install MLflow and Required Libraries** by running the following cell at the beginning of your notebook:
 
   ```python
-  !pip install mlflow pandas scikit-learn numpy
+  !pip install mlflow pandas scikit-learn numpy matplotlib
   ```
 
-#### Option 3: Local Machine with Visual Studio Code (Using Anaconda)
+#### Option 3: Local Machine
 
-If you prefer to run the notebook on your local machine using Visual Studio Code and Anaconda:
+**Presenter's Notes**:
 
-1. **Install Visual Studio Code**:
+*If you're using your local machine, make sure you have Python 3.8+ and Jupyter Notebook or JupyterLab installed. You can use Anaconda to manage your Python environments.*
 
-   - Download and install VS Code from the [official website](https://code.visualstudio.com/).
+##### Steps:
 
-2. **Install the Python Extension**:
+1. **Install Anaconda** (if not already installed):
 
-   - Open VS Code.
-   - Go to the Extensions view by clicking on the Extensions icon on the Activity Bar on the side of VS Code or pressing `Ctrl+Shift+X` (`Cmd+Shift+X` on macOS).
-   - Search for **"Python"** and install the extension published by Microsoft.
+   - Download Anaconda from the [official website](https://www.anaconda.com/products/distribution).
 
-3. **Install the Jupyter Extension**:
+2. **Create a Conda Environment**:
 
-   - In the Extensions view, search for **"Jupyter"** and install the extension published by Microsoft.
+   ```bash
+   conda create -n mlflow_env python=3.8
+   ```
 
+3. **Activate the Environment**:
 
-4. **Install the Required Libraries in the Conda Environment**:
+   ```bash
+   conda activate mlflow_env
+   ```
 
-   - **Install libraries via Conda**:
+4. **Install Required Libraries**:
 
-     ```bash
-     pip install mlflow pandas scikit-learn numpy
-     ```
+   ```bash
+   pip install mlflow pandas scikit-learn numpy matplotlib
+   ```
 
-7. **Open the Notebook in VS Code**:
+5. **Launch Jupyter Notebook**:
 
-   - **Open VS Code**.
-   - **Open the folder** containing your notebook file (`MLflow_Bioinformatics_Workshop.ipynb`):
-     - Go to `File` > `Open Folder` and select the folder where your notebook is saved.
-   - In the Explorer view (usually on the left side), click on the notebook file to open it.
+   ```bash
+   jupyter notebook
+   ```
 
-8. **Select the Conda Environment in VS Code**:
+6. **Open the Notebook**:
 
-   - In VS Code, select the Python interpreter associated with your Conda environment:
+   - Navigate to the directory containing `MLflow_Bioinformatics_Workshop.ipynb` and open it.
 
-     - Press `Ctrl+Shift+P` (`Cmd+Shift+P` on macOS) to open the Command Palette.
-     - Type `Python: Select Interpreter` and select it.
-     - Choose the interpreter that corresponds to your `mlflow_env` Conda environment. It should display something like `Python 3.8.10 ('mlflow_env': conda)`.
+7. **Ensure the Kernel is Set Correctly**:
 
-9. **Select the Kernel**:
-
-   - At the top right of the notebook editor, you should see the kernel information.
-   - Ensure that the kernel selected is the one from your Conda environment where you installed the libraries.
-   - Click on the kernel name to change or verify the kernel.
-
-10. **Verify the Installation**:
-
-    - To confirm that all libraries are installed correctly, run the following import statements at the beginning of your notebook:
-
-      ```python
-      import mlflow
-      import pandas as pd
-      import numpy as np
-      import sklearn
-      import matplotlib
-      ```
-
-    - If no errors occur, you're all set!
-
----
-
-Now you're ready to proceed with the workshop notebook using Visual Studio Code and Anaconda on your local machine!
-
-*Note: Always ensure that your Conda environment is activated when working on your project to avoid any package conflicts.*
+   - In the notebook, select the kernel associated with `mlflow_env`.
 
 ---
 
@@ -210,156 +193,191 @@ Now you're ready to proceed with the workshop notebook using Visual Studio Code 
 
 ### Overview
 
-In this session, we'll:
+**Presenter's Notes**:
 
-- Use a bioinformatics dataset to build a machine learning model.
-- Implement MLflow to track experiments.
-- Analyze results to identify the best-performing model.
+*In this hands-on session, we'll be working with a real dataset to build a machine learning model and use MLflow to track our experiments. This will give you practical experience with how MLflow can be integrated into your bioinformatics workflows.*
 
 ### Dataset
 
-We'll work with the **Pima Indians Diabetes Dataset**, which contains medical data for predicting diabetes onset. Although not a genomic dataset, it serves as a suitable example for understanding MLflow in a bioinformatics context.
+We will use the **Breast Cancer Wisconsin Dataset**, which is a classic dataset for binary classification tasks in bioinformatics.
 
-### Steps
+### Step-by-Step Guide
 
 #### 1. Import Libraries
+
+**Presenter's Notes**:
+
+*First, let's import the necessary libraries.*
 
 ```python
 import mlflow
 import mlflow.sklearn
 import pandas as pd
-import seaborn as sns
+import numpy as np
+from sklearn.datasets import load_breast_cancer
 from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import StandardScaler
 from sklearn.ensemble import RandomForestClassifier
-from sklearn.metrics import classification_report, roc_auc_score
+from sklearn.metrics import accuracy_score, roc_auc_score, roc_curve, classification_report
+import matplotlib.pyplot as plt
+%matplotlib inline
 ```
 
 #### 2. Load and Explore the Dataset
 
-```python
-# Load dataset
-data = pd.read_csv('pima-indian-diabetes.csv')
+**Presenter's Notes**:
 
-# Display first few rows
-data.head()
+*We'll load the dataset and take a quick look at it.*
+
+```python
+# Load the dataset
+data = load_breast_cancer()
+df = pd.DataFrame(data.data, columns=data.feature_names)
+df['target'] = data.target
+
+# Display the first few rows
+df.head()
 ```
 
-#### 3. Analysis
+**Explanation**:
+
+- The dataset contains features computed from digitized images of breast masses.
+- The target variable indicates whether the tumor is malignant or benign.
+
+#### 3. Data Preprocessing
+
+**Presenter's Notes**:
+
+*Let's prepare the data for modeling. We'll separate the features and the target, and then split the data into training and testing sets.*
+
 ```python
-# Correlation between different columns
-import matplotlib.pyplot as plt
-import seaborn as sns
+# Separate features and target
+X = df.drop('target', axis=1)
+y = df['target']
 
-# Calculate the correlation matrix
-correlation_matrix = data.corr()
+# Split into training and testing sets
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, stratify=y, random_state=42)
 
-# Plot the correlation matrix using a heatmap
-plt.figure(figsize=(10, 8))
-sns.heatmap(correlation_matrix, annot=True, cmap='coolwarm', fmt=".2f")
-plt.title('Correlation Matrix of Data Columns')
-plt.show()
+# Feature scaling
+scaler = StandardScaler()
+X_train = scaler.fit_transform(X_train)
+X_test = scaler.transform(X_test)
 ```
 
+**Explanation**:
+
+- We perform standard scaling to normalize the feature values.
+
+#### 4. Set Up MLflow Experiment
+
+**Presenter's Notes**:
+
+*Now, let's set up an MLflow experiment to start tracking our runs.*
+
 ```python
-# SkinThickness vs Insulin
-from matplotlib import pyplot as plt
-data.plot(kind='scatter', x='SkinThickness', y='Insulin', s=32, alpha=.8)
-plt.gca().spines[['top', 'right',]].set_visible(False)
+mlflow.set_experiment("Breast_Cancer_Classification")
 ```
 
-```python
-# BloodPressure vs SkinThickness
-from matplotlib import pyplot as plt
-data.plot(kind='scatter', x='BloodPressure', y='SkinThickness', s=32, alpha=.8)
-plt.gca().spines[['top', 'right',]].set_visible(False)
-```
+#### 5. Define and Run Experiments
 
+**Presenter's Notes**:
 
-#### 4. Data Preprocessing
+*We'll define a function to train the model and log the parameters and metrics using MLflow. We'll run experiments with different hyperparameters.*
 
 ```python
-# Check for missing values
-data.isnull().sum()
+def run_experiment(n_estimators, max_depth):
+    with mlflow.start_run():
+        # Log parameters
+        mlflow.log_param("n_estimators", n_estimators)
+        mlflow.log_param("max_depth", max_depth)
 
-# Split features and target
-X = data.drop('Outcome', axis=1)
-y = data['Outcome']
+        # Initialize and train the model
+        model = RandomForestClassifier(n_estimators=n_estimators, max_depth=max_depth, random_state=42)
+        model.fit(X_train, y_train)
 
-# Split Data into Training and Testing Sets
-X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
-```
+        # Make predictions
+        y_pred = model.predict(X_test)
+        y_proba = model.predict_proba(X_test)[:, 1]
 
-#### 5. Set Up MLflow Experiment
+        # Calculate metrics
+        accuracy = accuracy_score(y_test, y_pred)
+        roc_auc = roc_auc_score(y_test, y_proba)
 
-```python
-mlflow.set_experiment("Bioinformatics_Diabetes_Prediction")
-```
+        # Log metrics
+        mlflow.log_metric("accuracy", accuracy)
+        mlflow.log_metric("roc_auc", roc_auc)
 
-#### 6. Define and Run Experiments
+        # Log model
+        mlflow.sklearn.log_model(model, "random_forest_model")
 
-We'll test different hyperparameters for the Random Forest model.
+        # Log confusion matrix as an artifact
+        from sklearn.metrics import confusion_matrix
+        import seaborn as sns
+        cm = confusion_matrix(y_test, y_pred)
+        plt.figure(figsize=(6,4))
+        sns.heatmap(cm, annot=True, fmt='d', cmap='Blues')
+        plt.title('Confusion Matrix')
+        plt.ylabel('Actual')
+        plt.xlabel('Predicted')
+        plt.savefig("confusion_matrix.png")
+        mlflow.log_artifact("confusion_matrix.png")
+        plt.close()
 
-```python
+        # Print metrics
+        print(f"Parameters: n_estimators={n_estimators}, max_depth={max_depth}")
+        print(f"Accuracy: {accuracy:.4f}, ROC AUC: {roc_auc:.4f}")
+
+# Run experiments with different hyperparameters
 n_estimators_list = [50, 100, 150]
 max_depth_list = [5, 10, 15]
 
 for n_estimators in n_estimators_list:
     for max_depth in max_depth_list:
-        with mlflow.start_run():
-            # Model training
-            rf = RandomForestClassifier(n_estimators=n_estimators, max_depth=max_depth, random_state=42)
-            rf.fit(X_train, y_train)
-
-            # Predictions
-            y_pred = rf.predict(X_test)
-            y_proba = rf.predict_proba(X_test)[:, 1]
-            auc_score = roc_auc_score(y_test, y_proba)
-
-            # Log parameters and metrics
-            mlflow.log_param("n_estimators", n_estimators)
-            mlflow.log_param("max_depth", max_depth)
-            mlflow.log_metric("roc_auc", auc_score)
-
-            # Log model
-            mlflow.sklearn.log_model(rf, "random_forest_model")
-
-            print(f"Run with n_estimators={n_estimators}, max_depth={max_depth}, AUC={auc_score:.4f}")
+        run_experiment(n_estimators, max_depth)
 ```
 
-#### 7. Viewing Experiment Results
+**Presenter's Notes**:
 
-Since we're in a notebook environment, we can use MLflow's tracking API to retrieve and display results.
+*In this loop, we're testing different combinations of `n_estimators` and `max_depth` to see how they affect the model's performance. MLflow will track each run separately.*
+
+#### 6. Viewing Experiment Results
+
+**Presenter's Notes**:
+
+*Since we're running in a notebook environment, we'll use MLflow's API to retrieve and display the logged results.*
 
 ```python
-from mlflow.tracking import MlflowClient
+# Retrieve experiment ID
+experiment_id = mlflow.get_experiment_by_name("Breast_Cancer_Classification").experiment_id
 
-client = MlflowClient()
-experiment = client.get_experiment_by_name("Bioinformatics_Diabetes_Prediction")
-runs = client.search_runs(experiment_ids=experiment.experiment_id)
+# Fetch all runs from the experiment
+runs = mlflow.search_runs(experiment_ids=experiment_id)
 
-# Create a DataFrame of runs
-runs_df = pd.DataFrame([
-    {
-        'run_id': run.info.run_id,
-        'n_estimators': int(run.data.params['n_estimators']),
-        'max_depth': int(run.data.params['max_depth']),
-        'roc_auc': float(run.data.metrics['roc_auc']),
-    } for run in runs
-])
-
-# Display the runs sorted by AUC score
-runs_df.sort_values(by='roc_auc', ascending=False, inplace=True)
+# Display the runs
+runs_df = runs[["run_id", "params.n_estimators", "params.max_depth", "metrics.accuracy", "metrics.roc_auc"]]
+runs_df.sort_values(by="metrics.roc_auc", ascending=False, inplace=True)
 runs_df.reset_index(drop=True, inplace=True)
 runs_df
 ```
 
-#### 8. Visualize Performance
+**Explanation**:
+
+- We create a DataFrame to organize and sort the experiment runs based on the ROC AUC score.
+
+#### 7. Analyze Results
+
+**Presenter's Notes**:
+
+*Let's analyze the results to identify the best-performing model based on ROC AUC score.*
 
 ```python
-import matplotlib.pyplot as plt
+# Convert parameter columns to numeric
+runs_df['params.n_estimators'] = runs_df['params.n_estimators'].astype(int)
+runs_df['params.max_depth'] = runs_df['params.max_depth'].astype(int)
 
+# Plot performance
 plt.figure(figsize=(10,6))
-sns.lineplot(data=runs_df, x='n_estimators', y='roc_auc', hue='max_depth', marker='o')
+sns.lineplot(data=runs_df, x='params.n_estimators', y='metrics.roc_auc', hue='params.max_depth', marker='o')
 plt.title('Model Performance by Hyperparameters')
 plt.xlabel('Number of Estimators')
 plt.ylabel('ROC AUC Score')
@@ -367,40 +385,73 @@ plt.legend(title='Max Depth')
 plt.show()
 ```
 
-#### 9. Load the Best Model
+**Explanation**:
+
+- The plot helps visualize how different hyperparameters affect the model's performance.
+
+#### 8. Load and Evaluate the Best Model
+
+**Presenter's Notes**:
+
+*We'll load the best model and evaluate it further.*
 
 ```python
-# Get the best run
+# Get the best run ID
 best_run_id = runs_df.iloc[0]['run_id']
 
-# Load the model from the best run
+# Load the model
 best_model = mlflow.sklearn.load_model(f"runs:/{best_run_id}/random_forest_model")
 
-# Evaluate the model
+# Make predictions
 y_pred_best = best_model.predict(X_test)
+
+# Classification report
 print(classification_report(y_test, y_pred_best))
 ```
+
+**Explanation**:
+
+- The classification report provides detailed performance metrics like precision, recall, and F1-score.
+
+#### 9. Interpret Results
+
+**Presenter's Notes**:
+
+*Discuss the performance metrics and what they mean in the context of our classification task.*
+
+- **Accuracy**: The proportion of correct predictions.
+- **Precision**: The accuracy of positive predictions.
+- **Recall**: The ability of the model to find all positive instances.
+- **F1-Score**: The harmonic mean of precision and recall.
+- **ROC AUC**: Measures the model's ability to distinguish between classes.
 
 ---
 
 ## Closing Remarks and Resources
 
-MLflow simplifies the management of machine learning experiments, making it easier to track progress, reproduce results, and collaborate with others. In bioinformatics, where reproducibility is crucial, tools like MLflow can significantly enhance research quality.
+**Presenter's Notes**:
+
+*We've seen how MLflow can be integrated into a machine learning workflow to track experiments, log parameters and metrics, and manage models. This not only enhances reproducibility but also makes collaboration easier.*
 
 ### Additional Resources
 
 - **MLflow Documentation**: [https://mlflow.org/docs/latest/index.html](https://mlflow.org/docs/latest/index.html)
 - **MLflow GitHub Repository**: [https://github.com/mlflow/mlflow](https://github.com/mlflow/mlflow)
-- **CyVerse Learning Materials**: [https://learning.cyverse.org/](https://learning.cyverse.org/)
+- **Tutorials and Examples**: [https://mlflow.org/docs/latest/tutorials-and-examples/index.html](https://mlflow.org/docs/latest/tutorials-and-examples/index.html)
 - **Bioinformatics Data Sources**: [NCBI Datasets](https://www.ncbi.nlm.nih.gov/datasets/), [Ensembl](https://ensembl.org/)
 
 ---
 
 ## Next Steps
 
-- **Experiment Further**: Try different models like Support Vector Machines or Neural Networks.
-- **Extend the Workflow**: Incorporate data preprocessing steps and feature engineering into MLflow tracking.
-- **Collaborate**: Use MLflow's model registry to share models with your team.
+**Presenter's Notes**:
+
+*To continue your journey with MLflow and experiment tracking in bioinformatics:*
+
+- **Experiment with Different Models**: Try other algorithms like Support Vector Machines, Gradient Boosting, etc.
+- **Incorporate Data Preprocessing Steps**: Log data preprocessing and feature engineering steps.
+- **Use MLflow Projects**: Package your code for reproducibility.
+- **Set Up MLflow Tracking Server**: For collaborative work and centralized tracking.
 
 ---
 
@@ -411,12 +462,24 @@ MLflow simplifies the management of machine learning experiments, making it easi
 
 ---
 
-
 ## Common Issues and Troubleshooting
 
+**Presenter's Notes**:
+
+*Before we wrap up, let's discuss some common issues you might encounter:*
+
 - **Environment Conflicts**: Ensure that MLflow and other libraries are installed in the correct environment.
-- **File Permissions**: Check for read/write permissions when logging artifacts.
-- **Version Mismatch**: Use the latest version of MLflow compatible with your environment.
+- **File Permissions**: Check read/write permissions when logging artifacts.
+- **Version Mismatch**: Use compatible versions of MLflow and other dependencies.
+- **Large Artifacts**: Be cautious when logging large files; consider using remote storage solutions if needed.
+
+---
+
+## Q&A and Closing
+
+**Presenter's Notes**:
+
+*Thank you for participating in today's workshop. I hope you found it informative and that you're excited to incorporate MLflow into your bioinformatics projects. Let's open the floor for any questions you might have.*
 
 ---
 
@@ -427,3 +490,19 @@ MLflow simplifies the management of machine learning experiments, making it easi
 ---
 
 **Thank you for participating!** Feel free to reach out with any questions or feedback.
+
+---
+
+**Presenter's Final Notes**:
+
+*Remember, MLflow is a powerful tool that can significantly improve the way we manage machine learning experiments in bioinformatics. By incorporating experiment tracking into your workflows, you'll enhance the reproducibility and reliability of your research.*
+
+---
+
+**Additional Note**:
+
+*Please make sure to save your work and close any running sessions. If you're interested in further workshops or resources, check out our GitHub page or reach out to the Data Lab team.*
+
+---
+
+This concludes our workshop on leveraging MLflow for experiment tracking in bioinformatics. Thank you for your attention and participation!
