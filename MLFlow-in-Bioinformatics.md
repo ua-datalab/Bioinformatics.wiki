@@ -70,6 +70,50 @@ In this workshop, we will explore how **MLflow** can be leveraged for experiment
 ---
 
 ## Introduction to MLflow
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+
+<meta http-equiv="Content-Style-Type" content="text/css">
+<title></title>
+<meta name="Generator" content="Cocoa HTML Writer">
+<meta name="CocoaVersion" content="2575.2">
+<style type="text/css">
+p.p1 {margin: 0.0px 0.0px 8.0px 0.0px; font: 11.0px Times; min-height: 13.0px}
+p.p2 {margin: 0.0px 0.0px 8.0px 0.0px; font: 38.0px Helvetica; color: #ea6b14}
+p.p3 {margin: 24.0px 0.0px 3.0px 0.0px; font: 16.0px Times}
+p.p4 {margin: 0.0px 0.0px 8.0px 0.0px; font: 11.0px 'Times New Roman'; min-height: 12.0px}
+p.p5 {margin: 24.0px 0.0px 4.0px 0.0px; font: 21.0px Helvetica; color: #262626}
+p.p6 {margin: 0.0px 0.0px 8.0px 0.0px; font: 11.0px Times}
+table.t1 {border-collapse: collapse}
+td.td1 {width: 48.2px; background-color: #373545; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #bfbfbf #bfbfbf #bfbfbf #bfbfbf; padding: 0.0px 5.0px 0.0px 5.0px}
+td.td2 {width: 25.9px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #bfbfbf #bfbfbf #bfbfbf #bfbfbf; padding: 0.0px 5.0px 0.0px 5.0px}
+td.td3 {width: 429.1px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #bfbfbf #bfbfbf #bfbfbf #bfbfbf; padding: 0.0px 5.0px 0.0px 5.0px}
+</style>
+</head>
+<body>
+
+  |   | MLFlow: Machine learning life cycle management
+-- | -- | --
+
+
+
+<p class="p3"><b>Date:</b> 21/04/2022</p>
+<p class="p4"><br></p>
+<p class="p5">Abstract</p>
+<p class="p6">In this workshop, we'll talk about how using ML life cycle managers can speed up our work. Data science projects are, by definition, interdisciplinary, comprising teams with diverse levels of computing competence and experience. The data and analysis lifecycle management process is crucial to the reproducibility and sustainability of any DS effort. Any DS project must keep track of the results of exhaustive testing, as well as the associated parameters, metrics, artifacts, source code, and package dependencies. Individuals or teams of data scientists can use tools like MLFlow to create robust and reproducible machine learning pipelines. Due to its comprehensive support for a variety of machine learning frameworks and languages, including Python, R, and Java, MLFlow is designed to be easily incorporated into existing systems. The tracking feature enables developers to save all aspects of an experiment or model, from the code version to the model's parameters and metrics. It is compatible with widely used environmental management frameworks, such as CONDA and DOCKER. Using the visual execution tool, a data scientist may easily recreate tracking processes. Additionally, MLFlow is an open-source project, ensuring the tool's continued availability.</p>
+<p class="p1"><br></p>
+<p class="p5">Detailed Introduction</p>
+
+<p class="p6">Data science (DS) projects are intrinsically interdisciplinary in nature, including teams with varied degrees of computational knowledge and experience with data management. The underlying Machine Learning (ML) methods and analysis workflows utilized in DS projects are frequently composed of constantly growing open-source software stacks, with analysis activities executed on diverse computational infrastructure (workstations, HPC, Cloud, etc.). Managing the data and analysis lifecycle is critical for the reproducibility and long-term sustainability of any DS project. Any DS project must maintain a record of the results of thorough testing, as well as the parameters, metrics, artifacts, source code, and package dependencies connected with them. Additionally, many team members must be able to navigate this data, which necessitates the usage of a platform-independent framework and a robust model provenance system (storage, versioning, reproducibility). We've all had to construct or access an older model in order to react to a colleague or reviewer's question, but do we know the fundamental parameters? Model development, iterative experimentation, and deployment can be accelerated with machine learning lifecycle management such as MLFlow. They enable individuals or teams of data scientists to develop robust and repeatable machine learning pipelines with platform-agnostic model packaging, deployment, and versioning, as well as quality assurance, all without sacrificing their preferred programming language or library, which is critical for the productivity of any DS project.</p>
+<p class="p5">Challenges in (Traditional) ML Development</p>
+<p class="p6">Typical machine learning projects need to track a diverse set of inputs and results. We frequently conduct a huge number of experiments and must keep track of not only the outputs but also the parameters, code, models, and artifacts. Additionally, the majority of machine learning projects involve numerous team members who require access to both experiments and the most recent code versions. This demands a significant degree of coordination amongst all team members.</p>
+
+<p class="p5">How MLFlow Can Help</p>
+<p class="p6">Custom machine learning platforms, such as Facebook's FBLearner and Uber's Michelangelo, exist to address the challenges, but are not publicly available. Additionally, they tailor their frameworks to match their unique requirements. MLFlow's project component provides a platform-independent environment that enables any team member, regardless of the target system, to access the project and, if necessary, replicate any experiment. This is designed to be readily integrated into current applications due to its extensive support for a range of machine learning frameworks and languages, including Python, R, and Java. The project component's user-friendly design and accessibility will appeal to a diverse range of teams. The tracking function enables developers to save every piece associated with an experiment or model, from the code version to the model's parameters and metrics. Its model registry simplifies the process of deploying or accessing already-deployed production models. Additionally, developers can utilize this model registry to monitor the performance of deployed models over time. It is compatible with widely used environment management frameworks such as CONDA and DOCKER, the latter of which can be quickly deployed to multi-cluster production sites with a few Docker file changes.</p>
+<p class="p1"><br></p>
+</body>
+</html>
 
 **Presenter's Notes**:
 
