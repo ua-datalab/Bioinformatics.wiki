@@ -65,42 +65,6 @@ Image credit: [mlflow.org](https://mlflow.org/docs/latest/index.html)
 
 ## Topic Overview
 
-In this workshop, we will explore how **MLflow** can be leveraged for experiment tracking in bioinformatics. We will discuss the importance of reproducibility in bioinformatics research and how MLflow can facilitate this by providing tools for tracking experiments, managing models, and promoting collaboration.
-
----
-
-## Introduction to MLflow
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
-<head>
-
-<meta http-equiv="Content-Style-Type" content="text/css">
-<title></title>
-<meta name="Generator" content="Cocoa HTML Writer">
-<meta name="CocoaVersion" content="2575.2">
-<style type="text/css">
-p.p1 {margin: 0.0px 0.0px 8.0px 0.0px; font: 11.0px Times; min-height: 13.0px}
-p.p2 {margin: 0.0px 0.0px 8.0px 0.0px; font: 38.0px Helvetica; color: #ea6b14}
-p.p3 {margin: 24.0px 0.0px 3.0px 0.0px; font: 16.0px Times}
-p.p4 {margin: 0.0px 0.0px 8.0px 0.0px; font: 11.0px 'Times New Roman'; min-height: 12.0px}
-p.p5 {margin: 24.0px 0.0px 4.0px 0.0px; font: 21.0px Helvetica; color: #262626}
-p.p6 {margin: 0.0px 0.0px 8.0px 0.0px; font: 11.0px Times}
-table.t1 {border-collapse: collapse}
-td.td1 {width: 48.2px; background-color: #373545; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #bfbfbf #bfbfbf #bfbfbf #bfbfbf; padding: 0.0px 5.0px 0.0px 5.0px}
-td.td2 {width: 25.9px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #bfbfbf #bfbfbf #bfbfbf #bfbfbf; padding: 0.0px 5.0px 0.0px 5.0px}
-td.td3 {width: 429.1px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #bfbfbf #bfbfbf #bfbfbf #bfbfbf; padding: 0.0px 5.0px 0.0px 5.0px}
-</style>
-</head>
-<body>
-
-  |   | MLFlow: Machine learning life cycle management
--- | -- | --
-
-
-
-<p class="p3"><b>Date:</b> 21/04/2022</p>
-<p class="p4"><br></p>
-<p class="p5">Abstract</p>
 <p class="p6">In this workshop, we'll talk about how using ML life cycle managers can speed up our work. Data science projects are, by definition, interdisciplinary, comprising teams with diverse levels of computing competence and experience. The data and analysis lifecycle management process is crucial to the reproducibility and sustainability of any DS effort. Any DS project must keep track of the results of exhaustive testing, as well as the associated parameters, metrics, artifacts, source code, and package dependencies. Individuals or teams of data scientists can use tools like MLFlow to create robust and reproducible machine learning pipelines. Due to its comprehensive support for a variety of machine learning frameworks and languages, including Python, R, and Java, MLFlow is designed to be easily incorporated into existing systems. The tracking feature enables developers to save all aspects of an experiment or model, from the code version to the model's parameters and metrics. It is compatible with widely used environmental management frameworks, such as CONDA and DOCKER. Using the visual execution tool, a data scientist may easily recreate tracking processes. Additionally, MLFlow is an open-source project, ensuring the tool's continued availability.</p>
 <p class="p1"><br></p>
 <p class="p5">Detailed Introduction</p>
