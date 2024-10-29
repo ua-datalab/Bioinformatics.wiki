@@ -464,7 +464,3 @@ print(classification_report(y_test, y_pred_best))
 **Additional Note**:
 
 *Please make sure to save your work and close any running sessions. If you're interested in further workshops or resources, check out our GitHub page or reach out to the Data Lab team.*
-
----
-
-This concludes our workshop on leveraging MLflow for experiment tracking in bioinformatics. Thank you for your attention and participation!
