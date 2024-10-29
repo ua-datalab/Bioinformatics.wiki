@@ -452,13 +452,6 @@ print(classification_report(y_test, y_pred_best))
 
 *Thank you for participating in today's workshop. I hope you found it informative and that you're excited to incorporate MLflow into your bioinformatics projects. Let's open the floor for any questions you might have.*
 
----
-
-<p align="center">
-    <img src="https://www.clipartmax.com/png/full/140-1401444_data-science-transparent-icon-data-science-icon-png.png" width="100">
-</p>
-
----
 
 **Thank you for participating!** Feel free to reach out with any questions or feedback.
 
