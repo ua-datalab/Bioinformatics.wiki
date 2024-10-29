@@ -78,13 +78,9 @@ Image credit: [mlflow.org](https://mlflow.org/docs/latest/index.html)
 <p class="p1"><br></p>
 
 
-**Presenter's Notes**:
-
 *Welcome everyone to today's workshop on leveraging MLflow for experiment tracking in bioinformatics. Over the next hour, we'll dive into how MLflow can enhance your bioinformatics workflows by improving reproducibility and collaboration.*
 
 ### What is MLflow?
-
-**Presenter's Notes**:
 
 *MLflow is an open-source platform designed to manage the end-to-end machine learning lifecycle. It addresses four key challenges:*
 
@@ -94,8 +90,6 @@ Image credit: [mlflow.org](https://mlflow.org/docs/latest/index.html)
 4. **Model Registry**: A collaborative hub to share and manage ML models.
 
 ### Why MLflow in Bioinformatics?
-
-**Presenter's Notes**:
 
 *In bioinformatics, experiments can become quite complex, involving large datasets and intricate pipelines. Reproducibility is critical. MLflow helps in:*
 
@@ -112,7 +106,6 @@ To participate in the hands-on session, please access the Jupyter Notebook provi
 
 - **GitHub Repository**: [MLflow_Bioinformatics_Workshop.ipynb](https://github.com/ua-datalab/Bioinformatics/blob/main/MLFlow/Bioinformatics_MLFlow.ipynb)
 
-**Presenter's Notes**:
 
 *We'll be working through a Jupyter Notebook during the hands-on session. Please make sure you have access to it via one of the options below.*
 
@@ -152,7 +145,6 @@ Ensure you have all the required libraries installed: `pandas`, `numpy`, `scikit
 
 #### Option 3: Local Machine
 
-**Presenter's Notes**:
 
 *If you're using your local machine, make sure you have Python 3.8+ and Jupyter Notebook or JupyterLab installed. You can use Anaconda to manage your Python environments.*
 
@@ -200,7 +192,6 @@ Ensure you have all the required libraries installed: `pandas`, `numpy`, `scikit
 
 ### Overview
 
-**Presenter's Notes**:
 
 *In this hands-on session, we'll be working with a real dataset to build a machine learning model and use MLflow to track our experiments. This will give you practical experience with how MLflow can be integrated into your bioinformatics workflows.*
 
@@ -212,7 +203,6 @@ We will use the **Breast Cancer Wisconsin Dataset**, which is a classic dataset 
 
 #### 1. Import Libraries
 
-**Presenter's Notes**:
 
 *First, let's import the necessary libraries.*
 
@@ -232,8 +222,6 @@ import matplotlib.pyplot as plt
 
 #### 2. Load and Explore the Dataset
 
-**Presenter's Notes**:
-
 *We'll load the dataset and take a quick look at it.*
 
 ```python
@@ -252,8 +240,6 @@ df.head()
 - The target variable indicates whether the tumor is malignant or benign.
 
 #### 3. Data Preprocessing
-
-**Presenter's Notes**:
 
 *Let's prepare the data for modeling. We'll separate the features and the target, and then split the data into training and testing sets.*
 
@@ -277,8 +263,6 @@ X_test = scaler.transform(X_test)
 
 #### 4. Set Up MLflow Experiment
 
-**Presenter's Notes**:
-
 *Now, let's set up an MLflow experiment to start tracking our runs.*
 
 ```python
@@ -286,8 +270,6 @@ mlflow.set_experiment("Breast_Cancer_Classification")
 ```
 
 #### 5. Define and Run Experiments
-
-**Presenter's Notes**:
 
 *We'll define a function to train the model and log the parameters and metrics using MLflow. We'll run experiments with different hyperparameters.*
 
@@ -343,13 +325,9 @@ for n_estimators in n_estimators_list:
         run_experiment(n_estimators, max_depth)
 ```
 
-**Presenter's Notes**:
-
 *In this loop, we're testing different combinations of `n_estimators` and `max_depth` to see how they affect the model's performance. MLflow will track each run separately.*
 
 #### 6. Viewing Experiment Results
-
-**Presenter's Notes**:
 
 *Since we're running in a notebook environment, we'll use MLflow's API to retrieve and display the logged results.*
 
@@ -372,8 +350,6 @@ runs_df
 - We create a DataFrame to organize and sort the experiment runs based on the ROC AUC score.
 
 #### 7. Analyze Results
-
-**Presenter's Notes**:
 
 *Let's analyze the results to identify the best-performing model based on ROC AUC score.*
 
@@ -398,8 +374,6 @@ plt.show()
 
 #### 8. Load and Evaluate the Best Model
 
-**Presenter's Notes**:
-
 *We'll load the best model and evaluate it further.*
 
 ```python
@@ -422,8 +396,6 @@ print(classification_report(y_test, y_pred_best))
 
 #### 9. Interpret Results
 
-**Presenter's Notes**:
-
 *Discuss the performance metrics and what they mean in the context of our classification task.*
 
 - **Accuracy**: The proportion of correct predictions.
@@ -435,8 +407,6 @@ print(classification_report(y_test, y_pred_best))
 ---
 
 ## Closing Remarks and Resources
-
-**Presenter's Notes**:
 
 *We've seen how MLflow can be integrated into a machine learning workflow to track experiments, log parameters and metrics, and manage models. This not only enhances reproducibility but also makes collaboration easier.*
 
@@ -450,8 +420,6 @@ print(classification_report(y_test, y_pred_best))
 ---
 
 ## Next Steps
-
-**Presenter's Notes**:
 
 *To continue your journey with MLflow and experiment tracking in bioinformatics:*
 
@@ -471,8 +439,6 @@ print(classification_report(y_test, y_pred_best))
 
 ## Common Issues and Troubleshooting
 
-**Presenter's Notes**:
-
 *Before we wrap up, let's discuss some common issues you might encounter:*
 
 - **Environment Conflicts**: Ensure that MLflow and other libraries are installed in the correct environment.
@@ -483,8 +449,6 @@ print(classification_report(y_test, y_pred_best))
 ---
 
 ## Q&A and Closing
-
-**Presenter's Notes**:
 
 *Thank you for participating in today's workshop. I hope you found it informative and that you're excited to incorporate MLflow into your bioinformatics projects. Let's open the floor for any questions you might have.*
 
@@ -499,8 +463,6 @@ print(classification_report(y_test, y_pred_best))
 **Thank you for participating!** Feel free to reach out with any questions or feedback.
 
 ---
-
-**Presenter's Final Notes**:
 
 *Remember, MLflow is a powerful tool that can significantly improve the way we manage machine learning experiments in bioinformatics. By incorporating experiment tracking into your workflows, you'll enhance the reproducibility and reliability of your research.*
 
