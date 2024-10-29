@@ -103,7 +103,7 @@ In this workshop, we will explore how **MLflow** can be leveraged for experiment
 
 To participate in the hands-on session, please access the Jupyter Notebook provided:
 
-- **GitHub Repository**: [MLflow_Bioinformatics_Workshop.ipynb](https://github.com/ua-datalab/Bioinformatics/blob/main/Workshops/MLflow/MLflow_Bioinformatics_Workshop.ipynb)
+- **GitHub Repository**: [MLflow_Bioinformatics_Workshop.ipynb](https://github.com/ua-datalab/Bioinformatics/blob/main/MLFlow/Bioinformatics_MLFlow.ipynb)
 
 **Presenter's Notes**:
 
