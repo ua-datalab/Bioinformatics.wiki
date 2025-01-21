@@ -3,7 +3,7 @@
 <img src="https://raw.githubusercontent.com/ua-datalab/Bioinformatics/main/images/leaf-dna-code.jpg" width=1200>
 
 ***
-## Fall 2024 Workshop: Bioinformatics & Genomics: From Data Analysis to AI Applications
+## Spring 2025 Workshop: Bioinformatics & Genomics: From Data Analysis to AI Applications
 
 This workshop provides graduate students in public universities with the necessary skills and tools to analyze biological data using high-performance computing resources.
 
