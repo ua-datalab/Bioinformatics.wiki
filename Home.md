@@ -43,7 +43,7 @@ All sessions are recorded and uploaded to the [University of Arizona's DataLab Y
 | (03/06) | Introduction to GWAS | Genome Wide Association Study (GWAS) allows researchers to find links between genetic variants, like single nucleotide polymorphisms (SNPs), and phenotypic traits. This workshop covers the key concepts of GWAS, focusing on applications with PLINK, PRSice, and R. Learn how to conduct GWAS, interpret results, and apply polygenic risk score (PRS) analysis, aggregating SNP data for a genetic assessment. |  Michele Cosi | [Material](https://github.com/ua-datalab/Bioinformatics/wiki/Introduction-to-GWAS), [Recording](https://www.youtube.com/watch?v=DJK-cnCvea0) |
 | (03/13) | **No workshop, Spring Break**|
 | (03/20) | *De-novo* Detection and Annotation of Transposable Elements   | Transposable elements (TEs) are repetitive sequences that drive genomic innovation but pose challenges in annotation. This workshop introduces TE biology and a pipeline for de-novo detection and annotation using RepeatModeler2 and RepeatMasker. Participants will learn to identify TE-derived sequences, address bioinformatics challenges, and explore resources like TE-hub, gaining practical skills to integrate TE annotation into genomic analyses. |  Clément Goubert / Michele Cosi | [Material](https://www.repeatmasker.org/~cgoubert/UofA_Cyverse_Workshops/2024_TE_Workshop/), Recording TBD |
-| (03/27) | Explore Current AI/ML Trends and Tools in Bioinformatics  | Explore AI and ML applications in bioinformatics; Understand their role in revolutionizing biological research and solving complex challenges. | Clément Goubert / Michele Cosi, Mithün Paul | Material TBD, Recording TBD |
+| (03/27) | Explore Current AI/ML Trends and Tools in Bioinformatics  | Explore AI and ML applications in bioinformatics; Understand their role in revolutionizing biological research and solving complex challenges. | Clément Goubert / Michele Cosi, Mithün Paul | [Material](https://github.com/ua-datalab/Bioinformatics/wiki/Applications-of-AI-ML-in-Bioinformatics), Recording TBD |
 
 
 ***
@@ -62,7 +62,7 @@ All sessions are recorded and uploaded to the [University of Arizona's DataLab Y
  
 ***
 
-Updated: 03/20/2025 (M. Cosi)
+Updated: 03/26/2025 (M. Cosi)
 
 [UArizona Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona.
 
