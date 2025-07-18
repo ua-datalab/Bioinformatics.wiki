@@ -33,10 +33,6 @@ Enthusiasm for learning new computational skills | A strong interest in learning
 
 All sessions are recorded and uploaded to the [University of Arizona's DataLab YouTube channel](https://www.youtube.com/watch?v=yrrVcYYcyJQ&list=PLohiBOvMMwCv5MJHC4kcb5QyYU_iZrbG3), where you can also find the other DataLab series: [Natural Language Processing (NLP)](https://www.youtube.com/watch?v=u8jtce4JE40&list=PLohiBOvMMwCt0ZobLYsFx3V2oSh08f_W-&pp=iAQB), [Generative AI](https://www.youtube.com/watch?v=IJn9r6pJykw&list=PLohiBOvMMwCtJ7HffroNxWuVK9fg4iquN&pp=iAQB), [NextGen Geospatial](https://www.youtube.com/watch?v=iUSHoGPbKqo&list=PLohiBOvMMwCt1UL1xFPOsvTzsdoRnTzIB&pp=iAQB).
 
-| Date | Title | Description | Instructors | Material Link/Recording |
-| :--: | :-- | :-- | :-- | :--|
-
-
 | Date | Session Title | Session Content | Material Link/Recording |
 | :---: | :--- | :--- | :---: |
 | 09/04 | AI as Your Research Assistant | Learn how to use publicly available AI as your research assistant: brainstorming an experiment, furthering your hypotheses, aiding with literature reviews, identifying potential insights, and helping with code and computation. This session will focus on using ChatGPT (or your favourite AI) as writing partners and productivity aids — no programming required. You’ll leave with practical prompt templates and strategies to save time and communicate more clearly. | TBA |
