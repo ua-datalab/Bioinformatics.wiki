@@ -3,7 +3,7 @@
 <img src="https://raw.githubusercontent.com/ua-datalab/Bioinformatics/main/images/leaf-dna-code.jpg" width=1200>
 
 ***
-## Spring 2025 Workshop: Bioinformatics & Genomics: From Data Analysis to AI Applications
+## Fall 2025 Workshop: AI for Bioinformatics: Practical Skills for the Modern Researcher
 
 This workshop provides graduate students in public universities with the necessary skills and tools to analyze biological data using high-performance computing resources.
 
@@ -27,23 +27,23 @@ Enthusiasm for learning new computational skills | A strong interest in learning
 
 ### Workshop Program 
 
-- Time: Thursdays @2PM (please register through the [U of A Data Science Institute DataLab website](https://datascience.arizona.edu/education/uarizona-data-lab) or [click on this link to fill the form](https://uarizona.co1.qualtrics.com/jfe/form/SV_eUHXcEqBSFo44d0))
+- Time: Thursdays @2PM (please register through the [U of A Data Science Institute DataLab website] or [click on this link to fill the form])
 - Where: Science & Engineering Library Room 212.
-- Zoom link: https://arizona.zoom.us/j/89667081542
+- Zoom link: TBA
 
 All sessions are recorded and uploaded to the [University of Arizona's DataLab YouTube channel](https://www.youtube.com/watch?v=yrrVcYYcyJQ&list=PLohiBOvMMwCv5MJHC4kcb5QyYU_iZrbG3), where you can also find the other DataLab series: [Natural Language Processing (NLP)](https://www.youtube.com/watch?v=u8jtce4JE40&list=PLohiBOvMMwCt0ZobLYsFx3V2oSh08f_W-&pp=iAQB), [Generative AI](https://www.youtube.com/watch?v=IJn9r6pJykw&list=PLohiBOvMMwCtJ7HffroNxWuVK9fg4iquN&pp=iAQB), [NextGen Geospatial](https://www.youtube.com/watch?v=iUSHoGPbKqo&list=PLohiBOvMMwCt1UL1xFPOsvTzsdoRnTzIB&pp=iAQB).
 
 | Date | Title | Description | Instructors | Material Link/Recording |
 | :--: | :-- | :-- | :-- | :--|
-| (01/30) | Sequence manipulation, alignment, and assessment | Enhance your knowledge of sequence manipulation for sequencing data preparation; Improve your alignment skills using various tools, and understand the assessment of alignment quality. | Michele Cosi | [Material](https://github.com/ua-datalab/Bioinformatics/wiki/An-Introduction-to-Sequence-manipulation,-Alignment,-and-Assessment), [Recording](https://www.youtube.com/watch?v=UEg1sA7K5Qs) |
-| (02/06) | A Beginner's Guide to RNA-seq with DESeq2 |This workshop will guide you through DESeq, a powerful tool to identify genes exhibiting significant expression changes between different biological conditions.  Attendees will gain hands-on experience in  running a functional differential expression analyses pipeline using real world data and learning how to create figures and interpret results. | Michele Cosi | [Material](https://github.com/ua-datalab/Bioinformatics/wiki/Differential-Expression-Analysis), [Recording](https://www.youtube.com/watch?v=RaguhfScX28) |
-| (02/13) | RNA-Seq Data Analysis in R: From Raw Counts to Differential Expression Analysis | RNA-Seq is a widely used method for analyzing gene expression. This workshop focuses on differential expression analysis using R, guiding participants through essential steps from raw count data to identifying differentially expressed genes. | Simona Merlini | [Material](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/wiki), [Recording](https://www.youtube.com/watch?v=G_r0xGj6GdY) |
-| (02/20) | Downstream Analysis of RNA-Seq Results in R: GSEA, PPI Networks, and Biological Interpretation | Building on the foundation of identifying differentially expressed genes (DEGs) in the previous workshop, it's time to unlock the biological meaning behind those findings. In this session, we'll dive into powerful downstream analyses to uncover the rich insights hidden in your RNA-seq data. | Francesca Vitali, Michele Cosi | [Material](https://github.com/merlinis12/Downstream-Analysis-of-RNA-Seq-Results/wiki), [Recording](https://www.youtube.com/watch?v=ZnvKaw8vDfk) |
-| (02/27) | QTL mapping with *qtl2* | This session introduces genetic mapping using *qtl2*, an R package that allows researchers to identify specific chromosomal regions that contribute to variation in phenotypes (Quantitative Trait Loci, QTL), identifying the action, interaction, number, and locations of these regions. | Michele Cosi | [Material](https://github.com/ua-datalab/Bioinformatics/wiki/Introduction-to-QTL-Analysis), [Recording](https://www.youtube.com/watch?v=medpN295tGg) |
-| (03/06) | Introduction to GWAS | Genome Wide Association Study (GWAS) allows researchers to find links between genetic variants, like single nucleotide polymorphisms (SNPs), and phenotypic traits. This workshop covers the key concepts of GWAS, focusing on applications with PLINK, PRSice, and R. Learn how to conduct GWAS, interpret results, and apply polygenic risk score (PRS) analysis, aggregating SNP data for a genetic assessment. |  Michele Cosi | [Material](https://github.com/ua-datalab/Bioinformatics/wiki/Introduction-to-GWAS), [Recording](https://www.youtube.com/watch?v=DJK-cnCvea0) |
-| (03/13) | **No workshop, Spring Break**|
-| (03/20) | *De-novo* Detection and Annotation of Transposable Elements   | Transposable elements (TEs) are repetitive sequences that drive genomic innovation but pose challenges in annotation. This workshop introduces TE biology and a pipeline for de-novo detection and annotation using RepeatModeler2 and RepeatMasker. Participants will learn to identify TE-derived sequences, address bioinformatics challenges, and explore resources like TE-hub, gaining practical skills to integrate TE annotation into genomic analyses. |  Clément Goubert / Michele Cosi | [Material](https://www.repeatmasker.org/~cgoubert/UofA_Cyverse_Workshops/2024_TE_Workshop/), Recording TBD |
-| (03/27) | Explore Current AI/ML Trends and Tools in Bioinformatics  | Explore AI and ML applications in bioinformatics; Understand their role in revolutionizing biological research and solving complex challenges. | Clément Goubert / Michele Cosi, Mithün Paul | [Material](https://github.com/ua-datalab/Bioinformatics/wiki/Applications-of-AI-ML-in-Bioinformatics), Recording TBD |
+
+
+| Date | Session Title | Session Content | Material Link/Recording |
+| :---: | :--- | :--- | :---: |
+| 09/04 | AI as Your Research Assistant | Learn how to use publicly available AI as your research assistant: brainstorming an experiment, furthering your hypotheses, aiding with literature reviews, identifying potential insights, and helping with code and computation. This session will focus on using ChatGPT (or your favourite AI) as writing partners and productivity aids — no programming required. You’ll leave with practical prompt templates and strategies to save time and communicate more clearly. | TBA |
+| 09/11 | How AI Sees Biological Data | This session introduces you to how AI models process biological data like images, protein structures, and sequences. We will discuss tools such as AlphaFold for structure prediction, Cellpose for cell segmentation,  DeepLabCut for motion tracking, and DeepVariant for sequence alignments. | TBA |
+| 09/18 | Applying Language Models for Biological Research | This session focuses on using AI language models to understand and process scientific language — from parsing papers and protocols to generating PubMed queries or cleaning metadata. You'll learn how to use AI to extract insights from documents and automate literature searches. | TBA |
+| 09/25 | Debugging, Optimizing, and Translating Code With AI | Learn how to use AI to troubleshoot bioinformatics workflows, translate between R, Python, and Bash, and refactor scripts for clarity and reproducibility. Whether it's fixing a broken Nextflow command or understanding a confusing error, AI can help. Bring your own examples or use ours — this session is built on real-world frustrations. | TBA |
+| 10/02 | Using AI to Interpret Analyses and Results | You’ve run the pipeline — now what? This session focuses on showing how AI can be used in order to make sense of the data, figures or reports you have generated, and asking the correct questions to follow up the results. | TBA |
 
 
 ***
@@ -62,7 +62,7 @@ All sessions are recorded and uploaded to the [University of Arizona's DataLab Y
  
 ***
 
-Updated: 03/26/2025 (M. Cosi)
+Updated: 07/18/2025 (M. Cosi)
 
 [UArizona Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona.
 
